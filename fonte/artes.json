@@ -565,5 +565,105 @@
   "frase": "Olhe o avesso",
   "destaque": "da folha grande.",
   "alt": "Jardineiro de boina examina folhas de filodendro em um jardim de sombra"
+ },
+ "jardineiro-pilares": {
+  "frase": "Jasmim no fio,",
+  "destaque": "coluna em flor.",
+  "alt": "Jardineira de tranças prende um jasmim florido na coluna da varanda"
+ },
+ "jardineiro-inhauma": {
+  "frase": "Barro pesado",
+  "destaque": "vira terra boa.",
+  "alt": "Jardineiro revolve terra argilosa com garfo de jardim"
+ },
+ "jardineiro-penha": {
+  "frase": "Entre as pedras,",
+  "destaque": "planta de sol.",
+  "alt": "Jardineira de óculos planta suculentas entre pedras de granito"
+ },
+ "jardineiro-penha-circular": {
+  "frase": "Canteiro redondo",
+  "destaque": "na frente do prédio.",
+  "alt": "Jardineiro de cabelo cacheado planta begônias em um canteiro circular"
+ },
+ "jardineiro-bras-de-pina": {
+  "frase": "Tesoura afiada,",
+  "destaque": "corte limpo.",
+  "alt": "Jardineira de trança grisalha afia uma tesoura de poda na bancada"
+ },
+ "jardineiro-cordovil": {
+  "frase": "Muro ao sol",
+  "destaque": "dá maracujá.",
+  "alt": "Jardineiro colhe maracujás amarelos em arame junto ao muro"
+ },
+ "jardineiro-olaria": {
+  "frase": "Vaso de barro,",
+  "destaque": "raiz que respira.",
+  "alt": "Jardineira ruiva planta uma muda em vaso de barro"
+ },
+ "jardineiro-ramos": {
+  "frase": "Pérgula firme,",
+  "destaque": "sombra no fundo.",
+  "alt": "Jardineiro de cabelo branco monta uma pérgula de madeira no quintal"
+ },
+ "jardineiro-bonsucesso": {
+  "frase": "Folha sem pó",
+  "destaque": "na recepção.",
+  "alt": "Jardineiro limpa as folhas de uma planta na recepção de uma clínica"
+ },
+ "jardineiro-higienopolis": {
+  "frase": "Gramado antigo",
+  "destaque": "volta a respirar.",
+  "alt": "Jardineira fura o gramado com garfo na frente de uma casa antiga"
+ },
+ "jardineiro-jardim-america": {
+  "frase": "Azul em fila,",
+  "destaque": "fachada em ritmo.",
+  "alt": "Jardineiro planta agapantos azuis ao longo da fachada de uma casa"
+ },
+ "jardineiro-vila-kosmos": {
+  "frase": "Ipê regado",
+  "destaque": "floresce depois.",
+  "alt": "Jardineira rega um ipê-amarelo jovem em uma rua tranquila"
+ },
+ "jardineiro-vicente-de-carvalho": {
+  "frase": "Bananeira limpa",
+  "destaque": "no corredor.",
+  "alt": "Jardineiro grisalho corta uma folha seca de bananeira"
+ },
+ "jardineiro-colegio": {
+  "frase": "Horta da escola",
+  "destaque": "bem plantada.",
+  "alt": "Jardineira planta mudas de hortaliças no pátio de uma escola"
+ },
+ "jardineiro-taua": {
+  "frase": "Barranco vermelho",
+  "destaque": "coberto de verde.",
+  "alt": "Jardineiro planta forração em um barranco de terra vermelha"
+ },
+ "jardineiro-jardim-carioca": {
+  "frase": "Um vaso grande",
+  "destaque": "muda a chegada.",
+  "alt": "Jardineira coloca uma costela-de-adão ao lado da escada de um prédio"
+ },
+ "jardineiro-freguesia-ilha": {
+  "frase": "Hibisco florido",
+  "destaque": "na beira da baía.",
+  "alt": "Jardineiro poda hibisco vermelho perto de barcos de pesca"
+ },
+ "jardineiro-centro": {
+  "frase": "Terraço verde",
+  "destaque": "no alto do prédio.",
+  "alt": "Jardineira confere jardineiras no terraço de um prédio do centro da cidade"
+ },
+ "jardineiro-vista-alegre": {
+  "frase": "Pedra branca,",
+  "destaque": "entrada limpa.",
+  "alt": "Jardineiro espalha pedrisco branco no recuo de uma casa ao anoitecer"
+ },
+ "jardineiro-abolicao": {
+  "frase": "Sem quintal,",
+  "destaque": "verde na parede.",
+  "alt": "Jardineira monta uma parede verde em uma laje"
  }
 }
