@@ -81,7 +81,8 @@ details p{margin:14px 0 0;max-width:850px;font-size:16px}
 .contatos>div{display:flex;flex-direction:column;padding:28px;border-radius:16px;background:var(--mint)}
 .contatos h2{font-size:26px}.contatos .numero{color:var(--ink);font-size:23px;font-weight:700}.contatos .button{margin-top:auto;align-self:start}
 .contatos ul{margin:0;padding-left:20px}
-.locais{grid-template-columns:repeat(5,1fr);gap:16px;margin-top:20px}.locais>div{padding:22px}.locais p{margin:0;font-size:15px}
+.locais{grid-template-columns:repeat(5,1fr);gap:16px;margin-top:20px}.locais>div{padding:22px}.locais p{font-size:15px}.locais a{margin-top:auto;color:#276c64;font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.chamada{text-align:center}footer h3.sub{margin-top:16px}
 iframe,.mapa{display:block;width:100%;height:320px;margin:14px 0 18px;border:1px solid #c5ded6;border-radius:14px}
 .mapa{display:grid;place-items:center;padding:20px;text-align:center;background:#f1f8f8}
 footer{padding:35px 4% 20px;background:var(--navy);color:#e9f0f4}
@@ -105,6 +106,7 @@ footer a:not(.brand):hover{text-decoration:underline}
  .artigo{max-width:none;margin:0;columns:2 400px;column-gap:55px}.artigo h2{margin-top:26px;break-after:avoid}.artigo p{break-inside:avoid}
  .local-columns{margin-top:0}
  .grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 50px}.lugares h3{margin-top:10px}.note{margin-top:14px;max-width:none}
+ .regioes ul{max-width:none;columns:2;column-gap:55px}.regioes li{break-inside:avoid}
  .frentes ul{display:grid;grid-template-columns:repeat(3,1fr);gap:0 45px;max-width:none}
  .cards{margin-top:20px}details{padding:14px 0}
  iframe,.mapa{height:260px}
