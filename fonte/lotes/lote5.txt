@@ -209,7 +209,7 @@ F plantio|Faixa do meio: camarão, helicônia e outros arbustos de meia-sombra.
 Q Musgo tomou a grama. Há solução?|Mais luz, menos água e solo solto. Se a sombra é fixa, troque a grama por forração.
 Q Atendem sítio para evento?|Pode consultar com antecedência, área e data.
 Q Podem usar soprador?|Sim, em horário combinado com a casa e os vizinhos.
-# Rio 2|Rio 2|no|Zona Sudoeste|manutencao
+# Rio 2|Rio 2|no|Zona Sudoeste|
 T Jardineiro no Rio 2, Barra Olímpica, RJ | Varanda
 D Jardineiro no Rio 2, na Barra Olímpica, para varanda, apartamento, cobertura e condomínio: vasos, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para varandas, coberturas e condomínios do Rio 2.
@@ -226,7 +226,7 @@ F plantio|Comece com três plantas fáceis. Acrescente só quando elas estiverem
 Q Qual o jeito certo de saber quando regar?|Dedo na terra: seca até a primeira junta, regue. Úmida, espere.
 Q Precisa cadastrar o prestador na portaria?|Normalmente sim. O morador faz o cadastro e informa o horário.
 Q Atendem o condomínio todo?|A administração pode consultar com planta, áreas e rotina atual.
-# Cidade Jardim|Cidade Jardim|na|Zona Sudoeste|plantio
+# Cidade Jardim|Cidade Jardim|na|Zona Sudoeste|
 T Jardineiro na Cidade Jardim, RJ | Barra Olímpica
 D Jardineiro na Cidade Jardim, na Barra Olímpica, RJ, para varanda, apartamento e condomínio: plantio, vasos e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para varandas e condomínios da Cidade Jardim, no Rio.
@@ -274,7 +274,7 @@ Q Dá para ter árvore pequena na varanda?|Jabuticabeira em vaso é possível se
 Q A água da rega pode descer pela fachada?|Não deve. Use prato, regue por partes e mantenha o ralo limpo.
 X Revista Ilha Pura, edição 2|https://ilhapura.com.br/assets/docs/revistas/revista-edicao2.pdf
 X Programação do Parque Ilha Pura, Sopa Cultural|https://sopacultural.com/parque-ilha-pura-na-barra-olimpica-entra-no-clima-do-dia-das-criancas-com-programacao-infantil-gratuita/
-# Centro Metropolitano|Centro Metropolitano|no|Zona Sudoeste|manutencao
+# Centro Metropolitano|Centro Metropolitano|no|Zona Sudoeste|
 T Jardineiro no Centro Metropolitano, Barra, RJ
 D Jardineiro no Centro Metropolitano, na Barra Olímpica, RJ, para prédio comercial, sala e condomínio: vasos e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios comerciais, salas e condomínios do Centro Metropolitano.
@@ -291,7 +291,7 @@ F vasos|Sala comercial: três plantas saudáveis em vez de dez cansadas.
 Q Fazem locação de plantas?|Não é um serviço anunciado. O que se oferece é plantio e manutenção.
 Q Atendem consultório pequeno?|Sim, para vasos e recepção, com visita programada.
 Q Podem entrar antes das oito?|Depende do prédio e da agenda. Informe a regra.
-# Gleba Finch|Gleba Finch|na|Zona Sudoeste|cerca
+# Gleba Finch|Gleba Finch|na|Zona Sudoeste|
 T Jardineiro na Gleba Finch, Recreio, RJ | Casa
 D Jardineiro na Gleba Finch, no Recreio dos Bandeirantes, para casa, piscina e condomínio: cerca viva, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e condomínios da Gleba Finch, no Recreio.
@@ -309,7 +309,7 @@ F reparos|Deck e ducha: areia desgasta a madeira. Varra antes de lavar.
 Q Quanto composto usar na areia?|Depende da área. A camada costuma ser de alguns centímetros, incorporada ao chão.
 Q O jacaré do parque chega na casa?|Pode circular pelo canal. Não se aproxime e chame a Patrulha Ambiental.
 Q Gleba Finch é Recreio?|Sim, é uma parte do Recreio dos Bandeirantes.
-# Américas Park|Américas Park|no|Zona Sudoeste|cerca
+# Américas Park|Américas Park|no|Zona Sudoeste|
 T Jardineiro no Américas Park, Barra da Tijuca, RJ
 D Jardineiro no Américas Park, na Barra da Tijuca, para casa, condomínio e comércio: cerca viva, grama, vasos e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, condomínios e lojas do Américas Park.
@@ -327,7 +327,7 @@ F plantio|Perto da restinga, prefira espécie nativa que não vire praga.
 Q Cerca viva diminui o barulho?|Pouco. O efeito maior é visual e de conforto.
 Q Que distância deixar do muro?|Meio metro, pelo menos, para o ar circular e a poda alcançar.
 Q Atendem centro comercial?|Sim, mediante consulta com horário e áreas.
-# Jardim Oceânico|Jardim Oceânico|no|Zona Sudoeste|cerca
+# Jardim Oceânico|Jardim Oceânico|no|Zona Sudoeste|
 T Jardineiro no Jardim Oceânico, Barra, RJ | Casa
 D Jardineiro no Jardim Oceânico, na Barra da Tijuca, para casa, prédio baixo e cobertura: cerca viva, vasos e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios baixos e coberturas do Jardim Oceânico.
@@ -345,7 +345,7 @@ F manutencao|Prédio de quatro andares: visita quinzenal com foto para o síndic
 Q Cloro da piscina mata planta?|Respingo constante queima a folha. Afaste ou escolha folha grossa.
 Q Atendem a Olegário Maciel e arredores?|Sim, mediante consulta. Para bar e loja, combine horário antes da abertura.
 Q Fazem projeto para o jardim do prédio?|Propõem plantio simples com lista de espécies. Projeto com responsável técnico é outro serviço.
-# Barrinha|Barrinha|na|Zona Sudoeste|vasos
+# Barrinha|Barrinha|na|Zona Sudoeste|
 T Jardineiro na Barrinha, Barra da Tijuca, RJ
 D Jardineiro na Barrinha, no começo da Barra da Tijuca, para casa, prédio, bar e varanda: vasos, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e bares da Barrinha.
@@ -363,7 +363,7 @@ F limpeza|Areia e folha entopem a grelha do piso. Confira a cada visita.
 Q Onde o sol some cedo dá para ter flor?|Dá, escolhendo flor de meia-sombra. Quatro horas de manhã já ajudam muito.
 Q Atendem casas perto da Joatinga?|Sim, mediante consulta e regra de acesso.
 Q O serviço inclui vasos novos?|Pode incluir. O orçamento separa material e mão de obra.
-# Colônia Juliano Moreira|Colônia Juliano Moreira|na|Zona Sudoeste|limpeza
+# Colônia Juliano Moreira|Colônia Juliano Moreira|na|Zona Sudoeste|
 T Jardineiro na Colônia Juliano Moreira, RJ
 D Jardineiro na Colônia Juliano Moreira, em Jacarepaguá, para casa, conjunto e quintal: limpeza, poda, grama e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e quintais da Colônia Juliano Moreira.
@@ -380,7 +380,7 @@ F grama|Conjunto: comece pelas áreas usadas e deixe o resto com cobertura baixa
 Q O que é adubo verde?|Planta que se corta e deixa no chão para melhorar a terra. Leva alguns meses.
 Q Podem mexer em árvore centenária?|Não sem autorização e profissional habilitado.
 Q Há ligação com o museu ou a saúde?|Nenhuma. São citados como parte do bairro.
-# Pau da Fome|Pau da Fome|no|Zona Sudoeste|plantio
+# Pau da Fome|Pau da Fome|no|Zona Sudoeste|
 T Jardineiro no Pau da Fome, Taquara, RJ | Sítio
 D Jardineiro no Pau da Fome, junto ao Parque da Pedra Branca, RJ, para sítio, casa e pomar: plantio, limpeza e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para sítios, casas e pomares do Pau da Fome.
@@ -397,7 +397,7 @@ F cerca|Fruteira de caroço e caqui: poda de inverno, com corte limpo.
 Q Posso cimentar a beira do rio?|Não. É área de preservação. Procure o órgão ambiental.
 Q Fazem colheita?|Não é o serviço principal. Pergunte junto com a manutenção do pomar.
 Q Onde fica exatamente?|Na região da Taquara, em Jacarepaguá, no caminho da sede do parque. Mande a localização.
-# Boiúna|Boiúna|na|Zona Sudoeste|grama
+# Boiúna|Boiúna|na|Zona Sudoeste|
 T Jardineiro na Boiúna, Taquara, RJ | Casa e sítio
 D Jardineiro na Boiúna, na Taquara, RJ, para casa com terreno, sítio de festa e condomínio: grama, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, sítios e condomínios da Boiúna, na Taquara.
@@ -415,7 +415,7 @@ F reparos|Quiosque, banco e corrimão: aperto e lixa antes da temporada.
 Q Fazem limpeza depois do evento?|Do jardim, sim. A do salão e da cozinha, não.
 Q Como recuperar grama pisada?|Afofe a terra, reponha as falhas e proíba o trecho por algumas semanas.
 Q Atendem com pouca antecedência?|Só se houver agenda. Data de festa pede reserva.
-# Rio das Pedras|Rio das Pedras|em|Zona Sudoeste|vasos
+# Rio das Pedras|Rio das Pedras|em|Zona Sudoeste|
 T Jardineiro em Rio das Pedras, RJ | Casa e laje
 D Jardineiro em Rio das Pedras, Jacarepaguá, para casa, laje, loja e apartamento: vasos, horta, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, lajes e lojas de Rio das Pedras.
@@ -432,7 +432,7 @@ F limpeza|Prato de vaso é criadouro de mosquito. Use areia ou retire.
 Q O substrato leve seca mais rápido?|Um pouco. Compense com cobertura e rega de manhã.
 Q Atendem o comércio de dia?|Sim, em horário que não atrapalhe a venda.
 Q Orçamento por foto funciona?|Para vaso e laje, quase sempre dá uma boa ideia. O valor final depende do acesso.
-# Mendanha|Mendanha|no|Zona Oeste|plantio
+# Mendanha|Mendanha|no|Zona Oeste|
 T Jardineiro no Mendanha, Campo Grande, RJ | Sítio
 D Jardineiro no Mendanha, em Campo Grande, RJ, para sítio, casa, pomar e horta: plantio, roçada, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para sítios, pomares e casas do Mendanha.
@@ -450,7 +450,7 @@ F reparos|Cerca de arame, mourão e porteira do jardim: revisão antes das chuva
 Q Fazem gradagem com trator?|Não está entre os serviços. O trabalho é de jardim, pomar e roçada.
 Q Cuidam do sítio sem o dono estar?|Sim, com acesso autorizado, roteiro e fotos.
 Q Queimam o mato cortado?|Não. O material vira cobertura ou composto.
-# Santa Margarida|Santa Margarida|em|Zona Oeste|limpeza
+# Santa Margarida|Santa Margarida|em|Zona Oeste|
 T Jardineiro em Santa Margarida, RJ | Casa e quintal
 D Jardineiro em Santa Margarida, entre Campo Grande e Cosmos, RJ, para casa e quintal: limpeza, poda, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Santa Margarida, na Zona Oeste.
@@ -467,7 +467,7 @@ F vasos|Durante a obra, planta em vaso. Depois se muda com ela.
 Q Escorpião no quintal: o que fazer?|Tire entulho, vede ralos e chame o serviço de zoonoses. Em caso de picada, vá a um hospital.
 Q Trabalham em casa em obra?|Sim, se o jardim estiver livre e sem risco.
 Q Santa Margarida é Campo Grande ou Cosmos?|Depende da rua. Mande a localização.
-# Jardim Maravilha|Jardim Maravilha|no|Zona Oeste|limpeza
+# Jardim Maravilha|Jardim Maravilha|no|Zona Oeste|
 T Jardineiro no Jardim Maravilha, Guaratiba, RJ
 D Jardineiro no Jardim Maravilha, em Guaratiba, RJ, para casa, terreno e quintal: roçada, limpeza, plantio e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, terrenos e quintais do Jardim Maravilha.
@@ -484,7 +484,7 @@ F vasos|Planta de valor em vaso alto, que se levanta em dia de alerta.
 Q Que árvore vive em lugar que alaga?|Algumas palmeiras e nativas de baixada suportam. A escolha depende de quanto tempo a água fica.
 Q Limpam vala de rua?|Não. Peça à Prefeitura e guarde o protocolo.
 Q Depois da enchente dá para salvar o jardim?|Parte dele. Lave as folhas, retire a lama do pé e espere antes de adubar.
-# Praia da Brisa|Praia da Brisa|na|Zona Oeste|grama
+# Praia da Brisa|Praia da Brisa|na|Zona Oeste|
 T Jardineiro na Praia da Brisa, Guaratiba, RJ
 D Jardineiro na Praia da Brisa, entre Sepetiba e Guaratiba, RJ, para casa de praia e terreno: grama, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e terrenos da Praia da Brisa.
@@ -502,7 +502,7 @@ F manutencao|Casa de fim de semana: visita mensal com chave autorizada e foto.
 Q Tiram coco de árvore alta?|Altura maior pede profissional com equipamento. Mande foto para avaliar.
 Q Posso limpar o mangue em frente de casa?|Não. Mangue é protegido por lei.
 Q Vão até lá para uma visita só?|Pode ser consultado. Serviços de vizinhos no mesmo dia ajudam.
-# Vila Mar de Guaratiba|Vila Mar de Guaratiba|na|Zona Oeste|plantio
+# Vila Mar de Guaratiba|Vila Mar de Guaratiba|na|Zona Oeste|
 T Jardineiro na Vila Mar de Guaratiba, RJ | Casa
 D Jardineiro na Vila Mar de Guaratiba, RJ, para casa, quintal e terreno: plantio, limpeza, vasos e poda, com foto. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais da Vila Mar de Guaratiba.
@@ -519,7 +519,7 @@ F limpeza|Quintal novo: tire o capim com a raiz, senão volta em duas semanas.
 Q Vocês escolhem a muda comigo?|Podem indicar espécie e quantidade antes da compra.
 Q Como sei se a terra tem sal?|Crosta branca e planta queimada na ponta são pistas. A certeza vem de análise.
 Q A muda é incluída no preço?|Você escolhe: comprar por conta própria ou incluir no orçamento.
-# Nova Sepetiba|Nova Sepetiba|em|Zona Oeste|vasos
+# Nova Sepetiba|Nova Sepetiba|em|Zona Oeste|
 T Jardineiro em Nova Sepetiba, RJ | Casa e quintal
 D Jardineiro em Nova Sepetiba, Zona Oeste do Rio, para casa, quintal e frente de rua: vasos, plantio, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Nova Sepetiba.
@@ -536,7 +536,7 @@ F reparos|Treliça afastada da parede: o ar passa e a pintura não mofa.
 Q Que árvore plantar perto da casa?|De porte pequeno e raiz comportada. A espécie depende do espaço e da fiação.
 Q Posso plantar na calçada?|Precisa de autorização da Prefeitura, que indica a espécie.
 Q Quanto tempo até a sombra chegar?|Trepadeira pode levar um ano. Árvore, alguns.
-# Parque Leopoldina|Parque Leopoldina|no|Zona Oeste|grama
+# Parque Leopoldina|Parque Leopoldina|no|Zona Oeste|
 T Jardineiro no Parque Leopoldina, Bangu, RJ
 D Jardineiro no Parque Leopoldina, entre Bangu e Padre Miguel, RJ, para casa e quintal: grama, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Parque Leopoldina.
@@ -618,7 +618,7 @@ Q Encontrei uma cobra no quintal. E agora?|Afaste as pessoas e os animais, não 
 Q Por que não passar veneno e acabar logo com o mato?|Porque ele pode chegar ao rio, aos animais e à horta. Corte, cobertura do solo e plantio resolvem sem isso.
 X Curiosidades de Anchieta, Diário do Rio|https://diariodorio.com/curiosidades-sobre-anchieta/index.html
 X Lei do Parque do Gericinó, Diário do Rio|https://diariodorio.com/parque-do-gericino-e-declarado-patrimonio-cultural-e-paisagistico-de-natureza-imaterial-do-estado-do-rio/
-# Vilar Carioca|Vilar Carioca|no|Zona Oeste|plantio
+# Vilar Carioca|Vilar Carioca|no|Zona Oeste|
 T Jardineiro no Vilar Carioca, Inhoaíba, RJ
 D Jardineiro no Vilar Carioca, entre Inhoaíba e Campo Grande, RJ, para casa e quintal: plantio, limpeza, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Vilar Carioca.
@@ -666,7 +666,7 @@ Q Coqueiro em vaso dá certo?|Só por um tempo, como planta ornamental. Para cre
 Q O barulho ou o vento dos aviões atrapalha o jardim?|O que mais pesa ali é o vento da baía com sal. A escolha das espécies resolve a maior parte.
 X Tubiacanga, I Love Rio|https://iloverio.com/rio-de-janeiro-neighborhoods-copacabana-ipanema-leblon-bairros-guide/unofficial-neighborhoods/rio-de-janeiro-neighborhoods-tubiacanga-unofficial-sub-bairro.htm
 X Tubiacanga, Wikipédia|https://pt.wikipedia.org/wiki/Tubiacanga
-# Silvestre|Silvestre|no|Centro e arredores|cerca
+# Silvestre|Silvestre|no|Centro e arredores|
 T Jardineiro no Silvestre, Santa Teresa, RJ | Casa
 D Jardineiro no Silvestre, no alto de Santa Teresa, RJ, para casarão, jardim de encosta e pátio: poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e jardins de encosta do Silvestre.

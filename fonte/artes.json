@@ -965,5 +965,105 @@
   "frase": "Ponte revisada,",
   "destaque": "passo seguro.",
   "alt": "Jardineiro troca uma tábua de uma ponte de madeira sobre um riacho"
+ },
+ "jardineiro-rio-2": {
+  "frase": "Suculentas na mesa,",
+  "destaque": "varanda no alto.",
+  "alt": "Jardineira de cabelo curto monta uma bacia de suculentas em uma mesa de varanda"
+ },
+ "jardineiro-cidade-jardim": {
+  "frase": "Areca em vaso,",
+  "destaque": "sala com verde.",
+  "alt": "Jardineiro de barba planta uma palmeira-areca em vaso branco na varanda"
+ },
+ "jardineiro-centro-metropolitano": {
+  "frase": "Sombra na vaga,",
+  "destaque": "cova bem feita.",
+  "alt": "Jardineiro de boné espalha brita em volta de uma árvore no estacionamento"
+ },
+ "jardineiro-gleba-finch": {
+  "frase": "Casca de pinus,",
+  "destaque": "areia no lugar.",
+  "alt": "Jardineira loira espalha casca de pinus em um canteiro"
+ },
+ "jardineiro-americas-park": {
+  "frase": "Podocarpo em fila,",
+  "destaque": "vista fechada.",
+  "alt": "Jardineiro de óculos planta uma fila de podocarpos junto ao muro"
+ },
+ "jardineiro-jardim-oceanico": {
+  "frase": "Jardineira que escoa,",
+  "destaque": "teto sem mancha.",
+  "alt": "Jardineiro despeja argila expandida em uma jardineira de cobertura"
+ },
+ "jardineiro-barrinha": {
+  "frase": "Cróton na calçada,",
+  "destaque": "cor o ano inteiro.",
+  "alt": "Jardineira posiciona um vaso de cróton entre mesas de um terraço"
+ },
+ "jardineiro-colonia-juliano-moreira": {
+  "frase": "Manga recolhida,",
+  "destaque": "quintal limpo.",
+  "alt": "Jardineiro de barba branca recolhe mangas maduras sob uma mangueira antiga"
+ },
+ "jardineiro-pau-da-fome": {
+  "frase": "Caqui no ponto,",
+  "destaque": "corte com tesoura.",
+  "alt": "Jardineira de chapéu de palha corta caquis maduros do pé com tesoura"
+ },
+ "jardineiro-boiuna": {
+  "frase": "Lenha no estrado,",
+  "destaque": "quintal seguro.",
+  "alt": "Jardineiro de luvas empilha lenha em um estrado afastado da casa"
+ },
+ "jardineiro-rio-das-pedras": {
+  "frase": "Terra leve",
+  "destaque": "para plantar na laje.",
+  "alt": "Jardineira mistura substrato leve em uma bacia sobre a laje"
+ },
+ "jardineiro-mendanha": {
+  "frase": "Folha prensada,",
+  "destaque": "planta com nome.",
+  "alt": "Jardineira grisalha arruma folhas secas sobre papel em uma mesa ao ar livre"
+ },
+ "jardineiro-santa-margarida": {
+  "frase": "Margarida no canteiro,",
+  "destaque": "frente florida.",
+  "alt": "Jardineiro jovem planta margaridas brancas na frente de uma casa"
+ },
+ "jardineiro-jardim-maravilha": {
+  "frase": "Biri na beira",
+  "destaque": "da vala.",
+  "alt": "Jardineira de boné planta biris vermelhos junto de uma vala"
+ },
+ "jardineiro-praia-da-brisa": {
+  "frase": "Árvore de praia,",
+  "destaque": "copa bem formada.",
+  "alt": "Jardineiro grisalho poda brotos de uma árvore de flor amarela perto da baía"
+ },
+ "jardineiro-vila-mar-de-guaratiba": {
+  "frase": "Alpínia vermelha,",
+  "destaque": "corte de manhã.",
+  "alt": "Jardineira corta hastes de alpínia vermelha em um jardim tropical"
+ },
+ "jardineiro-nova-sepetiba": {
+  "frase": "Berinjela brilhando,",
+  "destaque": "hora de colher.",
+  "alt": "Jardineiro de boné colhe berinjelas em uma horta ensolarada"
+ },
+ "jardineiro-parque-leopoldina": {
+  "frase": "Tela na horta,",
+  "destaque": "sol na medida.",
+  "alt": "Jardineiro de bigode estica uma tela de sombra sobre uma horta"
+ },
+ "jardineiro-vilar-carioca": {
+  "frase": "Romã no quintal",
+  "destaque": "de oito metros.",
+  "alt": "Jardineira de cabelo branco colhe romãs em frente a uma casa"
+ },
+ "jardineiro-silvestre": {
+  "frase": "Hortênsia azul",
+  "destaque": "na escada de pedra.",
+  "alt": "Jardineiro de chapéu poda hortênsias azuis ao lado de uma escada de pedra"
  }
 }
