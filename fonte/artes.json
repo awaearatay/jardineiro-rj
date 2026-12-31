@@ -765,5 +765,105 @@
   "frase": "Um laguinho",
   "destaque": "com ninfeias.",
   "alt": "Jardineira de cabelo branco coloca ninfeias em um pequeno lago"
+ },
+ "jardineiro-gericino": {
+  "frase": "Faixa limpa,",
+  "destaque": "casa protegida.",
+  "alt": "Jardineiro de chapéu de palha rastela folhas secas ao lado de uma casa"
+ },
+ "jardineiro-engenheiro-leal": {
+  "frase": "Orquídea replantada",
+  "destaque": "na casca nova.",
+  "alt": "Jardineira de cabelo curto grisalho replanta uma orquídea rosa"
+ },
+ "jardineiro-pitangueiras": {
+  "frase": "Raiz solta,",
+  "destaque": "planta viva.",
+  "alt": "Jardineiro solta as raízes de uma planta tirada do vaso"
+ },
+ "jardineiro-catumbi": {
+  "frase": "Cor na sombra,",
+  "destaque": "sem precisar de sol.",
+  "alt": "Jardineiro idoso de óculos planta caládios em um quintal sombreado"
+ },
+ "jardineiro-cidade-universitaria": {
+  "frase": "Muda marcada,",
+  "destaque": "mata que volta.",
+  "alt": "Jardineira coloca uma estaca de madeira ao lado de mudas nativas"
+ },
+ "jardineiro-ribeira": {
+  "frase": "Banco lixado,",
+  "destaque": "verniz em dia.",
+  "alt": "Jardineiro de barba grisalha passa verniz em um banco de madeira à beira da baía"
+ },
+ "jardineiro-jabour": {
+  "frase": "Figo maduro",
+  "destaque": "colhido no quintal.",
+  "alt": "Jardineiro alto colhe figos roxos em uma figueira pequena"
+ },
+ "jardineiro-praca-da-bandeira": {
+  "frase": "Depois da chuva,",
+  "destaque": "folha lavada.",
+  "alt": "Jardineira de botas lava o barro dos arbustos com uma mangueira"
+ },
+ "jardineiro-saude": {
+  "frase": "Gerânio na janela,",
+  "destaque": "flor de novo.",
+  "alt": "Jardineira idosa retira flores secas de gerânios em uma janela"
+ },
+ "jardineiro-praia-da-bandeira": {
+  "frase": "Treliça firme,",
+  "destaque": "trepadeira leve.",
+  "alt": "Jardineiro de bigode prende uma treliça com flores cor-de-rosa na parede"
+ },
+ "jardineiro-sao-francisco-xavier": {
+  "frase": "Muda na água,",
+  "destaque": "raiz à vista.",
+  "alt": "Jardineira de óculos coloca mudas de jiboia em potes de vidro na janela"
+ },
+ "jardineiro-campo-dos-afonsos": {
+  "frase": "Gramado plano,",
+  "destaque": "sem buraco.",
+  "alt": "Jardineiro careca espalha areia sobre um gramado amplo"
+ },
+ "jardineiro-cidade-nova": {
+  "frase": "Terra peneirada,",
+  "destaque": "canteiro limpo.",
+  "alt": "Jardineira peneira terra sobre um carrinho de mão em um quintal"
+ },
+ "jardineiro-lapa": {
+  "frase": "Ráfis no pátio,",
+  "destaque": "ponta aparada.",
+  "alt": "Jardineiro de cabelo preso apara as pontas de uma palmeira-ráfis em vaso"
+ },
+ "jardineiro-cocota": {
+  "frase": "Aipim da roça",
+  "destaque": "no quintal.",
+  "alt": "Jardineiro de cabelo grisalho arranca raízes de mandioca da terra"
+ },
+ "jardineiro-leme": {
+  "frase": "Planta de praia",
+  "destaque": "na frente do prédio.",
+  "alt": "Jardineira de boné planta ipomeia-da-praia em um canteiro de areia"
+ },
+ "jardineiro-zumbi": {
+  "frase": "Curva de tijolo",
+  "destaque": "no gramado.",
+  "alt": "Jardineiro de barba ruiva assenta tijolos na borda de um canteiro curvo"
+ },
+ "jardineiro-grumari": {
+  "frase": "Cerca baixa,",
+  "destaque": "restinga em paz.",
+  "alt": "Jardineira de chapéu conserta uma cerca baixa de madeira junto da restinga"
+ },
+ "jardineiro-vigario-geral": {
+  "frase": "Amora no pé,",
+  "destaque": "doce no pote.",
+  "alt": "Jardineiro idoso de bigode branco colhe amoras em um quintal"
+ },
+ "jardineiro-complexo-do-alemao": {
+  "frase": "Pimenta em balde",
+  "destaque": "na laje.",
+  "alt": "Jardineira de tranças colhe pimentas vermelhas plantadas em baldes na laje"
  }
 }
