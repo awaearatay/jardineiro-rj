@@ -1,4 +1,4 @@
-# Ricardo de Albuquerque|Ricardo de Albuquerque|em|Zona Norte|grama
+# Ricardo de Albuquerque|Ricardo de Albuquerque|em|Zona Norte|
 T Jardineiro em Ricardo de Albuquerque, RJ
 D Jardineiro em Ricardo de Albuquerque, Zona Norte do Rio, para casa, vila e quintal: grama, poda, limpeza e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Ricardo de Albuquerque.
@@ -49,7 +49,7 @@ Q Vila com casa preservada pode pôr jardineira?|Pode haver regra sobre a fachad
 X Nelson Rodrigues e a Aldeia Campista, PUC-Rio|https://www.maxwell.vrac.puc-rio.br/30150/30150_4.PDF
 X Aldeia Campista, Wikipedia|https://en.wikipedia.org/wiki/Aldeia_Campista
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
-# Bairro de Fátima|Bairro de Fátima|no|Centro e arredores|vasos
+# Bairro de Fátima|Bairro de Fátima|no|Centro e arredores|
 T Jardineiro no Bairro de Fátima, Centro do RJ
 D Jardineiro no Bairro de Fátima, no Centro do Rio, para apartamento, prédio e sobrado: vasos, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para apartamentos, prédios e sobrados do Bairro de Fátima.
@@ -66,7 +66,7 @@ F plantio|Muda comprada em loja precisa de uma semana de adaptação à luz da c
 Q Moro no térreo e não bate sol. O que plantar?|Folhagem de sombra, com pouca água. Mande foto do lugar ao meio-dia.
 Q O pátio é do condomínio. Posso pôr vaso?|Precisa de acordo com o síndico, por ser área comum.
 Q Dá para carregar terra até o terceiro andar?|Dá, em sacos pequenos. Avise se não há elevador.
-# Arpoador|Arpoador|no|Zona Sul|vasos
+# Arpoador|Arpoador|no|Zona Sul|
 T Jardineiro no Arpoador, RJ | Varanda à beira-mar
 D Jardineiro no Arpoador para varanda à beira-mar, cobertura, prédio e hotel: vasos para maresia, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para varandas, coberturas e prédios do Arpoador.
@@ -84,7 +84,7 @@ F manutencao|Cobertura: revisão antes de frente fria, com vaso solto recolhido.
 Q Existe flor que aguente a frente do mar?|Poucas. Bromélia e algumas suculentas floridas resistem melhor, conforme o vento.
 Q Posso usar as plantas da pedra?|Não retire nada de lá, é área protegida. Mudas parecidas se compram em viveiro.
 Q Vidro na varanda resolve o sal?|Reduz bastante, mas esquenta. As plantas mudam junto.
-# Bairro Peixoto|Bairro Peixoto|no|Zona Sul|manutencao
+# Bairro Peixoto|Bairro Peixoto|no|Zona Sul|
 T Jardineiro no Bairro Peixoto, Copacabana, RJ
 D Jardineiro no Bairro Peixoto, em Copacabana, para prédio baixo, jardim de frente e apartamento: vasos, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para os prédios baixos e jardins do Bairro Peixoto.
@@ -102,7 +102,7 @@ F cerca|Arbusto atrás de grade antiga: poda por dentro e por fora, sem forçar 
 Q Prédio com oito apartamentos compensa contrato?|Compensa se a frequência for ajustada. Pode ser só mensal.
 Q A praça é cuidada por vocês?|Não. Ela é pública e aparece aqui como passeio.
 Q Podem copiar um jardim que vi na rua?|Usam a foto como ideia, adaptando ao sol do seu prédio.
-# Horto|Horto|no|Zona Sul|plantio
+# Horto|Horto|no|Zona Sul|
 T Jardineiro no Horto, Jardim Botânico, RJ
 D Jardineiro no Horto, junto ao Jardim Botânico do Rio, para casa, quintal úmido e pátio: plantio, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Horto, ao pé da floresta.
@@ -120,7 +120,7 @@ F cerca|Poda leve de galho baixo no próprio quintal. Árvore de mata, só com a
 Q Macaco mexe nas plantas. Como evitar?|Não ofereça comida, recolha fruta madura e feche o lixo. Planta sem fruto atrai menos.
 Q O Horto é uma loja de mudas?|Aqui falamos do bairro. O nome vem do antigo Horto Florestal.
 Q Por que minhas plantas têm fungo?|Excesso de umidade e pouco ar. Afaste os vasos e regue menos.
-# Usina|Usina|na|Zona Norte|cerca
+# Usina|Usina|na|Zona Norte|
 T Jardineiro na Usina, Tijuca, RJ | Casa e prédio
 D Jardineiro na Usina, na subida da Tijuca para o Alto da Boa Vista: casa de encosta, prédio e varanda, poda e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e varandas da Usina, na Tijuca.
@@ -138,7 +138,7 @@ F reparos|Portão de madeira na serra incha com a umidade. Verniz e folga resolv
 Q Raiz no muro de pedra: quem avalia?|Se já é grossa, um engenheiro deve olhar antes de qualquer corte.
 Q Orquídea vai bem na Usina?|O clima ajuda. Pendure em lugar claro, ventilado e sem água no fundo.
 Q Usina é bairro oficial?|É uma parte conhecida da Tijuca. Mande a rua com o orçamento.
-# Muda|Muda|na|Zona Norte|manutencao
+# Muda|Muda|na|Zona Norte|
 T Jardineiro na Muda, Tijuca, RJ | Prédio e casa
 D Jardineiro na Muda, na Tijuca, para prédio com jardim de entrada, casa, vila e varanda: poda, vasos e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, casas e vilas da Muda, na Tijuca.
@@ -156,7 +156,7 @@ F plantio|Embaixo da copa: forração de sombra em vez de grama.
 Q Folha seca pode ficar no canteiro?|Uma camada fina protege a terra. Grossa, abafa e junta bicho.
 Q Podam a árvore da calçada?|Não. O pedido é na Prefeitura.
 Q Vocês vendem mudas na Muda?|O serviço é de jardinagem. As mudas podem entrar no orçamento do plantio.
-# Boca do Mato|Boca do Mato|na|Zona Norte|limpeza
+# Boca do Mato|Boca do Mato|na|Zona Norte|
 T Jardineiro na Boca do Mato, Méier, RJ | Quintal
 D Jardineiro na Boca do Mato, entre Méier e Lins, para casa em ladeira, vila e quintal: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais em ladeira da Boca do Mato.
@@ -173,7 +173,7 @@ F plantio|Aproveite o fresco: café, jabuticaba e samambaia se dão bem em meia-
 Q Posso limpar o mato da encosta atrás de casa?|Fora do seu terreno, não. Área protegida exige autorização.
 Q Aparece cobra em quintal assim?|Pode aparecer. Mantenha a grama baixa, sem entulho, e chame os bombeiros se vir uma.
 Q Pé de café dá fruto em casa?|Pode dar, com meia-sombra, terra rica e alguns anos de espera.
-# Vale Encantado|Vale Encantado|no|Zona Norte|plantio
+# Vale Encantado|Vale Encantado|no|Zona Norte|
 T Jardineiro no Vale Encantado, Alto da Boa Vista
 D Jardineiro no Vale Encantado, no Alto da Boa Vista, RJ, para casa, sítio e horta: plantio, limpeza, poda e reparos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, sítios e hortas do Vale Encantado.
@@ -191,7 +191,7 @@ F reparos|Latada para trepadeira de horta, em bambu tratado ou madeira resistent
 Q Dá para plantar flor de corte no vale?|Em pequena escala, em área já aberta e com sol, sim.
 Q Podem abrir um terreno para horta?|Não em mata. Só em área de uso regular já existente.
 Q Como é o acesso?|Depende da estrada e da chuva. Combine o ponto e o melhor horário.
-# Gávea Pequena|Gávea Pequena|na|Zona Norte|grama
+# Gávea Pequena|Gávea Pequena|na|Zona Norte|
 T Jardineiro na Gávea Pequena, RJ | Casa com jardim
 D Jardineiro na Gávea Pequena, no Alto da Boa Vista, RJ, para casa grande, gramado e jardim de mata: grama e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e grandes jardins da Gávea Pequena.

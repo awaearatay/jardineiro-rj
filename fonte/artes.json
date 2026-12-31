@@ -865,5 +865,105 @@
   "frase": "Pimenta em balde",
   "destaque": "na laje.",
   "alt": "Jardineira de tranças colhe pimentas vermelhas plantadas em baldes na laje"
+ },
+ "jardineiro-mare": {
+  "frase": "Rega de barbante,",
+  "destaque": "vaso sem sede.",
+  "alt": "Jardineira de cabelo cacheado leva água de um pote para vasos na porta de casa"
+ },
+ "jardineiro-galeao": {
+  "frase": "Tapete amarelo",
+  "destaque": "sem cortador.",
+  "alt": "Jardineiro de cavanhaque planta forração de flores amarelas ao longo de um acesso"
+ },
+ "jardineiro-caju": {
+  "frase": "Caju maduro",
+  "destaque": "colhido na hora.",
+  "alt": "Jardineiro colhe cajus vermelhos em um cajueiro baixo"
+ },
+ "jardineiro-pequena-africa": {
+  "frase": "Quiabo no quintal,",
+  "destaque": "memória na mesa.",
+  "alt": "Jardineira idosa de tranças grisalhas colhe quiabos em um quintal"
+ },
+ "jardineiro-parada-de-lucas": {
+  "frase": "Abacate no cesto,",
+  "destaque": "pé no chão.",
+  "alt": "Jardineiro de boné colhe abacates com uma vara de cesto"
+ },
+ "jardineiro-cidade-de-deus": {
+  "frase": "Oliveira em vaso",
+  "destaque": "na porta de casa.",
+  "alt": "Jardineira poda uma pequena oliveira em vaso de barro"
+ },
+ "jardineiro-santo-cristo": {
+  "frase": "Girassol amarrado,",
+  "destaque": "quintal aceso.",
+  "alt": "Jardineira ruiva amarra um girassol alto em uma estaca de bambu"
+ },
+ "jardineiro-engenho-da-rainha": {
+  "frase": "Ave-do-paraíso",
+  "destaque": "entre os prédios.",
+  "alt": "Jardineiro de óculos corta folhas velhas de uma estrelítzia"
+ },
+ "jardineiro-vaz-lobo": {
+  "frase": "Violeta florida",
+  "destaque": "na varanda.",
+  "alt": "Jardineira grisalha rega violetas-africanas em uma mesa de varanda"
+ },
+ "jardineiro-manguinhos": {
+  "frase": "Batata-doce",
+  "destaque": "direto do canteiro.",
+  "alt": "Jardineiro jovem colhe batatas-doces em um canteiro comunitário"
+ },
+ "jardineiro-ricardo-de-albuquerque": {
+  "frase": "Canteiro de tábua",
+  "destaque": "pronto num dia.",
+  "alt": "Jardineiro parafusa tábuas de um canteiro elevado de madeira"
+ },
+ "jardineiro-bairro-de-fatima": {
+  "frase": "Flor-de-maio",
+  "destaque": "no pátio do prédio.",
+  "alt": "Jardineira de trança pendura um vaso de flor-de-maio em um pátio interno"
+ },
+ "jardineiro-arpoador": {
+  "frase": "Clúsia na frente,",
+  "destaque": "vento mais calmo.",
+  "alt": "Jardineiro planta clúsia em uma jardineira de terraço de frente para o mar"
+ },
+ "jardineiro-bairro-peixoto": {
+  "frase": "Manacá-de-cheiro",
+  "destaque": "na frente do prédio.",
+  "alt": "Jardineira poda um manacá-de-cheiro com flores roxas e brancas"
+ },
+ "jardineiro-horto": {
+  "frase": "Bola de musgo,",
+  "destaque": "jardim sem vaso.",
+  "alt": "Jardineira envolve a raiz de uma samambaia com musgo e linha"
+ },
+ "jardineiro-usina": {
+  "frase": "Galho em três cortes,",
+  "destaque": "tronco inteiro.",
+  "alt": "Jardineiro de barba preta serra um galho baixo com serrote de mão"
+ },
+ "jardineiro-muda": {
+  "frase": "Mudar de lugar",
+  "destaque": "sem perder a planta.",
+  "alt": "Jardineiro leva um arbusto com o torrão enrolado em juta para a cova nova"
+ },
+ "jardineiro-boca-do-mato": {
+  "frase": "Juçara na borda,",
+  "destaque": "fruta para os pássaros.",
+  "alt": "Jardineira de chapéu planta uma muda de palmeira na borda da mata"
+ },
+ "jardineiro-vale-encantado": {
+  "frase": "Palma colhida",
+  "destaque": "de manhã cedo.",
+  "alt": "Jardineira de rabo de cavalo corta hastes de palma cor-de-rosa"
+ },
+ "jardineiro-gavea-pequena": {
+  "frase": "Ponte revisada,",
+  "destaque": "passo seguro.",
+  "alt": "Jardineiro troca uma tábua de uma ponte de madeira sobre um riacho"
  }
 }

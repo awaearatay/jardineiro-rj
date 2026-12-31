@@ -17023,7 +17023,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-mare.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "A Maré nasceu sobre aterro e palafita, na beira da baía. O chão é novo, com sal e entulho em muitos pontos. Planta direto na terra pode sofrer; em vaso ou canteiro com terra nova, vai bem.",
    "Perto da orla há parque e praia artificial, sinais de que o bairro quer verde. Nas ruas estreitas, a trepadeira entre duas casas faz uma sombra que todo mundo usa, se os vizinhos concordarem."
@@ -17077,6 +17077,10 @@
    [
     "Atendem ONG e escola?",
     "Pode consultar com autorização e um responsável no local."
+   ],
+   [
+    "Barbante sintético funciona?",
+    "Não. O náilon não conduz água. Use algodão, tira de malha velha ou cadarço de algodão, e molhe o fio antes de instalar."
    ]
   ],
   "titulo": "Jardineiro na Maré, RJ | Casa, laje e projeto",
@@ -17089,6 +17093,32 @@
    "Caju",
    "Bonsucesso",
    "Olaria"
+  ],
+  "blocos": [
+   [
+    "Bairro que nasceu na água",
+    [
+     "O nome vem do vaivém da baía sob as palafitas, erguidas a partir dos anos 1940 em área de pântano e mangue. Quem morava ali aprendeu a conviver com água na hora errada. No vaso é parecido: a planta sofre menos com pouca água constante do que com enchente e seca alternadas."
+    ]
+   ],
+   [
+    "Rega de barbante",
+    [
+     "Corte um fio de algodão grosso. Enterre uma ponta a cinco centímetros e deixe a outra no fundo de um pote com água, um pouco acima do vaso. A terra puxa o que precisa. Um litro dura perto de uma semana em planta média de sombra."
+    ]
+   ],
+   [
+    "Tampe o pote",
+    [
+     "Água aberta vira criadouro de mosquito em poucos dias. Use tampa com um furo só para o fio, ou cubra com tela fina bem amarrada. Teste o sistema dois dias antes de viajar. Suculenta e cacto ficam de fora, porque não gostam de umidade contínua."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -17336,7 +17366,7 @@
   "prep": "no",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-galeao.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "O Galeão ocupa boa parte da Ilha com o aeroporto e áreas da Aeronáutica. Há também vila de casas, hotel e empresa de logística. Para quem recebe visitante, o jardim da entrada é o primeiro retrato da cidade.",
    "Área aberta, vento e muito sol favorecem gramado grande e palmeira. Perto de pista existem regras próprias de altura e de atração de aves, então empresa da região deve checar antes de plantar árvore de fruta."
@@ -17390,6 +17420,10 @@
    [
     "Atendem as vilas residenciais?",
     "Sim, mediante consulta sobre o acesso."
+   ],
+   [
+    "Dá para misturar com grama comum?",
+    "Ela costuma vencer a grama em poucos anos. É melhor separar as duas com uma faixa de tijolo ou de pedrisco."
    ]
   ],
   "titulo": "Jardineiro no Galeão, Ilha do Governador, RJ",
@@ -17399,6 +17433,32 @@
   "vizinhos": [
    "Portuguesa",
    "Jardim Guanabara"
+  ],
+  "blocos": [
+   [
+    "O navio que batizou a ponta",
+    [
+     "Na Ponta do Galeão foi construído, no século 17, o Padre Eterno, tido então como o maior navio do mundo. O lugar continua grande e aberto. Para cobrir faixa extensa de terra sem passar cortador toda semana, uma boa saída é a grama-amendoim."
+    ]
+   ],
+   [
+    "Grama-amendoim, tapete amarelo",
+    [
+     "Não é grama, é uma leguminosa rasteira. Dá flor amarela quase o ano todo e ajuda a pôr nitrogênio na terra. Plante mudas a cada vinte centímetros, com sol. Fecha em três ou quatro meses. Uma ou duas aparadas por ano bastam."
+    ]
+   ],
+   [
+    "Onde ela não serve",
+    [
+     "Não aguenta pisada frequente nem carro. Avança sobre canteiro vizinho, então precisa de borda firme. A flor chama abelha: evite junto da piscina e de área onde se anda descalço. Em ladeira e canteiro central de acesso, vai muito bem."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -17647,7 +17707,7 @@
   "prep": "no",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-caju.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "O Caju já teve praia de banho e chácara de rei. Hoje convive com porto, estaleiro e caminhão, e com comunidades antigas de pescadores. O nome lembra o cajueiro, planta brasileira que gosta exatamente de sol, areia e brisa.",
    "Um cajueiro anão em quintal ou pátio é uma homenagem que dá fruta. Precisa de espaço para a copa, sol pleno e solo que escoe. Em pátio de empresa, faz sombra sem levantar muito."
@@ -17701,6 +17761,10 @@
    [
     "Atendem empresa do porto?",
     "Pode consultar com regra de acesso e segurança."
+   ],
+   [
+    "Flor do cajueiro ficou preta. O que é?",
+    "Quase sempre é fungo de tempo úmido. Abra a copa para o vento passar, retire as pontas secas e evite molhar a florada."
    ]
   ],
   "titulo": "Jardineiro no Caju, bairro do Rio | Casa e empresa",
@@ -17713,6 +17777,32 @@
    "Manguinhos",
    "Benfica",
    "Vasco da Gama"
+  ],
+  "blocos": [
+   [
+    "Cajueiro nas chácaras",
+    [
+     "A explicação mais repetida para o nome são os muitos cajueiros das chácaras. Outra versão fala de um morro com formato de castanha. De um jeito ou de outro, quem tem um pé em casa precisa saber o que fazer com a parte de cima e com a parte de baixo da fruta."
+    ]
+   ],
+   [
+    "O fruto é a castanha",
+    [
+     "A polpa suculenta é só o cabo inchado. O fruto de verdade é a castanha, e a casca dela solta um óleo que queima a pele. Nunca morda nem torre em casa: a fumaça também irrita. Para uso doméstico, aproveite a polpa e descarte a castanha com luva."
+    ]
+   ],
+   [
+    "Safra e poda",
+    [
+     "No Rio, o cajueiro costuma frutificar entre a primavera e o verão. Colha quando a polpa se solta com leve torção, pois ela não amadurece fora do pé e estraga em um ou dois dias. Pode logo depois da safra, tirando ramo seco e o que arrasta no chão."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -17840,7 +17930,7 @@
   "prep": "na",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-pequena-africa.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "A Pequena África é a parte da zona portuária marcada pela história da população negra no Rio: Valongo, Pedra do Sal, casas de samba e de axé. Muitas plantas de quintal vieram com essa história, da arruda ao dendê, do abre-caminho à guiné.",
    "Cuidar de um pátio aqui é respeitar o que está plantado e perguntar antes de tirar. Uma planta que parece mato pode ter uso e significado para quem vive na casa."
@@ -17899,6 +17989,10 @@
    [
     "Fazem placas com nomes das plantas?",
     "Pode ser combinado como parte do plantio, em modelo simples."
+   ],
+   [
+    "Posso guardar semente do meu quiabo?",
+    "Sim. Deixe dois frutos secarem no pé até ficarem marrons, abra, separe as sementes e guarde em vidro fechado, em lugar fresco."
    ]
   ],
   "titulo": "Jardineiro na Pequena África, RJ | Sobrado e pátio",
@@ -17910,6 +18004,32 @@
    "Saúde",
    "Centro",
    "Santo Cristo"
+  ],
+  "blocos": [
+   [
+    "O nome dado por um artista",
+    [
+     "Foi o compositor e pintor Heitor dos Prazeres quem chamou a região de Pequena África. O Cais do Valongo, construído em 1811, reapareceu numa escavação em 2011 e virou patrimônio mundial em 2017. A memória também está na panela, e o quiabo veio da África."
+    ]
+   ],
+   [
+    "Quiabo no quintal",
+    [
+     "Semeie direto no lugar, de agosto a fevereiro, depois de deixar a semente de molho por uma noite. Um palmo e meio entre as plantas. Ele chega a dois metros, abre flor amarela parecida com hibisco e começa a dar em uns sessenta dias."
+    ]
+   ],
+   [
+    "O ponto da colheita",
+    [
+     "Colha a cada dois dias, quando o fruto tem o tamanho do dedo indicador. Passou disso, fica fibroso e o pé para de produzir. O teste é quebrar a ponta: se estala, está bom. Use manga comprida, porque os pelos da planta coçam."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História da Pequena África, Brasil de Fato",
+    "https://www.brasildefato.com.br/2024/08/10/memoria-e-legado-da-escravidao-conheca-a-historia-da-pequena-africa-no-rio"
+   ]
   ]
  },
  {
@@ -18157,7 +18277,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-parada-de-lucas.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O nome vem da parada de trem nas terras de um lavrador chamado Lucas. De lavoura sobrou pouco, mas muita casa tem o pé de fruta e a couve no canto. Perto da Avenida Brasil, os pátios de empresa completam o cenário.",
    "Couve é boa conselheira. Se ela cresce bonita, a terra presta. Se fica miúda e furada, falta adubo ou sobra praga. Antes de comprar flor, veja como anda a couve."
@@ -18211,6 +18331,10 @@
    [
     "Atendem empresa na Avenida Brasil?",
     "Sim, mediante consulta de acesso e horário."
+   ],
+   [
+    "Meu abacateiro floresce e não segura fruta. Por quê?",
+    "Pode faltar outra variedade por perto para a polinização, ou água na florada. Queda de boa parte dos frutinhos, porém, é normal."
    ]
   ],
   "titulo": "Jardineiro em Parada de Lucas, RJ | Casa e pátio",
@@ -18221,6 +18345,32 @@
    "Cordovil",
    "Vigário Geral",
    "Irajá"
+  ],
+  "blocos": [
+   [
+    "O agricultor que doou o terreno",
+    [
+     "José Lucas de Almeida plantava nestas terras e cedeu uma parte para a parada do trem. Em 1949, a estação passou a ter o nome dele. Uma árvore que combina com quintal de agricultor é o abacateiro, desde que haja espaço de verdade para ela."
+    ]
+   ],
+   [
+    "Pé de abacate não é para qualquer lote",
+    [
+     "A copa passa dos dez metros e a raiz odeia terra encharcada. Precisa de oito metros livres e distância de casa e fio. Compre muda enxertada: dá em três ou quatro anos. A planta do caroço no copo pode levar mais de sete, e o fruto é surpresa."
+    ]
+   ],
+   [
+    "Colher do chão",
+    [
+     "Use vara com cesto na ponta, sem subir na árvore. Corte deixando um pedacinho do cabo, que evita a podridão. O abacate amadurece fora do pé, em cinco a dez dias. Para acelerar, feche em saco de papel junto com uma banana."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -18589,7 +18739,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-cidade-de-deus.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "A Cidade de Deus foi planejada com pequenas praças entre as quadras, muitas com nome bíblico: Adão, Eli, Jaco. Cada pracinha é um quintal dividido por dezenas de casas. Quando alguém adota uma árvore, a sombra é de todos.",
    "Dentro de casa, o quintal original quase sempre virou cômodo. Sobrou a frente, com um metro de terra ou de cimento. Um vaso grande de cada lado da porta já muda a chegada."
@@ -18643,6 +18793,10 @@
    [
     "Horta de quadra: como começar?",
     "Um canteiro, três famílias e uma escala de rega. Depois cresce."
+   ],
+   [
+    "As folhas da oliveira estão caindo. É sede?",
+    "Costuma ser o contrário: terra molhada demais ou pouca luz. Confira o furo do vaso e mude para o ponto mais ensolarado da frente."
    ]
   ],
   "titulo": "Jardineiro na Cidade de Deus, RJ | Casa e praça",
@@ -18655,6 +18809,32 @@
    "Jacarepaguá",
    "Gardênia Azul",
    "Pechincha"
+  ],
+  "blocos": [
+   [
+    "Um bairro com ruas da Bíblia",
+    [
+     "A Cidade de Deus foi criada nos anos 1960, no governo Carlos Lacerda, para receber famílias removidas de favelas. As ruas ganharam nomes bíblicos. Se for para escolher uma planta que converse com isso, a oliveira em vaso é bonita, resistente e cabe na porta."
+    ]
+   ],
+   [
+    "Oliveira em clima quente",
+    [
+     "Ela vive bem no Rio, mas quase não dá azeitona, porque falta frio. Conte com a folha prateada, não com a colheita. Precisa de sol direto por seis horas, vaso de quarenta litros e terra com bastante areia. Regue só quando secar até a metade."
+    ]
+   ],
+   [
+    "Poda de vaso",
+    [
+     "No fim do inverno, tire os brotos da base e abra o meio da copa. Uma planta com tronco limpo e bola solta em cima ocupa pouco e não encosta em quem passa. Troque a camada de cima da terra uma vez por ano, com composto."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -18663,7 +18843,7 @@
   "prep": "no",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-santo-cristo.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O Santo Cristo vive duas épocas ao mesmo tempo. Junto da orla sobem condomínios com área de lazer no alto da garagem. No Morro do Pinto, sobrados e casas seguem com quintal, gato e vista da ponte.",
    "Jardim sobre garagem tem pouca terra e muita exigência: raiz contida, água que escoa, planta que não cresça demais. No morro, a terra é antiga e boa. O problema é chegar com o material."
@@ -18717,6 +18897,10 @@
    [
     "Atendem o Morro do Pinto?",
     "Mediante consulta com a rua e o acesso."
+   ],
+   [
+    "Quanto dura a flor?",
+    "De dez dias a três semanas. Para ter sempre, semeie um punhado a cada quinze dias. Depois da flor, deixe o miolo secar para os passarinhos."
    ]
   ],
   "titulo": "Jardineiro no Santo Cristo, RJ | Prédio e sobrado",
@@ -18729,6 +18913,32 @@
    "Cidade Nova",
    "São Cristóvão",
    "Centro"
+  ],
+  "blocos": [
+   [
+    "Igreja de 1872, chão de 1879",
+    [
+     "O nome veio da Igreja de Santo Cristo dos Milagres, erguida em 1872. Boa parte do terreno em volta apareceu depois, com os aterros iniciados em 1879. No alto do morro, onde o sol bate sem barreira, uma flor rápida muda o quintal em dois meses: o girassol."
+    ]
+   ],
+   [
+    "Do grão à flor",
+    [
+     "Semeie a dois centímetros, já no lugar definitivo, porque ele não gosta de mudança. Sol o dia todo. A variedade anã cabe em vaso de dez litros. A gigante passa de dois metros e pede estaca de bambu desde os quarenta centímetros, com nó folgado."
+    ]
+   ],
+   [
+    "Girassol olha mesmo para o sol?",
+    [
+     "Só enquanto é jovem. O botão acompanha a luz ao longo do dia, mas a flor aberta fica parada, em geral voltada para o nascente. Plante pensando nisso: se a janela fica a oeste do canteiro, você verá as flores de frente."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -18737,7 +18947,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-engenho-da-rainha.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "O nome guarda a memória da propriedade ligada a Carlota Joaquina. Hoje há conjuntos grandes, com muito espaço entre os prédios: só 18% do bairro é construção. Esse espaço pode ser gramado, horta, sombra ou depósito de sofá velho.",
    "Em área grande, o truque é não tratar tudo igual. Perto das portas, jardim cuidado. No meio, grama rústica e árvores. Nas bordas, arbusto que fecha. O custo cai e o resultado aparece."
@@ -18791,6 +19001,10 @@
    [
     "Removem sofá e entulho?",
     "Não. Isso é coleta especial. O jardim entra depois."
+   ],
+   [
+    "Minha estrelítzia só dá folha. O que falta?",
+    "Em geral, sol. Também pode ser touceira jovem ou recém-dividida. Mude para lugar aberto e espere dois verões."
    ]
   ],
   "titulo": "Jardineiro no Engenho da Rainha, RJ | Conjunto",
@@ -18803,6 +19017,32 @@
    "Olaria",
    "Pilares",
    "Vila Kosmos"
+  ],
+  "blocos": [
+   [
+    "A quarta parte de Carlota",
+    [
+     "A rainha Carlota Joaquina comprou um quarto do Engenho da Pedra, com casa de quinze quartos. Existe uma planta batizada em honra de outra rainha Carlota, a da Inglaterra: a estrelítzia, ou ave-do-paraíso. É ótima para gramado grande entre prédios."
+    ]
+   ],
+   [
+    "Estrelítzia sem segredo",
+    [
+     "Sol pleno, terra que escoa e paciência, pois a muda demora uns três anos para florir. Depois aguenta seca, vento e pouco cuidado. Deixe um metro e meio em volta. A flor laranja e azul dura muito, no pé ou no vaso da portaria."
+    ]
+   ],
+   [
+    "Limpeza que faz florir",
+    [
+     "Folha velha e haste seca saem cortadas rente à base, com faca ou tesoura longa. Isso abre luz para o centro. Não raspe a touceira nem corte as folhas pela metade: a ponta rasgada pelo vento é normal e não prejudica em nada."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -18811,7 +19051,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-vaz-lobo.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "Vaz Lobo é pequeno e fica no encontro de três avenidas. Saindo delas, a rua volta a ser de casa, com varanda de piso vermelho, cadeira de ferro e samambaia. É uma imagem do subúrbio carioca que muita gente quer de volta.",
    "Samambaia bonita tem segredo simples: claridade sem sol direto, terra úmida e nada de vento encanado. Quem pendura no corredor de vento varre folha seca todo dia."
@@ -18865,6 +19105,10 @@
    [
     "Fazem a varanda inteira?",
     "Sim. Mande foto geral, número de vasos e o horário do sol."
+   ],
+   [
+    "Violeta parou de florir. Tem jeito?",
+    "Gire o vaso toda semana, retire flores secas e adube fraco uma vez por mês. Se o caule subiu demais, replante mais fundo."
    ]
   ],
   "titulo": "Jardineiro em Vaz Lobo, RJ | Casa, vila e varanda",
@@ -18877,6 +19121,32 @@
    "Vicente de Carvalho",
    "Turiaçu",
    "Cavalcanti"
+  ],
+  "blocos": [
+   [
+    "A chácara do capitão-tenente",
+    [
+     "O bairro guarda o sobrenome de José Maria Vaz Lobo, dono de uma chácara de café no cruzamento com a Estrada de Irajá. Da chácara ficaram as varandas. E na mesinha da varanda, poucas flores resolvem tanto em tão pouco espaço quanto a violeta."
+    ]
+   ],
+   [
+    "Violeta-africana, vaso de dez centímetros",
+    [
+     "Quer muita claridade e nenhum sol direto. Molhe a terra pela borda ou ponha água no pratinho por vinte minutos e jogue fora a sobra. Água fria na folha deixa mancha clara. Vaso pequeno é de propósito: com a raiz justa, ela floresce mais."
+    ]
+   ],
+   [
+    "Uma folha vira planta",
+    [
+     "Corte uma folha sadia com três centímetros de cabo e enterre só o cabo, inclinado, em terra leve. Cubra com copo transparente. Em dois meses brotam filhotes na base. É presente simples, barato e fácil de multiplicar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -18885,7 +19155,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-manguinhos.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Manguinhos tem no nome o mangue que existia antes dos aterros. Hoje abriga um castelo de ciência, conjuntos e comunidades, e ficou conhecido por uma grande horta urbana. É prova de que se colhe comida boa mesmo no meio da cidade.",
    "Solo de aterro precisa de análise ou de canteiro com terra nova. Feito isso, o resto é sol, água e gente comprometida. Horta sem dono seca em duas semanas."
@@ -18939,6 +19209,10 @@
    [
     "Vocês têm ligação com a Fiocruz?",
     "Não. O parque é citado como passeio."
+   ],
+   [
+    "A folha da batata-doce se come?",
+    "Sim, refogada, como espinafre. Colha as pontas novas sem exagero, para não atrasar a raiz."
    ]
   ],
   "titulo": "Jardineiro em Manguinhos, RJ | Casa e projeto",
@@ -18951,6 +19225,36 @@
    "Bonsucesso",
    "Caju",
    "Higienópolis"
+  ],
+  "blocos": [
+   [
+    "Duas toneladas por mês",
+    [
+     "A horta comunitária de Manguinhos começou em 2013 e, segundo reportagem do Diário do Rio, chegou a render cerca de duas toneladas de alimento por mês. Quiabo, couve e batata-doce estão entre as culturas. A batata-doce, aliás, é a melhor aula para quem começa."
+    ]
+   ],
+   [
+    "Batata-doce por rama",
+    [
+     "Corte pontas de rama com trinta centímetros e enterre dois terços, em leira alta de terra fofa. Sol pleno. Regue nas primeiras três semanas e depois só na seca. A folhagem fecha o chão e abafa o mato sozinha. A colheita vem entre quatro e cinco meses."
+    ]
+   ],
+   [
+    "Não plantar sempre a mesma coisa",
+    [
+     "Repetir a cultura no mesmo canteiro junta praga e cansa a terra. Faça um rodízio simples: raiz, depois folha, depois feijão, e volte ao começo. Anote na placa do canteiro o que saiu e quando. Em grupo, essa anotação evita muita confusão."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Horta de Manguinhos, Diário do Rio",
+    "https://diariodorio.com/horta-de-manguinhos-produz-2-toneladas-de-alimentos-por-mes/"
+   ],
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -18959,7 +19263,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-ricardo-de-albuquerque.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Ricardo de Albuquerque é bairro de trem e de casa térrea, vizinho de Anchieta e das grandes áreas verdes de Deodoro. Nome comprido, rua curta. O quintal de trás guarda o que a família juntou em anos: pé de fruta, varal, galinheiro que já não tem galinha.",
    "Antes de plantar, vale liberar. Tirar uma estrutura velha de madeira do fundo pode render dez metros de sol, e o canteiro que não vingava passa a vingar."
@@ -19018,6 +19322,10 @@
    [
     "Fazem visita em dia útil?",
     "Sim, e outros dias dependem da agenda."
+   ],
+   [
+    "Quanta terra cabe nessa caixa?",
+    "Seiscentos litros. São uns doze sacos de cinquenta litros. Encher até a metade com folha e galho miúdo reduz bem a compra."
    ]
   ],
   "titulo": "Jardineiro em Ricardo de Albuquerque, RJ",
@@ -19030,6 +19338,32 @@
    "Parque Anchieta",
    "Guadalupe",
    "Vila Militar"
+  ],
+  "blocos": [
+   [
+    "Diretor de ferrovia e poeta",
+    [
+     "A estação de 1913 homenageou José Ricardo de Albuquerque, que dirigiu a ferrovia e escrevia versos. Perto de linha de trem, muita gente usa dormente velho para fazer canteiro. Fica bonito, mas há um cuidado importante antes de plantar comida ali."
+    ]
+   ],
+   [
+    "Dormente antigo, só para flor",
+    [
+     "A madeira de trilho costuma ter sido tratada com creosoto, um óleo tóxico. Não use em horta, em banco nem onde criança brinca, e nunca queime. Para verdura, prefira tábua nova sem tratamento, tijolo ou bloco. Dura menos, mas é seguro."
+    ]
+   ],
+   [
+    "Uma caixa de um metro por dois",
+    [
+     "Quatro tábuas de trinta centímetros de altura, parafuso galvanizado e uma ripa em cada canto, por dentro. Forre o lado interno com plástico grampeado, sem tapar o fundo. Ponha papelão no chão para segurar o mato e encha com terra e composto."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -19167,7 +19501,7 @@
   "prep": "no",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-bairro-de-fatima.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "O Bairro de Fátima é um pedaço residencial encostado na subida de Santa Teresa. Prédios de poucos andares, padaria, vizinho que se cumprimenta. Muitos apartamentos dão para um pátio interno, onde a luz chega só por cima.",
    "Nesse pátio, quem está no térreo tem sombra, e quem está no último andar tem sol. A mesma planta não serve para os dois. Trocar mudas entre vizinhos ajuda cada uma a achar o seu lugar."
@@ -19221,6 +19555,10 @@
    [
     "Dá para carregar terra até o terceiro andar?",
     "Dá, em sacos pequenos. Avise se não há elevador."
+   ],
+   [
+    "Quanto tempo vive uma flor-de-maio?",
+    "Décadas, se não apodrecer. Há vasos que passam de mãe para filha. Troque a terra a cada dois ou três anos."
    ]
   ],
   "titulo": "Jardineiro no Bairro de Fátima, Centro do RJ",
@@ -19233,6 +19571,32 @@
    "Lapa",
    "Catumbi",
    "Cidade Nova"
+  ],
+  "blocos": [
+   [
+    "Nascido em um 13 de maio",
+    [
+     "O bairro foi fundado em 13 de maio de 1935 por imigrantes portugueses, na data de Nossa Senhora de Fátima. A praça lembra Aguirre Cerda, ex-presidente do Chile. Também em maio floresce uma planta perfeita para pátio de prédio antigo."
+    ]
+   ],
+   [
+    "Flor-de-maio no pendente",
+    [
+     "É um cacto que nasceu na Mata Atlântica, sobre as árvores. Por isso quer meia-sombra e terra leve, com casca de pinus. Diferente dos parentes de deserto, gosta de rega regular. Reduza a água em março e abril para ela preparar os botões."
+    ]
+   ],
+   [
+    "Botão que cai antes de abrir",
+    [
+     "Quase sempre foi mudança de lugar. Quando os botões aparecerem, não gire nem troque o vaso de canto até a florada terminar. Vento encanado e terra seca também derrubam. Depois das flores, destaque uns gomos e plante: cada pedaço pega."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Bairro de Fátima, Bafafá Rio",
+    "https://bafafa.com.br/turismo/bairros/bairro-de-fatima-microbairro-no-centro-do-rio"
+   ]
   ]
  },
  {
@@ -19241,7 +19605,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-arpoador.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "No Arpoador, o mar está dos dois lados. A gente bate palma para o pôr do sol na pedra, e a varanda recebe borrifo de sal no mesmo dia. Planta de folha fina não resiste a uma semana de ressaca.",
    "A própria pedra dá a lista do que funciona: bromélia, cacto, clúsia, tudo baixo e de folha dura. Copiar esse desenho em vaso é mais bonito e mais barato do que trocar flor queimada todo mês."
@@ -19300,6 +19664,10 @@
    [
     "Vidro na varanda resolve o sal?",
     "Reduz bastante, mas esquenta. As plantas mudam junto."
+   ],
+   [
+    "Clúsia precisa de muita poda?",
+    "Duas por ano. Use tesoura, cortando galho por galho, porque a máquina rasga a folha grossa e deixa a borda marrom."
    ]
   ],
   "titulo": "Jardineiro no Arpoador, RJ | Varanda à beira-mar",
@@ -19312,6 +19680,32 @@
    "Lagoa",
    "Leblon",
    "Botafogo"
+  ],
+  "blocos": [
+   [
+    "Pedra de vigia",
+    [
+     "Os arpoadores subiam na pedra para avistar baleias, e um mapa francês de 1751 já traz a Ponta do Arpoador. O lugar foi tombado em 1989. Nos últimos anos, Joel Rodrigues e Fernanda Cubiaco vêm replantando a vegetação em volta."
+    ]
+   ],
+   [
+    "Clúsia como para-vento",
+    [
+     "Folha grossa, encerada, que não queima com maresia. Em jardineira de cinquenta centímetros de fundura, uma fila com sessenta centímetros entre plantas fecha em um ano e meio. Atrás dela, espécies mais delicadas passam a ter chance."
+    ]
+   ],
+   [
+    "Vento filtrado é melhor que barrado",
+    [
+     "Parede sólida cria redemoinho e joga o ar por cima, com mais força. Planta deixa passar uma parte e acalma o resto. Mantenha a clúsia mais aberta embaixo, sem podar em bloco maciço. E confira o peso: jardineira cheia e molhada só com laje avaliada."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "A Pedra do Arpoador, Rio Memórias",
+    "https://riomemorias.com.br/the-arpoador-rock/"
+   ]
   ]
  },
  {
@@ -19320,7 +19714,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-bairro-peixoto.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O Bairro Peixoto é a Copacabana de poucos andares. Os prédios baixos fazem roda em volta de uma praça e muitos guardam jardim de frente, com grade antiga e portaria pequena. Aqui a altura deixa o sol descer até o canteiro.",
    "Um jardim de seis metros por dois, na frente do prédio, vê mais gente que a sala do síndico. Ele pede escolha: uma planta principal, uma forração e nada além."
@@ -19379,6 +19773,10 @@
    [
     "Podem copiar um jardim que vi na rua?",
     "Usam a foto como ideia, adaptando ao sol do seu prédio."
+   ],
+   [
+    "Manacá-de-cheiro e manacá-da-serra são iguais?",
+    "Não. O da serra é uma árvore maior, de flor grande e sem perfume forte. Para canteiro estreito, escolha o de cheiro."
    ]
   ],
   "titulo": "Jardineiro no Bairro Peixoto, Copacabana, RJ",
@@ -19391,6 +19789,32 @@
    "Lagoa",
    "Humaitá",
    "Ipanema"
+  ],
+  "blocos": [
+   [
+    "Três andares por vontade do dono",
+    [
+     "Em 1938, o comerciante português Paulo Felisberto Peixoto da Fonseca doou sua chácara a instituições de caridade e fixou o limite de três andares. A regra depois ficou mais frouxa, mas em 1989 veio a área de proteção, com teto de 15 metros. É por isso que há luz nos jardins."
+    ]
+   ],
+   [
+    "Manacá-de-cheiro na frente",
+    [
+     "O manacá abre flor roxa, que clareia para lilás e termina branca, tudo na mesma planta. O perfume é mais forte ao entardecer. Aceita meia-sombra e cresce devagar até dois metros. Pode de leve logo depois da florada, nunca antes."
+    ]
+   ],
+   [
+    "Lagarta que vira borboleta",
+    [
+     "Uma lagarta clara com listras costuma comer as folhas do manacá. Ela se transforma em borboleta, e o arbusto rebrota. Se não incomodar, deixe. Atenção com cachorro: as sementes e folhas são tóxicas, então recolha os frutinhos caídos."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Bairro Peixoto, Diário do Rio",
+    "https://diariodorio.com/bairro-peixoto-em-copacabana-pode-ganhar-predios-de-ate-11-andares-com-mudanca-na-legislacao/"
+   ]
   ]
  },
  {
@@ -19399,7 +19823,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-horto.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "O Horto fica no fim da Rua Pacheco Leão, onde o Jardim Botânico termina e a floresta começa. A umidade é alta, a sombra é longa e o macaco-prego aparece sem convite. Aqui samambaia cresce em muro sem ninguém plantar.",
    "O cuidado é inverso ao do resto da cidade: menos água, mais luz. Abrir uma fresta na copa, dentro do permitido, faz mais efeito que qualquer adubo."
@@ -19458,6 +19882,10 @@
    [
     "Por que minhas plantas têm fungo?",
     "Excesso de umidade e pouco ar. Afaste os vasos e regue menos."
+   ],
+   [
+    "O musgo ficou marrom. Morreu?",
+    "Talvez só esteja seco. Mergulhe por meia hora e borrife por alguns dias. Sol direto queima de verdade, então mude de lugar."
    ]
   ],
   "titulo": "Jardineiro no Horto, Jardim Botânico, RJ",
@@ -19470,6 +19898,32 @@
    "Gávea",
    "Lagoa",
    "Leblon"
+  ],
+  "blocos": [
+   [
+    "Da Fazenda do Macaco à escola de botânica",
+    [
+     "O Solar da Imperatriz foi sede da Fazenda do Macaco. Em 1884 virou asilo agrícola para órfãos, em 1938 recebeu o Serviço Florestal, e desde 2001 abriga a Escola Nacional de Botânica Tropical. O conjunto paisagístico é tombado pelo Iphan desde 1973."
+    ]
+   ],
+   [
+    "Uma bola de musgo no lugar do vaso",
+    [
+     "A técnica japonesa chamada kokedama aproveita bem este ar úmido. Misture terra argilosa com fibra de coco, molde uma bola em volta da raiz e cubra com musgo. Passe linha de algodão ou náilon em todas as direções até ficar firme."
+    ]
+   ],
+   [
+    "Como cuidar da kokedama",
+    [
+     "Uma ou duas vezes por semana, mergulhe a bola em água por dez minutos e deixe escorrer. Se estiver leve na mão, é hora. Samambaia pequena, antúrio e filodendro miúdo se dão bem. Compre o musgo de cultivo: retirar da mata não pode."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Solar da Imperatriz, Diário do Rio",
+    "https://diariodorio.com/jardim-botanico-inicia-revitalizacao-do-solar-da-imperatriz/"
+   ]
   ]
  },
  {
@@ -19478,7 +19932,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-usina.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "A Usina é o fim da Rua Conde de Bonfim, já na subida do Alto. O ar esfria, a mata chega perto da janela e as casas se apoiam em muros de pedra.",
    "Muro de pedra vira jardim sozinho: musgo, avenca, begônia. O trabalho é escolher o que fica. Raiz de figueira tem que sair pequena, porque grande ela abre o muro."
@@ -19537,6 +19991,10 @@
    [
     "Usina é bairro oficial?",
     "É uma parte conhecida da Tijuca. Mande a rua com o orçamento."
+   ],
+   [
+    "Existe melhor época para podar galho?",
+    "O fim do inverno, para a maioria. Galho quebrado ou perigoso sai em qualquer mês, com cuidado redobrado."
    ]
   ],
   "titulo": "Jardineiro na Usina, Tijuca, RJ | Casa e prédio",
@@ -19549,6 +20007,32 @@
    "Andaraí",
    "Grajaú",
    "Vila Isabel"
+  ],
+  "blocos": [
+   [
+    "A energia que subiu a serra",
+    [
+     "A usina do nome gerava eletricidade para o bonde do Alto da Boa Vista, subida pesada demais para as mulas. O serviço elétrico começou em 1898. Força no lugar certo também é o princípio da poda de galho: cortar em etapas, para o peso não rasgar o tronco."
+    ]
+   ],
+   [
+    "O corte em três tempos",
+    [
+     "Primeiro, um corte por baixo, a um palmo do tronco, até um terço da grossura. Depois, um por cima, um pouco mais afastado, até o galho cair. Por fim, tire o toco rente ao anel da base, sem invadir esse anel. A árvore fecha sozinha."
+    ]
+   ],
+   [
+    "O que não fazer",
+    [
+     "Não pinte a ferida nem passe tinta ou cimento, porque a umidade fica presa. Não corte no alto da escada nem perto de fio: aí é serviço de equipe especializada. Galho grosso, acima do diâmetro de uma lata, merece avaliação antes."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História dos bondes, Diário do Rio",
+    "https://diariodorio.com/historia-dos-bondes-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -19557,7 +20041,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-muda.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O nome é uma boa coincidência para um jardineiro, mas a Muda não é viveiro. É um pedaço residencial da Tijuca, com prédios com jardim de entrada, vilas e ruas de árvore grande.",
    "Árvore grande na calçada define o jardim do prédio. Metade do dia faz sombra, e no outono cobre tudo de folha. O canteiro certo aceita as duas coisas sem precisar ser refeito."
@@ -19616,6 +20100,10 @@
    [
     "Vocês vendem mudas na Muda?",
     "O serviço é de jardinagem. As mudas podem entrar no orçamento do plantio."
+   ],
+   [
+    "Todo arbusto aceita mudança?",
+    "Não. Primavera antiga e planta de raiz única e funda sofrem muito. Ixora, azaleia e buxinho costumam aceitar bem."
    ]
   ],
   "titulo": "Jardineiro na Muda, Tijuca, RJ | Prédio e casa",
@@ -19628,6 +20116,32 @@
    "Vila Isabel",
    "Alto da Boa Vista",
    "Grajaú"
+  ],
+  "blocos": [
+   [
+    "Troca de cavalos",
+    [
+     "O nome lembra o ponto em que diligências e bondes trocavam os animais cansados por outros descansados, antes da ladeira do Alto da Boa Vista. No jardim, também se troca de lugar para seguir adiante: arbusto que cresceu demais pode mudar de canto e viver muito bem."
+    ]
+   ],
+   [
+    "Preparar antes de arrancar",
+    [
+     "Um mês antes, corte um círculo em volta do arbusto com a pá, na largura da copa, ou meio metro nos maiores. A planta faz raiz nova dentro do torrão. Na véspera, regue bem. Pode um terço dos galhos, para equilibrar com a raiz perdida."
+    ]
+   ],
+   [
+    "O dia da mudança",
+    [
+     "Abra a cova nova primeiro. Passe um saco de juta por baixo do torrão e carregue pelo pano, nunca pelo caule. Mantenha a mesma altura do chão e o mesmo lado voltado para o sol. Faça em dia nublado, entre maio e agosto, e regue por quarenta dias."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem do nome Muda, Tá na História",
+    "https://tanahistoria.com.br/historia/origem-nome-muda-tijuca-rio-janeiro"
+   ]
   ]
  },
  {
@@ -19636,7 +20150,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-boca-do-mato.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "O nome explica tudo: era a entrada do mato, no pé da Serra dos Pretos Forros. Ainda hoje os fundos de muitas casas encontram a encosta.",
    "Quintal que faz divisa com mata recebe semente nova toda semana. Se ninguém tira as mudas de árvore quando estão pequenas, em três anos o quintal é bosque e a parede é que sofre."
@@ -19690,6 +20204,10 @@
    [
     "Pé de café dá fruto em casa?",
     "Pode dar, com meia-sombra, terra rica e alguns anos de espera."
+   ],
+   [
+    "Juçara e açaí são a mesma palmeira?",
+    "São parentes. O açaizeiro da Amazônia forma touceira e rebrota. A juçara não, por isso cortar para tirar palmito acaba com ela."
    ]
   ],
   "titulo": "Jardineiro na Boca do Mato, Méier, RJ | Quintal",
@@ -19702,6 +20220,36 @@
    "Lins de Vasconcelos",
    "Água Santa",
    "Encantado"
+  ],
+  "blocos": [
+   [
+    "O bonde chamado Boquinha",
+    [
+     "Em 13 de maio de 1886 começou a rodar o bonde entre a Boca do Mato e o Méier, logo apelidado de Boquinha. A Serra dos Pretos Forros, ao lado, foi rota de fuga de escravizados e casa de libertos. É área de proteção desde 2000."
+    ]
+   ],
+   [
+    "Juçara na borda da mata",
+    [
+     "A palmeira-juçara é nativa daqui e sofreu com a retirada do palmito. Plantar uma no fundo do quintal ajuda tucano, sabiá e jacu. Muda de viveiro, meia-sombra, terra úmida e folha seca em volta. Ela tem um tronco só: cortou, morreu."
+    ]
+   ],
+   [
+    "Paciência recompensada",
+    [
+     "Nos três primeiros anos parece parada, depois sobe. Frutifica por volta dos oito, e a polpa lembra o açaí. Deixe parte dos cachos para as aves, que espalham a semente encosta acima. Proteja a muda com um cercadinho contra pisada e roçadeira."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Serra dos Pretos Forros, Diário do Rio",
+    "https://diariodorio.com/roberto-anderson-serra-dos-pretos-forros/"
+   ],
+   [
+    "História da Boca do Mato, PUC-Rio",
+    "https://www.puc-rio.br/ensinopesq/ccpg/pibic/relatorio_resumo2019/download/relatorios/CCS/HIS/HIS-Guido%20Dowsley%20Paes%20Leme%20Ribeiro.pdf"
+   ]
   ]
  },
  {
@@ -19710,7 +20258,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-vale-encantado.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "O Vale Encantado fica entre a Floresta da Tijuca e o Itanhangá, com casas espalhadas e uma comunidade conhecida por iniciativas de ecoturismo. A comunidade já viveu da agricultura e do cultivo de flores, e a terra ainda responde.",
    "Horta de montanha tem ritmo próprio. Folha cresce devagar e fica macia. Tomate reclama da umidade. Melhor apostar em couve, chuchu, inhame e ervas, com canteiro bem alto para escoar."
@@ -19769,6 +20317,10 @@
    [
     "Como é o acesso?",
     "Depende da estrada e da chuva. Combine o ponto e o melhor horário."
+   ],
+   [
+    "Palma precisa de estaca?",
+    "Em lugar com vento, sim. Uma linha esticada entre duas varas segura a fileira inteira e aparece menos que várias estacas."
    ]
   ],
   "titulo": "Jardineiro no Vale Encantado, Alto da Boa Vista",
@@ -19781,6 +20333,32 @@
    "Jacarepaguá",
    "São Conrado",
    "Grajaú"
+  ],
+  "blocos": [
+   [
+    "Café, flor, pedra e visita",
+    [
+     "O vale teve café antes de 1860, até o plantio ser proibido em 1861 para a mata voltar. Vieram depois a lavoura, as flores e a extração de granito. Em 2007, moradores criaram uma cooperativa de ecoturismo. Das fases todas, a das flores é a mais fácil de repetir."
+    ]
+   ],
+   [
+    "Palma, flor que cabe em um metro",
+    [
+     "A palma, ou gladíolo, sai de um bulbo plano. Plante a dez centímetros de fundura, com a ponta para cima e um palmo entre eles. Floresce em cerca de três meses. Para ter flor por mais tempo, enterre dez bulbos a cada duas semanas."
+    ]
+   ],
+   [
+    "Corte e guarda",
+    [
+     "Corte a haste de manhã, quando a primeira flor de baixo mostra cor, e deixe quatro folhas na planta para o bulbo engordar. Quando tudo amarelar, desenterre, seque à sombra e guarde em saco de papel. Terra encharcada na serra apodrece o que ficar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Vale Encantado, RioOnWatch",
+    "https://rioonwatch.org/?p=21210"
+   ]
   ]
  },
  {
@@ -19789,7 +20367,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-gavea-pequena.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Na Gávea Pequena, o terreno se mede em milhares de metros. Há gramado, piscina, riacho e, atrás de tudo, a floresta. A Prefeitura mantém ali a residência oficial do prefeito. O jardim faz a passagem entre a casa e a mata.",
    "Essa passagem funciona melhor em três faixas: grama perto da casa, arbusto no meio, árvore nativa no fundo. Sem a faixa do meio, a sombra invade a grama e o gramado vira musgo."
@@ -19848,6 +20426,10 @@
    [
     "Podem usar soprador?",
     "Sim, em horário combinado com a casa e os vizinhos."
+   ],
+   [
+    "A ponte precisa de licença?",
+    "Passarela pequena de jardim, em geral, não, mas mexer em margem de rio pode precisar. Consulte a prefeitura antes de obra maior."
    ]
   ],
   "titulo": "Jardineiro na Gávea Pequena, RJ | Casa com jardim",
@@ -19860,6 +20442,32 @@
    "Itanhangá",
    "Gávea",
    "Rocinha"
+  ],
+  "blocos": [
+   [
+    "Jardins de Burle Marx entre árvores",
+    [
+     "A casa oficial do prefeito nasceu de uma antiga fazenda de café e foi comprada pela administração da cidade em 1916. É cercada por jardins de Roberto Burle Marx e por 131 mil metros quadrados de Mata Atlântica. Terreno assim costuma ter riacho, e riacho pede ponte."
+    ]
+   ],
+   [
+    "Revisão da pontezinha",
+    [
+     "Duas vezes por ano, bata nas tábuas com o cabo do martelo: som oco é madeira podre. Troque uma por vez, com parafuso inox, e deixe meio centímetro de vão para a água escorrer. Fita antiderrapante ou ranhura evita o tombo, porque limo ali é certo."
+    ]
+   ],
+   [
+    "Margem sem cimento",
+    [
+     "Não concrete nem desvie o curso d'água, que é protegido por lei. Segure a beira com pedra solta, helicônia e samambaia. Deixe tronco caído onde não atrapalha, pois serve de abrigo. Adubo e veneno ficam longe: o que cai ali chega à casa de baixo."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Casa da Gávea Pequena, Bafafá Rio",
+    "https://bafafa.com.br/turismo/bairros/casa-da-gavea-pequena-endereco-de-presidentes-e-prefeitos-do-rio-era-uma-antiga-fazenda-de-cafe"
+   ]
   ]
  },
  {
