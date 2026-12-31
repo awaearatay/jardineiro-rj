@@ -1,4 +1,4 @@
-# Vargem Pequena|Vargem Pequena|em|Zona Sudoeste|grama
+# Vargem Pequena|Vargem Pequena|em|Zona Sudoeste|
 T Jardineiro em Vargem Pequena, RJ | Casas com terreno
 D Jardineiro em Vargem Pequena para casa com terreno, condomínio e piscina: grama, cerca viva e limpeza. Mande fotos no WhatsApp (21) 97202-5533.
 C Jardineiro para casas com terreno, condomínios e áreas de piscina em Vargem Pequena.
@@ -38,7 +38,7 @@ F cerca|Cerca viva na divisa com o morro precisa de corte dos dois lados. Se só
 Q Posso podar galho que vem da mata para o meu quintal?|Não corte por conta própria. Área protegida tem regra e pode exigir autorização. Consulte a Prefeitura antes; o serviço de jardim cuida do que está plantado no seu lote.
 Q Que grama aguenta a sombra do Camorim?|Com menos de quatro horas de sol, quase nenhuma fecha bem. Forração de sombra ou pedrisco com canteiro costuma dar menos trabalho.
 Q O atendimento chega até o fim da Estrada de Camorim?|Mande a localização pelo WhatsApp. Com o ponto certo e uma foto do acesso dá para responder.
-# Itanhangá|Itanhangá|no|Zona Sudoeste|cerca
+# Itanhangá|Itanhangá|no|Zona Sudoeste|
 T Jardineiro no Itanhangá, RJ | Casas e condomínios
 D Jardineiro no Itanhangá para casa em encosta e condomínio fechado: cerca viva, plantas de sombra e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para casas em rua inclinada e condomínios cercados de mata no Itanhangá.
@@ -58,7 +58,7 @@ F manutencao|Casa que fica fechada parte do ano precisa de visita com data certa
 Q Fazem jardim em barranco no Itanhangá?|Pode pedir avaliação para forração, limpeza e plantio. Muro de contenção e obra não entram no serviço.
 Q Como manter a cerca viva fechada embaixo?|Corte o topo um pouco mais estreito que a base, para o sol chegar aos galhos de baixo. Se já está oca, a recuperação é por etapas.
 Q O condomínio exige lista de entrada?|Se exigir, avise com antecedência os dados que a portaria pede, o horário permitido e onde deixar as aparas.
-# Joá|Joá|no|Zona Sudoeste|vasos
+# Joá|Joá|no|Zona Sudoeste|
 T Jardineiro no Joá, RJ | Casas de encosta e terraço
 D Jardineiro no Joá para casas de encosta com terraço, piscina e vista do mar: plantas que aguentam vento e sal. WhatsApp (21) 97202-5533.
 C Jardineiro para casas grandes na encosta do Joá, com vento do mar de um lado e floresta do outro.
@@ -78,7 +78,7 @@ F cerca|Quebra-vento vivo na frente do jardim protege as plantas delicadas que f
 Q Que planta resiste ao sal no Joá?|As de folha grossa, cerosa ou acinzentada costumam sofrer menos. Olhe o que já vai bem no vizinho de frente para o mar e mande foto.
 Q Folhas queimadas na ponta são falta de água?|Pode ser água, mas perto do mar também pode ser sal. Lavar as folhas com água doce e observar por duas semanas já dá uma pista.
 Q Dá para levar vaso grande por escada?|Depende do peso e da largura da escada. Informe os degraus e a medida do vaso para combinar quantas pessoas são necessárias.
-# Taquara|Taquara|na|Zona Sudoeste|manutencao
+# Taquara|Taquara|na|Zona Sudoeste|
 T Jardineiro na Taquara, RJ | Casa, vila e condomínio
 D Jardineiro na Taquara, em Jacarepaguá, para quintal, vila e condomínio: grama, poda e limpeza. Peça orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para quintais, vilas e condomínios da Taquara, dos dois lados da Estrada dos Bandeirantes.
@@ -240,7 +240,7 @@ F vasos|Varanda alta pega vento constante. Planta baixa, vaso pesado e nada pend
 Q Mandam proposta para apresentar ao síndico?|Peça pelo WhatsApp, com fotos, metragem e quantas visitas o condomínio imagina. A proposta sai com o que foi combinado.
 Q Por que o gramado do prédio novo não fecha?|Muitas vezes a terra está compactada ou é fina demais sobre a laje da garagem. Um teste simples com a pá mostra a profundidade.
 Q Consertam irrigação automática?|Pequenos reparos em irrigação de jardim podem ser avaliados. Mande foto do quadro, do bico e do vazamento.
-# Jacarepaguá|Jacarepaguá|em|Zona Sudoeste|grama
+# Jacarepaguá|Jacarepaguá|em|Zona Sudoeste|
 T Jardineiro em Jacarepaguá, RJ | Casa, sítio e prédio
 D Jardineiro em Jacarepaguá para casa, sítio e condomínio: corte de grama, roçada, poda e jardim. Mande o local no WhatsApp (21) 97202-5533.
 C Jardineiro em Jacarepaguá, do condomínio na baixada ao sítio perto do Pau da Fome.
@@ -282,7 +282,7 @@ F manutencao|Uma visita antes e outra depois das férias mantém o jardim em pé
 Q De quanto em quanto tempo cortar a grama no verão?|Guie-se pela altura, não pelo calendário. Quando passar da medida, corte só um terço de cada vez.
 Q Jardineiro também limpa piscina?|Não. O serviço é do jardim em volta: grama, plantas, deck e limpeza de folhas no piso.
 Q Dá para trocar a grama só na parte falhada?|Dá. Antes, descubra a causa: sombra, pisoteio ou água parada. Se não, a placa nova falha igual.
-# Guaratiba|Guaratiba|em|Zona Oeste|grama
+# Guaratiba|Guaratiba|em|Zona Oeste|
 T Jardineiro em Guaratiba, RJ | Sítio, casa e terreno
 D Jardineiro em Guaratiba para sítio, terreno e casa com quintal: roçada, grama, pomar e limpeza. Mande a localização no WhatsApp (21) 97202-5533.
 C Jardineiro para sítios, terrenos e casas de Guaratiba.

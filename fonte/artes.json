@@ -220,5 +220,60 @@
   "frase": "Mais flores na janela",
   "destaque": "da sua vila.",
   "alt": "Jardineira de cabelo grisalho planta flores em uma jardineira de janela"
+ },
+ "jardineiro-vargem-pequena": {
+  "frase": "Terreno grande",
+  "destaque": "em boas mãos.",
+  "alt": "Jardineiro de barba empurra carrinho de mão com mudas em terreno gramado junto da serra"
+ },
+ "jardineiro-itanhanga": {
+  "frase": "Muda firme",
+  "destaque": "cresce reta.",
+  "alt": "Jardineira ruiva amarra uma muda de árvore em estacas no jardim de encosta"
+ },
+ "jardineiro-joa": {
+  "frase": "Bromélia na pedra,",
+  "destaque": "vista para o mar.",
+  "alt": "Jardineiro de óculos planta bromélias entre pedras em terraço de frente para o mar"
+ },
+ "jardineiro-sao-conrado": {
+  "frase": "Jardim limpo",
+  "destaque": "todo dia.",
+  "alt": "Jardineira varre folhas secas no caminho do jardim de um condomínio"
+ },
+ "jardineiro-jacarepagua": {
+  "frase": "Folha seca",
+  "destaque": "vira adubo.",
+  "alt": "Jardineiro de chapéu de palha mexe uma composteira de madeira no quintal"
+ },
+ "jardineiro-taquara": {
+  "frase": "Bambu podado,",
+  "destaque": "muro livre.",
+  "alt": "Jardineiro de cabelo cacheado poda bambu ao lado do muro de uma casa"
+ },
+ "jardineiro-guaratiba": {
+  "frase": "Muda boa",
+  "destaque": "começa no viveiro.",
+  "alt": "Jardineira segura vaso de folhagem tropical no corredor de um viveiro"
+ },
+ "jardineiro-jardim-botanico": {
+  "frase": "Orquídea na árvore",
+  "destaque": "do seu quintal.",
+  "alt": "Jardineiro grisalho prende uma orquídea lilás no tronco de uma árvore"
+ },
+ "jardineiro-alto-da-boa-vista": {
+  "frase": "Samambaia ama",
+  "destaque": "a sua sombra.",
+  "alt": "Jardineira de cabelo curto planta samambaias ao lado de uma escada de pedra"
+ },
+ "jardineiro-lagoa": {
+  "frase": "Varanda verde,",
+  "destaque": "vista livre.",
+  "alt": "Jardineiro rega vasos baixos em varanda com vista para a lagoa"
+ },
+ "jardineiro-leblon": {
+  "frase": "Entrada florida,",
+  "destaque": "prédio valorizado.",
+  "alt": "Jardineira de tranças cuida de um arbusto florido em vaso na entrada de um prédio"
  }
 }

@@ -25,5 +25,16 @@ for f in sorted(A.glob("lote*.txt")):
             else: sys.exit("linha estranha: "+l)
         assert len(b["intro"])==2 and len(b["frentes"])==3 and len(b["faq"])>=3 and sum(len(g["itens"]) for g in b["lugares"])>=3,n
         b["vizinhos"]=[NOMES.get(x,x) for x in d["viz"][:5]]; por[n]=b
+# reforco*.txt: conteúdo a mais para páginas que já existem (B, t, Q e X, como nos lotes)
+for f in sorted(A.glob("reforco*.txt")):
+    for blo in f.read_text("utf-8").split("\n# "):
+        L=[x for x in blo.lstrip("# ").splitlines() if x.strip()]; b=por[L[0]]; b["blocos"]=[]; b["fontes"]=[]
+        for l in L[1:]:
+            k,v=l[0],l[2:]
+            if k=="B": b["blocos"].append([v,[]])
+            elif k=="t": b["blocos"][-1][1].append(v)
+            elif k=="Q": b["faq"]=[q for q in b["faq"] if q[0]!=v.split("|")[0]]+[v.split("|")]
+            elif k=="X": b["fontes"].append(v.split("|"))
+            else: sys.exit("linha estranha: "+l)
 J.write_text(json.dumps(list(por.values()),ensure_ascii=False,indent=1),"utf-8")
 print(len(por),"bairros; nomes fora da ficha:",av)
