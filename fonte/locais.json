@@ -288,5 +288,118 @@
     "O serviço é da parte verde. Limpeza de pedra e reforma são de um profissional da área."
    ]
   ]
+ },
+ {
+  "id": "hospitais",
+  "arquivo": "jardinagem-para-hospitais.html",
+  "nome": "Hospitais",
+  "h1": "Jardinagem para hospitais",
+  "arte": "plantio",
+  "titulo": "Jardinagem para hospitais e clínicas no Rio, RJ",
+  "descricao": "Jardinagem para hospitais e clínicas no Rio de Janeiro: entrada, canteiros, pátio e grama. Peça orçamento pelo WhatsApp (21) 97202-5533.",
+  "chamada": "Entrada, canteiros e pátio bem cuidados para quem chega, trabalha ou espera em hospitais e clínicas.",
+  "tags": "jardinagem para hospitais, jardinagem hospitalar, jardineiro para hospital, jardinagem para clínicas, jardim terapêutico, manutenção de áreas verdes em hospital no Rio de Janeiro",
+  "botao": "Pedir orçamento para o hospital",
+  "msg": "Olá! Vim pelo site e quero um orçamento de jardinagem para hospital ou clínica.",
+  "blocos": [
+   [
+    "O que é feito na área verde",
+    [
+     "Corte de grama, poda de cerca viva e arbustos, limpeza de canteiros, plantio e cuidado com os vasos da área externa. O serviço é só de jardim. Limpeza interna e coleta de resíduos do hospital são de outras equipes.",
+     "Vale para hospital, maternidade, clínica, casa de saúde e posto com pátio ou canteiro."
+    ]
+   ],
+   [
+    "Trabalho com gente por perto",
+    [
+     "Hospital não para. O serviço é dividido por trechos, longe da entrada de ambulância e com a passagem livre para cadeira de rodas e maca. Roçadeira e soprador ficam para o horário que a administração indicar.",
+     "O destino das folhas e dos galhos cortados é combinado antes."
+    ]
+   ],
+   [
+    "Que plantas usar perto de pacientes",
+    [
+     "Prefira plantas sem espinho, sem perfume forte e que não sejam tóxicas. Vaso com prato junta água e mosquito, então é melhor evitar.",
+     "Em áreas internas e perto de pacientes, quem decide se pode haver planta e terra é a equipe do hospital."
+    ]
+   ]
+  ],
+  "lugares_titulo": "Hospitais e regiões do Rio",
+  "lugares": [
+   [
+    "Barra da Tijuca",
+    "Barra D'Or e Hospital Municipal Lourenço Jorge. Vento e maresia pedem folha firme.",
+    "Barra da Tijuca"
+   ],
+   [
+    "Botafogo",
+    "Hospital Samaritano, Pró-Cardíaco e Casa de Saúde Santa Lúcia. Em rua de prédio alto, confira as horas de sol do canteiro.",
+    "Botafogo"
+   ],
+   [
+    "Tijuca",
+    "Hospital Universitário Gaffrée e Guinle, Hospital São Vicente de Paulo e Hospital Evangélico. Canteiro perto da calçada pede borda firme.",
+    "Tijuca"
+   ],
+   [
+    "Centro",
+    "Hospital Municipal Souza Aguiar e Santa Casa de Misericórdia. Muito cimento em volta esquenta a terra do vaso.",
+    "Centro"
+   ],
+   [
+    "Copacabana",
+    "Hospital São Lucas. A maresia queima folha fina: prefira espécie resistente.",
+    "Copacabana"
+   ],
+   [
+    "Gávea",
+    "Clínica São Vicente. Perto da mata, a queda de folhas é constante.",
+    "Gávea"
+   ],
+   [
+    "São Cristóvão",
+    "Quinta D'Or. Sol forte na calçada pede rega cedo.",
+    "São Cristóvão"
+   ],
+   [
+    "Penha",
+    "Hospital Estadual Getúlio Vargas. Grama pisada precisa de descanso e reposição.",
+    "Penha"
+   ],
+   [
+    "Jacarepaguá",
+    "Hospital Federal Cardoso Fontes. Encosta e chuva pedem terra coberta por planta.",
+    "Jacarepaguá"
+   ],
+   [
+    "Freguesia",
+    "Hospital Rios D'Or. A sombra das árvores muda a altura do corte da grama.",
+    "Freguesia"
+   ],
+   [
+    "Realengo",
+    "Hospital Municipal Albert Schweitzer. No calor, a grama um pouco mais alta seca menos.",
+    "Realengo"
+   ],
+   [
+    "Campo Grande",
+    "Hospital Oeste D'Or e Hospital Municipal Rocha Faria. Área aberta junta mato depressa na época de chuva.",
+    "Campo Grande"
+   ]
+  ],
+  "faq": [
+   [
+    "O que mandar para o orçamento do hospital?",
+    "Bairro, fotos das áreas verdes, medida aproximada, frequência e os horários permitidos para o serviço."
+   ],
+   [
+    "Atendem clínica pequena, só com vasos na entrada?",
+    "Sim, mediante consulta. Mande foto dos vasos e do lugar onde ficam."
+   ],
+   [
+    "Fazem jardim terapêutico?",
+    "Fazemos o plantio e a manutenção de canteiros e vasos. O uso terapêutico é definido e acompanhado pela equipe de saúde."
+   ]
+  ]
  }
 ]
