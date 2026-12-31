@@ -82,7 +82,7 @@ F plantio|Canteiro de prédio na sombra: repita duas folhagens e uma forração.
 Q Atendem apartamento só com varanda?|Pode consultar. Mande foto da varanda inteira, o andar e quais horas recebe sol.
 Q O prédio permite vaso no parapeito?|Vaso no parapeito é risco de queda. Prefira suporte interno e confira a convenção do condomínio.
 Q Que planta escolher de frente para o mar?|As de folha grossa e porte baixo sofrem menos com o vento. Comece com poucas e observe um mês.
-# Ipanema|Ipanema|em|Zona Sul|vasos
+# Ipanema|Ipanema|em|Zona Sul|
 T Jardineiro em Ipanema, RJ | Varanda e cobertura
 D Jardineiro em Ipanema para varanda, cobertura e canteiro de prédio: vasos, replantio e plantas para vento e sal. WhatsApp (21) 97202-5533.
 C Jardineiro para varandas pequenas, coberturas e entradas de prédio em Ipanema.
@@ -102,7 +102,7 @@ F manutencao|Quem fica fora por semanas pode combinar visita para rega, limpeza 
 Q Quanto peso a varanda aguenta?|Só um engenheiro ou o condomínio pode dizer. Informe o que já existe ali e prefira vasos leves com substrato leve.
 Q Por que minhas plantas de cobertura morrem no verão?|Vento, piso quente e vaso pequeno, juntos. Vaso maior, cobertura na terra e um quebra-vento mudam o quadro.
 Q Vocês compram as plantas?|Pode ser combinado. Defina antes quem compra, a lista de mudas e o valor.
-# Copacabana|Copacabana|em|Zona Sul|vasos
+# Copacabana|Copacabana|em|Zona Sul|
 T Jardineiro em Copacabana, RJ | Prédio e apartamento
 D Jardineiro em Copacabana para jardim de prédio, varanda, área interna e cobertura: vasos, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios e apartamentos de Copacabana, da portaria à cobertura.
@@ -144,7 +144,7 @@ F cerca|Arbusto do térreo podado na altura do peitoril protege a janela sem tir
 Q Podam as plantas da beira da Lagoa?|Não. Área pública é da Prefeitura. O serviço é para prédio, casa e varanda.
 Q Minha varanda venta muito. Planta alta tomba?|Tomba se o vaso for leve. Peso no fundo, base larga e poda da copa reduzem o risco.
 Q O jardim do prédio fica sobre a garagem. Muda algo?|Muda: a terra é rasa e a água precisa de saída. Raiz forte ali pode causar infiltração.
-# Botafogo|Botafogo|em|Zona Sul|plantio
+# Botafogo|Botafogo|em|Zona Sul|
 T Jardineiro em Botafogo, RJ | Vila, casa e prédio
 D Jardineiro em Botafogo para vila, casa antiga, prédio e varanda: plantio, vasos, poda e limpeza. Mande fotos no WhatsApp (21) 97202-5533.
 C Jardineiro para vilas, casas antigas e prédios de Botafogo.
@@ -165,7 +165,7 @@ F vasos|Área de serviço com luz de manhã é boa para tempero. Comece com dois
 Q Atendem jardim de empresa em Botafogo?|Pode consultar. Informe o horário permitido, a área e se precisa de nota ou cadastro.
 Q Dá para plantar em quintal de vila com sombra?|Dá. Folhagem, antúrio e samambaia costumam ir bem, se a terra escoar.
 Q Quanto tempo antes devo marcar?|Mande a data que você precisa. A agenda varia, e serviço grande pede mais folga.
-# Urca|Urca|na|Zona Sul|cerca
+# Urca|Urca|na|Zona Sul|
 T Jardineiro na Urca, RJ | Casas e jardins de frente
 D Jardineiro na Urca para casa com jardim de frente, prédio baixo e varanda: poda de arbusto, vasos e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas e prédios baixos da Urca, entre a baía e o Pão de Açúcar.

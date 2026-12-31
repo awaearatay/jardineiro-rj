@@ -275,5 +275,95 @@
   "frase": "Entrada florida,",
   "destaque": "prédio valorizado.",
   "alt": "Jardineira de tranças cuida de um arbusto florido em vaso na entrada de um prédio"
+ },
+ "jardineiro-camorim": {
+  "frase": "Raiz coberta,",
+  "destaque": "árvore feliz.",
+  "alt": "Jardineiro de barba branca cobre com folhas secas o pé de uma jabuticabeira"
+ },
+ "jardineiro-pechincha": {
+  "frase": "Canteiro alto",
+  "destaque": "cuida das costas.",
+  "alt": "Jardineira de cabelo cacheado planta temperos em canteiro elevado no pátio"
+ },
+ "jardineiro-tanque": {
+  "frase": "Chuva guardada",
+  "destaque": "rega o jardim.",
+  "alt": "Jardineiro de bigode enche o regador em um barril ligado à calha"
+ },
+ "jardineiro-anil": {
+  "frase": "A entrada da casa",
+  "destaque": "começa na cerca viva.",
+  "alt": "Jardineira de rabo de cavalo ruivo apara cerca viva na frente da casa"
+ },
+ "jardineiro-curicica": {
+  "frase": "Verde na piscina",
+  "destaque": "sem sujar a água.",
+  "alt": "Jardineiro planta palmeiras pequenas ao lado de uma piscina"
+ },
+ "jardineiro-praca-seca": {
+  "frase": "Pouca rega,",
+  "destaque": "muita beleza.",
+  "alt": "Jardineira de óculos arruma pedras claras em volta de agaves e cactos"
+ },
+ "jardineiro-vila-valqueire": {
+  "frase": "Azaleia podada",
+  "destaque": "floresce de novo.",
+  "alt": "Jardineira de cabelo grisalho poda uma azaleia rosa no jardim da frente"
+ },
+ "jardineiro-jardim-sulacap": {
+  "frase": "Gramado verde",
+  "destaque": "sem desperdício.",
+  "alt": "Jardineiro de cavanhaque ajusta o aspersor em um gramado largo"
+ },
+ "jardineiro-pedra-de-guaratiba": {
+  "frase": "Muda nativa",
+  "destaque": "perto da baía.",
+  "alt": "Jardineiro de dreads planta uma muda em solo arenoso perto do mangue"
+ },
+ "jardineiro-barra-de-guaratiba": {
+  "frase": "Folha grande,",
+  "destaque": "jardim tropical.",
+  "alt": "Jardineira de trança agrupa folhagens tropicais ao lado de caminho de pedra"
+ },
+ "jardineiro-santa-cruz": {
+  "frase": "Horta no quintal,",
+  "destaque": "tomate no pé.",
+  "alt": "Jardineiro de chapéu de palha amarra pés de tomate em estacas"
+ },
+ "jardineiro-sepetiba": {
+  "frase": "Terra coberta",
+  "destaque": "guarda a água.",
+  "alt": "Jardineira de lenço colorido espalha palha sobre o canteiro no quintal"
+ },
+ "jardineiro-bangu": {
+  "frase": "Parede verde,",
+  "destaque": "casa mais fresca.",
+  "alt": "Jardineiro conduz trepadeira florida em arames na parede de tijolo"
+ },
+ "jardineiro-realengo": {
+  "frase": "Água na medida,",
+  "destaque": "árvore firme.",
+  "alt": "Jardineira de tranças rega uma árvore jovem no quintal"
+ },
+ "jardineiro-ipanema": {
+  "frase": "Rega automática",
+  "destaque": "na cobertura.",
+  "alt": "Jardineiro instala mangueira de gotejamento em vasos na cobertura de um prédio"
+ },
+ "jardineiro-copacabana": {
+  "frase": "Pitanga na varanda,",
+  "destaque": "mar na frente.",
+  "alt": "Jardineira poda pitangueira em vaso na varanda de frente para o mar"
+ },
+ "jardineiro-urca": {
+  "frase": "Um vaso por degrau,",
+  "destaque": "entrada bonita.",
+  "alt": "Jardineira de boné arruma vasos iguais na escada de entrada de uma casa"
+ },
+ "jardineiro-botafogo": {
+  "frase": "Rosa cortada",
+  "destaque": "chama a próxima.",
+  "alt": "Jardineiro de cabelo branco corta rosa murcha no pátio de um casarão antigo"
  }
 }
