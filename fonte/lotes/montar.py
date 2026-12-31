@@ -19,8 +19,11 @@ for f in sorted(A.glob("lote*.txt")):
                 b["lugares"][-1]["itens"].append({"nome":m,"texto":t,"fonte":"https://www.openstreetmap.org/search?query="+urllib.parse.quote(f"{m}, {n}, Rio de Janeiro")})
             elif k=="F": b["frentes"].append(v.split("|"))
             elif k=="Q": b["faq"].append(v.split("|"))
+            elif k=="B": b.setdefault("blocos",[]).append([v,[]])
+            elif k=="t": b["blocos"][-1][1].append(v)
+            elif k=="X": b.setdefault("fontes",[]).append(v.split("|"))
             else: sys.exit("linha estranha: "+l)
-        assert len(b["intro"])==2 and len(b["frentes"])==3 and len(b["faq"])==3 and sum(len(g["itens"]) for g in b["lugares"])>=3,n
+        assert len(b["intro"])==2 and len(b["frentes"])==3 and len(b["faq"])>=3 and sum(len(g["itens"]) for g in b["lugares"])>=3,n
         b["vizinhos"]=[NOMES.get(x,x) for x in d["viz"][:5]]; por[n]=b
 J.write_text(json.dumps(list(por.values()),ensure_ascii=False,indent=1),"utf-8")
 print(len(por),"bairros; nomes fora da ficha:",av)

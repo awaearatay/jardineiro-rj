@@ -49,7 +49,7 @@ F manutencao|Ateliê e escritório ficam vazios no fim de semana. Rega com reser
 Q Posso prender planta em parede tombada?|Melhor não furar. Use estrutura apoiada no chão e consulte o órgão de patrimônio.
 Q Pátio sem ralo pode ter vaso?|Pode, com pouca rega e prato coletor. O ideal é resolver a saída de água antes.
 Q Atendem galpão e evento?|Montagem de vasos pode ser consultada com data, medidas e acesso.
-# Benfica|Benfica|em|Zona Norte|manutencao
+# Benfica|Benfica|em|Zona Norte|
 T Jardineiro em Benfica, RJ | Casa, prédio e loja
 D Jardineiro em Benfica, Zona Norte do Rio, para casa, conjunto, prédio e loja: canteiro, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e lojas de Benfica.
@@ -66,6 +66,21 @@ F plantio|Muda em área de passagem precisa de tutor e proteção por alguns mes
 Q Fazem jardim de conjunto residencial?|Pode pedir proposta por trecho, com fotos e a autorização de quem administra.
 Q Quem rega entre as visitas?|É preciso definir antes. Sem um responsável, escolha espécies que aguentem seca.
 Q Atendem loja de rua?|Sim, para vasos e canteiro de entrada, mediante consulta.
+B O mercado de plantas é aqui dentro
+t O CADEG, na Rua Capitão Félix, 110, abriu em 1962 com comerciantes vindos do antigo mercado da Praça XV. O guia Time Out o descreve como o maior entreposto de plantas do estado: elas chegam cedo, da serra fluminense e do interior de São Paulo.
+t Para quem vai montar um jardim em Benfica é uma vantagem rara. Dá para escolher a muda pessoalmente e plantar no mesmo dia, sem que ela passe a tarde num porta-malas quente.
+B Como escolher a muda na banca
+t Olhe embaixo da folha antes de olhar a flor. Pontinhos brancos, teia ou folha grudenta são praga. Tire de leve a muda do vaso: raiz clara e firme é bom sinal, raiz enrolada em círculo mostra que ela ficou tempo demais ali. Prefira botão fechado a flor aberta, porque dura mais.
+t Lembre de onde a planta veio. Muda de clima de serra estranha o calor da Zona Norte. Deixe alguns dias em meia-sombra antes de levar ao sol pleno, e pergunte ao vendedor se a espécie aguenta o verão do Rio.
+B Pedregulho: prédio, jardim e azulejo
+t O conjunto foi projetado por Affonso Eduardo Reidy nos anos 1940, com um bloco sinuoso de 260 metros e 272 apartamentos. Os jardins foram desenhados por Roberto Burle Marx, e o ginásio tem painel de azulejos de Portinari. A ideia central ainda vale: deixar o térreo livre e tratar a área comum como parte da casa.
+B Área comum que dura
+t Em conjunto e prédio, o jardim morre por falta de dono, não por falta de planta. Funciona melhor um canteiro com responsável, torneira perto e calendário na portaria do que dez canteiros sem nada disso. Comece pela entrada, que todos veem.
+Q Posso comprar as mudas no CADEG e chamar vocês só para plantar?|Pode. Mande antes a foto do lugar e o horário de sol, para não comprar a planta errada.
+Q Quanto tempo a muda aguenta fora da terra?|No saquinho, alguns dias à sombra e com rega. De raiz nua, plante no mesmo dia.
+X CADEG, Time Out|https://www.timeout.com/pt/rio-de-janeiro/compras/cadeg
+X História do Pedregulho, Diário do Rio|https://diariodorio.com/historia-do-pedregulho-conjunto-residencial-prefeito-mendes-de-moraes/
+X Conjunto do Pedregulho, Wikipedia|https://en.wikipedia.org/wiki/Pedregulho_Housing_Complex
 # Turiaçu|Turiaçu|em|Zona Norte|grama
 T Jardineiro em Turiaçu, RJ | Casa e quintal
 D Jardineiro em Turiaçu, junto do Parque Madureira, para casa, quintal e vila: grama, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
@@ -102,7 +117,7 @@ F cerca|Divisa longa com arbusto florido protege do vento e fica bonita da estra
 Q Vocês indicam viveiro?|Não temos vínculo com nenhum. Podemos combinar a lista de mudas e você escolhe onde comprar.
 Q Dá para cuidar do sítio uma vez por mês?|Pode ser consultado. No verão, um mês é bastante tempo para a grama.
 Q Atendem casa alugada para festa?|Sim, com a autorização do dono e a data do evento.
-# Campinho|Campinho|no|Zona Norte|cerca
+# Campinho|Campinho|no|Zona Norte|
 T Jardineiro no Campinho, RJ | Casa, vila e prédio
 D Jardineiro no Campinho, entre Madureira e a Praça Seca, para casa, vila e prédio: poda, vasos, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do Campinho.
@@ -119,6 +134,21 @@ F limpeza|Quintal em ladeira junta água no canto baixo. Limpe ali primeiro.
 Q Planta de frente de rua precisa de quê?|Poda, água nas folhas e adubo leve. A poeira é o inimigo mais constante.
 Q Atendem ladeira estreita?|Sim, conforme o acesso. Diga se um carro consegue parar.
 Q Fazem muda a partir das minhas plantas?|Algumas pegam por estaca. Pode ser tentado, sem garantia.
+B Um campo pequeno onde o gado descansava
+t O nome é literal. No cruzamento dos caminhos havia um pequeno campo, com feira de gado, onde o viajante parava e deixava o animal pastar. A estrada que levava a Santa Cruz passava por onde hoje estão a Avenida Ernani Cardoso e a Estrada Intendente Magalhães.
+t Séculos depois, o bairro continua sendo passagem. Tem estação do BRT, mergulhão e trânsito o dia inteiro. Quem mora de frente para a rua sente isso na janela, e as plantas sentem na folha.
+B Poeira na folha: o que fazer
+t Folha coberta de fuligem recebe menos luz. Um banho de mangueira no fim da tarde, uma ou duas vezes por semana na época seca, já ajuda. Molhe também a parte de baixo, onde pulgão e cochonilha se escondem.
+t Prefira folha lisa e firme, como murta e clúsia. Folha com pelos segura sujeira. E escolha cedo a altura final: planta que cobre a janela inteira tira luz da sala e dá esconderijo junto ao portão.
+B Encosta de um lado, avenida do outro
+t No mapa, um pedaço do Campinho aparece dentro da Área de Proteção Ambiental da Serra dos Pretos Forros. Em terreno perto da mata, a ordem é não abrir clareira, não jogar poda no barranco e consultar a Prefeitura antes de cortar árvore, mesmo dentro do lote.
+t Em ladeira, plante em linha atravessada ao declive, nunca de cima para baixo. A água encontra a planta no caminho, perde força e entra na terra.
+B Uma varanda alta, sem susto
+t Varanda que dá para a rua não pode ter vaso apoiado na mureta. Prenda por dentro, use pratinho fundo e regue devagar para não pingar em quem passa. Vento constante pede folha estreita, como a da pata-de-elefante.
+Q De quanto em quanto tempo podar a murta da frente?|No calor, a cada mês ou dois, com cortes leves. No frio ela cresce menos e o intervalo aumenta.
+Q Vocês podem trabalhar cedo por causa do trânsito?|Pode ser combinado. Informe também onde dá para encostar o carro.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X História e ruas do Campinho, QuintoAndar|https://www.quintoandar.com.br/regioes-atendidas/campinho-rio-de-janeiro-rj-brasil-9d3zty3vk6
 # Deodoro|Deodoro|em|Zona Oeste|limpeza
 T Jardineiro em Deodoro, RJ | Casa e conjunto
 D Jardineiro em Deodoro, Zona Oeste do Rio, para casa, conjunto e terreno: limpeza, grama, poda e plantio. WhatsApp (21) 97202-5533.
@@ -170,7 +200,7 @@ F vasos|Hall sem janela pede rodízio com plantas da área externa.
 Q Dá para ver o que foi feito em cada visita?|Pode combinar foto por área enviada ao síndico.
 Q O jardim do prédio é novo e já morreu metade. O que houve?|Rega, terra rasa ou planta errada para o lugar. As fotos por trecho mostram o padrão.
 Q Fazem só uma recuperação, sem contrato?|Sim, pode ser um serviço único.
-# Mangueira|Mangueira|na|Zona Norte|plantio
+# Mangueira|Mangueira|na|Zona Norte|
 T Jardineiro na Mangueira, bairro do Rio | Casa
 D Jardineiro no bairro da Mangueira, no Rio, para casa, laje, vila e projeto comunitário: plantio, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, lajes e espaços comunitários da Mangueira.
@@ -187,6 +217,20 @@ F limpeza|Laje limpa e sem água parada antes do verão protege a família do mo
 Q Primavera cresce em vaso?|Cresce, com sol direto e poda depois da florada.
 Q Atendem projeto social ou horta comunitária?|Pode consultar com foto do espaço e nome de quem responde pelo projeto.
 Q Como vocês chegam em viela?|Precisamos de um ponto de encontro e de alguém para acompanhar.
+B Havia mesmo muita manga por aqui
+t Uma fábrica de chapéus instalada perto do morro ficou conhecida como Fábrica das Mangueiras, porque a região era grande produtora da fruta. O apelido pegou, e a estação de trem inaugurada em 1889 já nasceu com o nome de Mangueira. O outro nome do morro, Telégrafo, lembra o telégrafo aéreo dos anos 1850.
+B Posso plantar uma mangueira na Mangueira?
+t No chão, com espaço, sim. Numa laje, não. A árvore adulta passa fácil da altura de uma casa e a raiz não cabe em vaso comum. Existem mudas enxertadas de porte menor, que vivem em vaso muito grande com poda frequente, mas produzem pouco e pesam bastante.
+t Para ter fruta em pouco espaço, acerola, pitanga e limão em vaso de sessenta litros são mais realistas. Encoste em parede firme e confira antes se a laje suporta.
+B O rosa da primavera, na prática
+t Primavera floresce mais quando passa um pouco de sede. Regue bem, espere a terra secar e só então regue de novo. Adubo com muito nitrogênio dá folha e pouca flor. Use vaso de barro largo, furo desentupido e um tutor para os ramos novos.
+t Pode depois da florada, de luva grossa, por causa dos espinhos. E leve os galhos cortados para baixo já amarrados: ramo solto em viela machuca quem passa.
+B O grande jardim do outro lado da linha
+t A Quinta da Boa Vista fica pertinho, em São Cristóvão, com cerca de 155 mil metros quadrados e jardins desenhados por Auguste Glaziou, o paisagista francês do Império. Vá para ver árvore velha com copa inteira, do jeito que ela fica quando tem lugar. Confirme o horário antes.
+Q Quanto pesa um vaso de sessenta litros?|Com terra molhada, facilmente passa de sessenta quilos. Por isso a posição na laje precisa ser pensada antes.
+Q Primavera cheia de folha e sem flor, por quê?|Costuma ser pouca luz, muita água ou adubo demais. Ajuste um de cada vez.
+X História do Morro da Mangueira, Diário do Rio|https://diariodorio.com/historia-do-morro-da-mangueira/
+X Quinta da Boa Vista, Riotur|https://riotur.rio/que_fazer/quinta-da-boa-vista/
 # Maria da Graça|Maria da Graça|em|Zona Norte|cerca
 T Jardineiro em Maria da Graça, RJ | Casa com jardim
 D Jardineiro em Maria da Graça, Zona Norte do Rio, para casa com jardim, quintal e varanda: poda, grama e plantio. WhatsApp (21) 97202-5533.
@@ -377,7 +421,7 @@ F reparos|Umidade da mata apodrece cerca. Prefira moirão tratado e base sem fol
 Q Sapo no jardim faz mal?|Em geral ajuda, porque come insetos. Só evite que cachorro o morda.
 Q Posso plantar perto do mangue?|Não na área protegida. Dentro do lote regular, sim, com espécie adequada.
 Q Atendem a Estrada da Cacuia toda?|Mande o número aproximado ou uma referência para confirmar.
-# Sampaio|Sampaio|no|Zona Norte|vasos
+# Sampaio|Sampaio|no|Zona Norte|
 T Jardineiro no Sampaio, bairro do Rio | Casa e vila
 D Jardineiro no bairro do Sampaio, Zona Norte do Rio, para casa, vila, laje e prédio: vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do Sampaio.
@@ -394,6 +438,20 @@ F reparos|Treliça firme é fixada em viga ou parede boa, com espaço para o ar 
 Q Jardim vertical dá infiltração?|Pode dar, se a água correr pela parede. Mantenha distância e colete o excesso.
 Q Chuchu cresce em quintal pequeno?|Cresce muito. Precisa de pérgula e de vizinhos para dividir a colheita.
 Q Atendem a parte alta do Sampaio?|Conforme o acesso. Combine um ponto de encontro.
+B O militar, a estação e o bairro
+t O nome homenageia o Coronel Sampaio, patrono da Infantaria, que batizou a estação de trem. O bairro é pequeno, com 8.832 moradores no Censo de 2022, segundo os dados preliminares, e fica no meio do caminho entre dois estádios, o Maracanã e o Nilton Santos.
+t A Vila Olímpica do Sampaio está no centro dele. Num bairro sem praça no mapa que consultamos, é um bom espaço aberto para encontrar gente e sol.
+B Jardim em pé: a treliça que dura
+t Deixe a treliça afastada uns cinco centímetros da parede, sobre calços. O ar passa, o reboco seca e dá para pintar depois. Use madeira tratada ou ferro com fundo antiferrugem, e parafuso em vez de prego. Molhada e cheia de folha, a trepadeira pesa várias vezes mais do que no dia do plantio.
+B Maracujá numa parede de sol
+t Ele quer pelo menos seis horas de sol, vaso de quarenta litros ou mais e rega frequente. Leve um ramo só até o alto e corte a ponta: é dos ramos que descem que vêm as flores. A flor do maracujá-azedo abre à tarde e depende da mamangava, aquela abelha grande e preta. Sem ela, passe o pólen de uma flor para outra com o dedo, de plantas diferentes.
+t A planta vive poucos anos. Quando enfraquecer, troque por outra e renove a terra. As lagartas que aparecem na folha viram borboletas: tire com a mão, sem veneno, e deixe algumas.
+B Corredor sem sol direto
+t Parede clara devolve luz para as plantas. Pinte de branco, ponha samambaia e peperômia nos suportes e esqueça a horta naquele lado. Limpe o ralo todo mês, porque folha caída em corredor estreito vai direto para ele.
+Q Trepadeira levanta poeira e bicho para dentro de casa?|Com poda e distância da janela, pouco. Problema é planta encostada na esquadria e nunca limpa.
+Q Morar perto da linha do trem atrapalha o plantio?|A vibração não costuma ser problema para vaso bem apoiado. Poeira e calor da parede pesam mais.
+X Sampaio e outros bairros, Diário do Rio|https://diariodorio.com/bairros-esquecidos-da-cidade-do-rio-parte-2/
+X Sampaio, Wikipedia|https://en.wikipedia.org/wiki/Sampaio,_Rio_de_Janeiro
 # Vasco da Gama|Vasco da Gama|no|Centro e arredores|manutencao
 T Jardineiro no bairro Vasco da Gama, RJ | Casa
 D Jardineiro no bairro Vasco da Gama, em volta de São Januário, para casa, vila e galpão: poda, vasos e limpeza. WhatsApp (21) 97202-5533.
@@ -462,7 +520,7 @@ F reparos|Suporte de janela precisa de trava. Vaso não pode depender de equilí
 Q Posso usar água da lavagem de roupa nas plantas?|Com sabão, não. A de chuva é a melhor, guardada com tampa.
 Q Que plantas começar para quem não tem jeito?|As que aguentam esquecimento, como espada-de-são-jorge e zamioculca, longe de crianças e animais que mordem folhas.
 Q Vêm só para replantar cinco vasos?|Pode consultar. Junte com a vizinha e o valor rende mais.
-# Catete|Catete|no|Zona Sul|vasos
+# Catete|Catete|no|Zona Sul|
 T Jardineiro no Catete, RJ | Sobrado e apartamento
 D Jardineiro no Catete para sobrado, vila, apartamento e pátio de prédio: vasos, plantas de sombra, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, vilas e apartamentos do Catete.
@@ -479,6 +537,20 @@ F plantio|Vão de escada com luz de cima aceita uma palmeira estreita.
 Q Quanta água por vaso?|Depende do tamanho e da planta. Comece com pouco, sinta a terra e anote.
 Q Tenho gato. Que cuidado tomar?|Evite plantas tóxicas, como lírio e comigo-ninguém-pode. Mande a foto antes de comprar.
 Q Atendem hostel e pousada?|Sim, mediante consulta de horário e acesso.
+B Mato fechado, em tupi
+t Uma das explicações para o nome Catete é essa: mato fechado. Por ali passava um braço do Rio Carioca, que contornava o Outeiro da Glória até o mar. O mato foi embora, mas sobrou um pedaço de verde que quase todo morador conhece.
+B O que observar no jardim do palácio
+t O jardim do Museu da República passou por uma grande reforma entre 1896 e 1897, quando o palácio virou sede da Presidência. O paisagista Paul Villon, discípulo de Glaziou, cuidou da obra, que deu ao lugar rio artificial, pontes, cascata e gruta. Foi tombado em 1938 e aberto ao público com o museu, em 1960.
+t Passe pela aleia de palmeiras e olhe para baixo. Repare no que cresce onde a copa fecha: com pouca luz a grama falha, e quem vai bem é a forração de sombra. É a mesma solução para o pátio escuro de um sobrado.
+B Pátio de sobrado: luz, piso e parede
+t Meça a luz com o celular ao meio-dia, sem flash. Se a foto sai escura, o pátio é para costela-de-adão, aspidistra e samambaia, não para flor. Borrifar água agrada a folha, mas não substitui rega. Passe pano úmido na folha grande de tempos em tempos.
+t Em ladrilho hidráulico, ponha o vaso sobre pés com feltro ou borracha e nunca arraste. Água parada mancha, e produto ácido ataca o ladrilho. Encoste os vasos a um palmo da parede antiga, para ela respirar.
+B Sem jardineira na janela da rua
+t Vaso no parapeito sobre a calçada é risco para quem passa, mesmo amarrado. Se quer verde na fachada, consulte o condomínio e, em imóvel preservado, o órgão de patrimônio. Do lado de dentro da janela, uma prateleira resolve com o mesmo sol.
+Q Costela-de-adão cabe em apartamento?|Cabe, com espaço para abrir a folha e um tutor. É tóxica se mastigada, então atenção aos animais.
+Q Subir vaso em sobrado sem elevador é possível?|Sim. O vaso sobe vazio, e a terra vai em sacos menores. Diga quantos andares são.
+X O jardim do palácio, Museu da República|https://museudarepublica.museus.gov.br/wp-content/uploads/2019/05/republica-em-documentos_jardim_web.pdf
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 # Pitangueiras|Pitangueiras|nas|Zona Norte · Ilha do Governador|cerca
 T Jardineiro nas Pitangueiras, Ilha, RJ | Casa
 D Jardineiro nas Pitangueiras, na Ilha do Governador, para casa perto da praia e quintal: cerca viva, grama e poda. WhatsApp (21) 97202-5533.

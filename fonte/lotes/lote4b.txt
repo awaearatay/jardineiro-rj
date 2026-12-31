@@ -254,7 +254,7 @@ F limpeza|Laje sem água parada e sem folha no ralo, antes de dezembro.
 Q Posso plantar no chão da Maré?|Teste primeiro. Se a terra tiver entulho ou sal, prefira vaso ou canteiro com terra comprada.
 Q Trepadeira entre casas é boa ideia?|Se os donos concordarem e ela ficar longe da fiação.
 Q Atendem ONG e escola?|Pode consultar com autorização e um responsável no local.
-# Costa Barros|Costa Barros|em|Zona Norte|limpeza
+# Costa Barros|Costa Barros|em|Zona Norte|
 T Jardineiro em Costa Barros, RJ | Casa e quintal
 D Jardineiro em Costa Barros, Zona Norte do Rio, para casa, conjunto e quintal: limpeza, poda, plantio e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e quintais de Costa Barros.
@@ -271,7 +271,21 @@ F vasos|Conjunto: canteiro na janela do térreo só com acordo dos vizinhos.
 Q Fazem muro de contenção?|Não. É obra e precisa de engenheiro.
 Q Pneu em jardim é problema?|Pode juntar água e mosquito. Fure, encha de terra e confira sempre.
 Q Que hora marcar?|De manhã, em geral. Combine um ponto de encontro.
-# Coelho Neto|Coelho Neto|em|Zona Norte|manutencao
+B Já foi terra de fazenda
+t O bairro guarda o sobrenome da família dona das fazendas da região. A terra foi loteada, os morros receberam casas e o quintal encolheu. O relevo ficou: Morro da Lagartixa, Morro do Botafogo e Pedra Rasa ainda desenham as ruas.
+B Canteiro em degraus, na medida certa
+t Marque a linha do degrau com barbante e nível, sempre atravessada ao declive. Faça canteiros baixos, de até um palmo e meio, com pedra assentada e inclinada para dentro do morro. Deixe uma saída para a água em cada ponta. Se precisa de mais altura que isso, já não é jardim, é contenção.
+t Plante logo. Terra nua é a que desce primeiro. Batata-doce, grama-amendoim e grama-preta fecham o chão e dão tempo para as plantas maiores crescerem.
+B Antes da primeira chuva forte de verão
+t Desentupa a canaleta, tire folha do ralo e veja para onde corre a água do telhado. Se ela cai direto no barranco, o problema é esse, e a solução é levar a água para a rede. Não plante bananeira em encosta: segura muita água, tem raiz rasa e tomba com o barranco.
+t Rachadura no chão, porta que passou a emperrar, muro estufado ou árvore inclinando são sinais de perigo. Saia de casa e ligue para a Defesa Civil no 199. Jardineiro não resolve isso, e ninguém deve mexer no terreno antes da vistoria.
+B Um parque perto, com árvore da Mata Atlântica
+t O Parque Carioca Pavuna abriu em junho de 2024, com entrada pela Rua Iguaba Grande, no bairro vizinho. A Prefeitura informou 320 árvores de espécies nativas. Funciona de terça a domingo, conforme a notícia da inauguração. Bom lugar para conhecer pelo porte as árvores que vendem pequenas no viveiro.
+Q Batata-doce no barranco estraga a contenção?|Como cobertura de canteiro baixo, ajuda. Na hora de colher, não revire tudo de uma vez.
+Q Vocês cortam árvore inclinada?|Não em situação de risco. Chame a Defesa Civil no 199 ou os Bombeiros no 193.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Parque Carioca Pavuna, Diário do Rio|https://diariodorio.com/prefeitura-do-rio-inaugura-parque-carioca-pavuna/
+# Coelho Neto|Coelho Neto|em|Zona Norte|
 T Jardineiro em Coelho Neto, RJ | Casa e conjunto
 D Jardineiro em Coelho Neto, Zona Norte do Rio, para casa, conjunto e prédio: poda, grama, vasos e limpeza de quintal. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e prédios de Coelho Neto.
@@ -288,6 +302,21 @@ F cerca|Arbusto separa a área de serviço da entrada.
 Q Lavanda cresce no Rio?|Algumas variedades se adaptam melhor. Sol, pouca água e terra arenosa ajudam.
 Q Atendem a Fazenda Botafogo?|Sim, mediante consulta. Informe o conjunto e o bloco.
 Q Fazem poda de árvore na calçada?|Não. É atribuição da Prefeitura.
+B O bairro já se chamou Areal
+t Antes da homenagem ao escritor, a região e a estação da antiga Estrada de Ferro Rio D'Ouro se chamavam Areal. O nome sugere chão de areia, mas nome não é análise de solo: muito quintal recebeu aterro, entulho e barro de fora ao longo das décadas.
+t Por isso, faça o teste da mão. Molhe um punhado de terra e aperte. Se esfarela, é arenosa: seca rápido e pede composto. Se vira uma bolinha lisa, é argilosa: segura água e pede areia grossa e matéria orgânica. Se aparece caco de tijolo, a primeira tarefa é peneirar.
+B Um canteiro que convive com o varal
+t Alecrim e lavanda querem as mesmas coisas: sol, terra que escoa e pouca água. Plante os dois juntos, com um palmo e meio de distância, e deixe a hortelã de fora, porque ela gosta do contrário. Fique a pelo menos um metro do lençol, para a roupa não roçar na folha.
+t Corte só as pontas verdes. Galho de alecrim já marrom, sem folha, dificilmente rebrota. Uma poda leve por mês rende tempero e mantém o arbusto fechado.
+B Praças para comparar sombra e sol
+t A Praça Professora Virginia Cidade e a Praça Betty Quadros Coimbra estão no mapa do bairro. Passe em horários diferentes e observe onde o banco fica ocupado. É a sombra que escolhe o lugar das pessoas, no quintal também.
+B Gramado entre blocos: quem decide o quê
+t Em conjunto, antes de cortar é bom ter três respostas: até onde vai a área comum, quem autoriza e onde ficam a tomada e a torneira. Com isso resolvido, a altura do corte e o destino das aparas entram no orçamento sem discussão no dia.
+t Folha seca, em camada fina, pode ficar como cobertura nos canteiros. Montes altos encostados em parede não: juntam umidade e bicho.
+Q Alecrim morreu no vaso. O que houve?|Quase sempre é excesso de água ou vaso sem furo. Use terra mais arenosa e regue só quando a superfície secar.
+Q Vocês atendem perto do metrô Coelho Neto?|Sim, mediante consulta. Diga a rua e se há portaria ou acesso direto.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Guia de Coelho Neto, ZAP Imóveis|https://www.zapimoveis.com.br/guia-de-bairros/rj+rio-de-janeiro+coelho-neto/
 # Galeão|Galeão|no|Zona Norte · Ilha do Governador|grama
 T Jardineiro no Galeão, Ilha do Governador, RJ
 D Jardineiro no Galeão, na Ilha do Governador, para casa, hotel, empresa e vila: grama, manutenção, poda e vasos. WhatsApp (21) 97202-5533.
@@ -305,7 +334,7 @@ F plantio|Perto do aeroporto, evite planta que atraia bando de aves e confirme a
 Q Entram em área da Aeronáutica?|Só com autorização. Para casa e empresa, consulte normalmente.
 Q Hotel pode pedir visita semanal?|Pode ser combinado, com horário silencioso e áreas definidas.
 Q Atendem as vilas residenciais?|Sim, mediante consulta sobre o acesso.
-# Honório Gurgel|Honório Gurgel|em|Zona Norte|cerca
+# Honório Gurgel|Honório Gurgel|em|Zona Norte|
 T Jardineiro em Honório Gurgel, RJ | Casa
 D Jardineiro em Honório Gurgel, Zona Norte do Rio, para casa, vila e quintal: poda, plantio, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e vilas de Honório Gurgel.
@@ -322,7 +351,21 @@ F limpeza|Junta de cimento com mato: arranque, varra e feche.
 Q Trepadeira pesa no portão?|Pesa, principalmente molhada. Portão automático não deve receber planta.
 Q Que planta de cheiro usar na janela?|Jasmim, manacá ou manjericão, conforme o sol.
 Q Vocês atendem poucas horas de serviço?|Mande as fotos. O valor é pelo serviço, não pelo tamanho do bairro.
-# Cavalcanti|Cavalcanti|em|Zona Norte|plantio
+B Antes de Honório, Munguengue
+t A estação de trem daqui já se chamou Munguengue. Só depois recebeu o nome de Honório Gurgel do Amaral, político da cidade cuja família tinha fazenda em Irajá. O trilho deu o nome, e o bairro que se formou em volta é de casas próximas umas das outras.
+B O parque comprido que chega até aqui
+t O Parque Madureira cresceu em etapas ao longo da linha do trem e das torres de energia. A ampliação anunciada em 2015 previa 4,5 quilômetros e incluía Honório Gurgel na lista de bairros atendidos. Um dos trechos novos ganhou até um jardim de ervas com 18 espécies.
+t Vale o passeio com olhos de jardineiro. Repare em quais plantas aguentam sol cheio, vento e muita gente. O que vai bem ali, sem mimo, costuma ir bem num portão ensolarado da vizinhança.
+B Trepadeira no portão, passo a passo
+t Primeiro o suporte. Arco ou treliça de ferro tratado, preso no muro e não na folha do portão. Depois a planta: primavera gosta de sol pleno e tem espinho, então precisa ficar longe da campainha e da altura do rosto. Alamanda não tem espinho, mas é tóxica e não combina com criança pequena ou cachorro que mastiga folha.
+t No primeiro ano, conduza poucos ramos e amarre com fita larga, sem apertar. A partir do segundo, pode logo depois da florada. Sem essa poda a planta engrossa por cima, fica pelada embaixo e começa a puxar o ferro.
+B O corredor lateral também conta
+t Em casa colada, o corredor costuma ser o único chão livre. Deixe pelo menos a largura de uma pessoa com sacola. Vasos estreitos, todos do mesmo lado, funcionam melhor que um de cada lado. Se bate pouco sol, use zamioculca, lírio-da-paz ou samambaia, lembrando que as duas primeiras são tóxicas para animais.
+Q Primavera estraga o muro?|A raiz raramente é o problema. O peso dos galhos sem poda é que força grade e reboco.
+Q Dá para ter jardim se o quintal é todo cimentado?|Dá, em vasos grandes ou em canteiro elevado com furo de saída. Quebrar parte do piso é outra opção, a avaliar no local.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Expansão do Parque Madureira, Jornal do Brasil|https://www.jb.com.br/rio/noticias/2015/10/11/amp/expansao-do-parque-madureira-sera-inaugurada-nesta-segunda-feira.html
+# Cavalcanti|Cavalcanti|em|Zona Norte|
 T Jardineiro em Cavalcanti, RJ | Casa e quintal
 D Jardineiro em Cavalcanti, Zona Norte do Rio, para casa, quintal em ladeira e vila: plantio, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Cavalcanti.
@@ -339,6 +382,20 @@ F reparos|Banco, corrimão e degrau de quintal em ladeira: teste antes de confia
 Q Rega por gotejamento vale a pena?|Em terreno que seca rápido, costuma valer. O sistema simples pode ser avaliado.
 Q Dá para plantar em cima de pedra?|Só com camada de terra suficiente ou em vaso.
 Q Atendem casa com escadaria?|Sim. Diga quantos degraus.
+B Um nome que veio pelo trilho
+t O bairro leva o sobrenome de Matias Cavalcanti, encarregado de tráfego da ferrovia. A estação foi instalada em 1892, na linha que depois ficou conhecida como Auxiliar, e as casas subiram a partir dela.
+t É um lugar com folga: pelo mapa aberto, as construções ocupam cerca de um quinto da área do bairro. Sobra chão entre um telhado e outro, e boa parte desse chão é quintal inclinado.
+B Bacia de terra: a obra mais barata do quintal alto
+t Em volta da muda, levante um anel de terra com um palmo de altura e meio metro de largura. Do lado de baixo do declive, deixe um pouco mais alto. Encha de água, espere descer e encha de novo. Por cima, palha ou folha seca, sem encostar no tronco.
+t A bacia dura uma estação. Refaça antes do inverno, que é a época mais seca no Rio, e desmanche se notar água parada por mais de um dia.
+B Que árvore plantar sem perder a vista
+t Pense na altura adulta, não na muda. Pitangueira, jabuticabeira e aceroleira aceitam poda e ficam na altura de uma pessoa ou pouco mais. Mangueira e abacateiro são ótimos para sombra e péssimos para quem quer ver longe. Fique longe do muro de arrimo: raiz e peso não combinam com contenção.
+B Um parque novo no bairro ao lado
+t Piedade ganhou em outubro de 2025 o Parque Piedade, na Rua Manoel Vitorino, com 23 mil metros quadrados e horta urbana, no terreno da antiga Gama Filho. Boa parada para ver canteiro de comida funcionando antes de montar o seu. Confirme o horário antes de sair.
+Q Qual a melhor época para plantar árvore em Cavalcanti?|O começo das chuvas, na primavera, dá mais tempo para a raiz pegar. Fora disso, a rega precisa ser constante.
+Q Vocês fazem escada ou muro no quintal?|Só reparo leve do jardim. Escada de alvenaria e muro de arrimo são obra.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Parque Piedade, Diário do Rio|https://diariodorio.com/rio-ganha-o-parque-piedade-arlindo-cruz-no-terreno-da-gama-filho-prefeitura-investe-r-724-mi-e-ativa-onibus-especial/
 # Caju|Caju|no|Centro e arredores|plantio
 T Jardineiro no Caju, bairro do Rio | Casa e empresa
 D Jardineiro no Caju, na região portuária do Rio, para casa, empresa, pátio e vila: plantio, vasos, limpeza e poda. WhatsApp (21) 97202-5533.
@@ -356,7 +413,7 @@ F limpeza|Terreno junto de galpão deve ficar sem mato e sem recipiente com águ
 Q Cajueiro cabe em quintal?|O anão cabe em quintal médio. O comum cresce muito para os lados.
 Q Vocês cuidam de jazigo em cemitério?|Sim, da parte verde: grama, plantas e limpeza. Mande foto e siga as regras de acesso do cemitério.
 Q Atendem empresa do porto?|Pode consultar com regra de acesso e segurança.
-# Acari|Acari|em|Zona Norte|vasos
+# Acari|Acari|em|Zona Norte|
 T Jardineiro em Acari, RJ | Casa, laje e quintal
 D Jardineiro em Acari, Zona Norte do Rio, para casa, laje, comércio e quintal: vasos, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, lajes e pequenos quintais de Acari.
@@ -373,6 +430,21 @@ F limpeza|Depois da água baixar, retire lama e folha e descarte a terra dos vas
 Q Horta que pegou enchente pode ser comida?|Não. Descarte o que teve contato com a água e troque a terra.
 Q Como começar com pouco dinheiro?|Muda de vizinho, balde furado e composto. O serviço pode ser só a orientação do primeiro plantio.
 Q Vão até Acari?|Consulte com o endereço e um ponto de encontro.
+B Bairro com nome de peixe
+t Acari é um peixe de fundo, de casca dura, parente dos que se vendem em aquário para limpar o vidro. Deu nome ao rio, e o rio deu nome ao bairro. Ele nasce na Serra do Gericinó, atravessa a Zona Norte e deságua no Rio Meriti, na divisa com Duque de Caxias.
+t Já o Conjunto Amarelinho, às margens da Avenida Brasil, é do fim dos anos 1950. Entre prédio, casa e rio, o bairro tem três jeitos de plantar: na janela, na escada e no quintal baixo.
+B Prateleira de planta, firme de verdade
+t Ferro ou madeira tratada, mão francesa presa na alvenaria e uma borda na frente para o vaso não escorregar. Numa escada, a prateleira fica do lado da parede e nunca rouba degrau. Embaixo vão os vasos pesados, em cima os leves.
+t Alecrim, manjericão e pimenta ficam onde pega sol. Hortelã e salsa ficam no nível de baixo, na sombra dos outros. A água que escorre de cima rega quem está embaixo.
+B Quando a previsão é de temporal
+t Faça uma lista curta e deixe colada na geladeira. Subir os vasos. Desligar bomba e tomada do quintal. Guardar adubo e veneno no alto, porque na enchente eles viram contaminação. Tirar do chão tudo que boia.
+t Depois, só volte a mexer na lama com bota e luva de borracha. Água de enchente pode transmitir leptospirose. Se tiver febre ou dor no corpo nos dias seguintes, procure uma unidade de saúde e conte do contato com a água.
+B Recuperar um quintal que alagou
+t Espere secar. Terra revirada molhada vira tijolo. Raspe a camada de lama, abra furos com garfo de jardim e cubra com folhas ou composto. Árvore costuma aguentar. Canteiro de comida recomeça do zero, com terra nova e de preferência em caixa elevada.
+Q Que planta aguenta terreno que encharca?|Helicônia e copo-de-leite toleram umidade. Copo-de-leite é tóxico, então cuidado com criança e animal.
+Q Posso plantar na beira do rio?|Não sem orientação do poder público. A margem é área protegida, e o solo ali se move na cheia.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Rio Acari, Wikipedia|https://en.wikipedia.org/wiki/Acari_River_(Rio_de_Janeiro)
 # Pequena África|Pequena África|na|Centro e arredores|manutencao
 T Jardineiro na Pequena África, RJ | Sobrado e pátio
 D Jardineiro na Pequena África, região portuária do Rio, para sobrado, centro cultural e pátio: vasos, plantio e poda. WhatsApp (21) 97202-5533.
@@ -391,7 +463,7 @@ F plantio|Pátio de casa cultural: canteiro identificado com o nome das plantas 
 Q Vocês sabem o que é cada planta do meu quintal?|Mande foto. Na dúvida, nada é retirado sem a sua confirmação.
 Q Atendem centro cultural e terreiro?|Pode consultar. Seguimos a orientação da casa sobre o que mexer.
 Q Fazem placas com nomes das plantas?|Pode ser combinado como parte do plantio, em modelo simples.
-# Rocinha|Rocinha|na|Zona Sul|vasos
+# Rocinha|Rocinha|na|Zona Sul|
 T Jardineiro na Rocinha, RJ | Laje, casa e comércio
 D Jardineiro na Rocinha para laje, casa, comércio e projeto comunitário: vasos, horta, plantio e limpeza. Consulte no WhatsApp (21) 97202-5533.
 C Jardineiro para lajes, casas e comércios da Rocinha.
@@ -408,7 +480,21 @@ F limpeza|Calha e caixa d'água sem folha. Tampe tudo que segura água.
 Q Cabe horta em laje pequena?|Um metro quadrado com sol já rende tempero para a casa.
 Q Como o material sobe?|Em volumes pequenos, com ponto de encontro na Estrada da Gávea e acompanhamento.
 Q Atendem restaurante e hostel?|Pode consultar com horário calmo e medidas.
-# Tomás Coelho|Tomás Coelho|em|Zona Norte|limpeza
+B Da feira na Gávea ao nome do bairro
+t Nas primeiras décadas do século passado, a antiga Fazenda Quebra-Cangalha virou um conjunto de chácaras de verdura. A colheita era vendida na feira do Largo das Três Vendas, hoje Praça Santos Dumont, na Gávea. Quando perguntavam de onde vinha, o vendedor apontava para o alto e dizia: da minha rocinha.
+B O parque na parte alta
+t O Parque Ecológico da Rocinha foi inaugurado no fim de 2012, entre a Dionéia e o Laboriaux, com mais de 8 mil metros quadrados, trilhas, quadras e hortas comunitárias. Em março de 2025, o Ministério Público foi à Justiça cobrar a recuperação das estruturas. Pergunte a um morador como está o acesso antes de subir.
+t Quem mora encostado na mata tem uma responsabilidade a mais. Não jogue planta de vaso no barranco: jiboia, por exemplo, escapa, sobe nas árvores e abafa a floresta.
+B Planta em beco: regra de altura e de água
+t O suporte fica acima da cabeça de quem passa e dentro da largura da parede, nunca avançando no caminho. Use bucha e parafuso para tijolo furado, ou prenda na coluna. Vaso plástico pesa menos que barro e não quebra se cair.
+t Samambaia gosta de sombra clara e umidade, por isso o beco serve bem. Regue com ela no chão, deixe escorrer e só depois pendure. Assim não pinga no vizinho nem deixa o piso escorregando.
+B O que colher numa laje durante o ano
+t Couve, alface e coentro rendem mais de abril a setembro, quando o sol castiga menos. No verão entram pimenta, quiabo e manjericão. Uma tela de sombreamento bem amarrada estica a época das folhas, mas não pode virar vela em dia de vento.
+Q Jiboia faz mal para criança ou gato?|É tóxica se for mastigada. Deixe pendurada bem alto ou escolha samambaia.
+Q Vocês levam a terra velha embora?|Pode entrar no orçamento. Muitas vezes dá para recuperar a terra com composto e descer menos peso.
+X História da Rocinha, Diário do Rio|https://diariodorio.com/historia-da-rocinha/
+X Ação sobre o Parque Ecológico, Diário do Rio|https://diariodorio.com/mp-move-acao-contra-prefeitura-do-rio-e-estado-por-abandono-do-parque-ecologico-da-rocinha/
+# Tomás Coelho|Tomás Coelho|em|Zona Norte|
 T Jardineiro em Tomás Coelho, RJ | Casa e quintal
 D Jardineiro em Tomás Coelho, Zona Norte do Rio, para casa, conjunto e quintal: limpeza, poda, plantio e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e quintais de Tomás Coelho.
@@ -425,6 +511,21 @@ F grama|Sem tempo para cortar? Troque grama por brita, forração ou piso drenan
 Q Que planta aguenta quem quase não rega?|Suculentas e folhagens de folha grossa, em vaso que escoa.
 Q Marcam para sábado?|Conforme a agenda. Mande duas opções de data.
 Q Piso drenante é serviço de vocês?|Brita e pedrisco no jardim, sim. Piso de concreto drenante é obra.
+B Quem foi Tomás Coelho
+t O conselheiro Thomaz Coelho foi ministro da Guerra no fim do Império e instalou o Colégio Militar, na Tijuca, em 1889. A estação de trem recebeu o nome dele, e o bairro cresceu em volta. Hoje são duas estações com o mesmo nome, a do trem e a do metrô.
+B Um jardim para quem sai cedo e volta tarde
+t Conte quantos minutos por semana você tem de verdade. Com quinze minutos, dá para manter três vasos grandes e um canteiro coberto. Com uma hora, cabe um gramado pequeno. Projeto maior que o tempo do dono vira mato em dois meses.
+t Vaso grande é aliado de quem tem pressa: quanto mais terra, mais devagar seca. Um vaso de quarenta litros à meia-sombra pode passar vários dias sem água, enquanto dez vasinhos pedem rega todo dia.
+B Casca de pinus, brita ou folha seca?
+t Casca de pinus é leve, bonita e se desfaz em um ou dois anos, melhorando a terra. Brita dura para sempre, mas esquenta no sol e não alimenta ninguém. Folha seca é de graça e some rápido. Em qualquer uma, a camada certa tem uns cinco centímetros e não encosta no caule.
+t Cobertura não elimina o mato, só atrasa. O que nasce por cima sai com dois dedos, e é aí que se ganha tempo. Deixar para o mês seguinte é voltar à enxada.
+B Trio resistente para o sol e para a sombra
+t No sol: espada-de-são-jorge, agave sem espinho e moreia. Na sombra clara: zamioculca, pacová e aspidistra. Espada-de-são-jorge e zamioculca são tóxicas se mastigadas, então ficam fora do alcance de criança e de bicho curioso.
+t O Rio Timbó passa pelo bairro. Em rua baixa, ponha os três vasos sobre pés ou tijolos, para a água da chuva correr por baixo.
+Q Vale a pena um timer na torneira?|Vale para quem viaja ou trabalha o dia inteiro. Teste por uma semana antes de confiar nele.
+Q Grama sintética resolve?|Não precisa de corte, mas esquenta bastante ao sol e suja. Para área pequena e coberta, pode servir.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Tomás Coelho, Wikipedia|https://en.wikipedia.org/wiki/Tom%C3%A1s_Coelho
 # Parada de Lucas|Parada de Lucas|em|Zona Norte|manutencao
 T Jardineiro em Parada de Lucas, RJ | Casa e pátio
 D Jardineiro em Parada de Lucas, Zona Norte do Rio, para casa, vila e pátio de empresa: limpeza, poda, reparos e vasos. WhatsApp (21) 97202-5533.
@@ -442,7 +543,7 @@ F plantio|Couve, cebolinha e pimenta para testar a terra antes do jardim.
 Q Minha couve está toda furada. O que é?|Pode ser lagarta. Olhe embaixo da folha de manhã e retire com a mão.
 Q Usam veneno na horta?|Não. O manejo é por retirada, água e planta saudável.
 Q Atendem empresa na Avenida Brasil?|Sim, mediante consulta de acesso e horário.
-# Vila Militar|Vila Militar|na|Zona Oeste|grama
+# Vila Militar|Vila Militar|na|Zona Oeste|
 T Jardineiro na Vila Militar, RJ | Casa com gramado
 D Jardineiro na Vila Militar, Zona Oeste do Rio, para casa com gramado e jardim, com acesso autorizado: grama e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas com jardim na Vila Militar, mediante autorização de acesso.
@@ -459,7 +560,21 @@ F vasos|Quem se muda leva o vaso. Plante no chão só o que pode ficar.
 Q Precisa de autorização para entrar?|Em área controlada, sim. O morador providencia e informa os dados exigidos.
 Q Fazem serviço para entrega de casa?|Sim, pode pedir com a data da vistoria.
 Q Há vínculo com o Exército?|Nenhum. O serviço é particular, para moradores.
-# Barros Filho|Barros Filho|em|Zona Norte|limpeza
+B Um bairro desenhado com jardim
+t As obras da Vila Militar começaram em 1908, e o verde fazia parte do plano. Um estudo de história urbana descreve lotes de cerca de 800 metros quadrados, alguns com mais de mil, e casas soltas no terreno, em meio ao jardim. No mesmo período, bairro operário tinha casa geminada. A diferença aparece até hoje na largura dos gramados.
+B Borda de gramado: o detalhe que muda a rua
+t Grama aparada com borda torta parece descuido. Estique um barbante rente à calçada, corte com pá reta ou tesoura de grama e tire a sobra. Refaça a cada dois meses. No dia a dia basta passar a tesoura no que avançou.
+t Em lote grande, alterne o sentido do corte: uma semana ao longo da casa, na outra atravessado. A máquina deixa de marcar trilha, e o gramado cresce mais em pé.
+B Embaixo das árvores antigas
+t Grama sob copa fechada fica rala, e insistir com adubo não adianta. Troque por grama-preta, clorofito ou lírio-da-paz. Não corte raiz aparente nem suba o nível da terra em volta do tronco: a árvore sente anos depois. Poda de árvore de rua é com a Prefeitura ou com a administração da área.
+B Mudança de casa: o que fazer em cada semana
+t Um mês antes da entrega, pode os arbustos, para dar tempo de rebrotar. Duas semanas antes, acerte canteiro e falha de grama. Na última semana, corte, borda e limpeza. Fotografe tudo no dia da entrega.
+t Ao receber uma casa com mato alto, não corte tudo rente de uma vez. Baixe em duas etapas, com uma semana entre elas. Grama que passou meses alta queima se for raspada.
+Q Em lote de 800 metros, quanto tempo leva o corte?|Depende da altura da grama, das bordas e dos obstáculos. Mande fotos e a medida aproximada para calcular.
+Q Posso mudar o jardim da residência funcional?|Consulte antes quem administra o imóvel. Corte e limpeza são simples, mas canteiro novo pode precisar de autorização.
+X A construção da Vila Militar, USP|https://www.iau.usp.br/shcu2016/anais/wp-content/uploads/pdfs/17.pdf
+X Vila Militar, Wikipedia|https://en.wikipedia.org/wiki/Vila_Militar
+# Barros Filho|Barros Filho|em|Zona Norte|
 T Jardineiro em Barros Filho, RJ | Casa e terreno
 D Jardineiro em Barros Filho, Zona Norte do Rio, para casa, conjunto, galpão e terreno: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e terrenos de Barros Filho.
@@ -476,7 +591,22 @@ F plantio|Divisa protegida com faixa de brita e arbusto do lado de dentro.
 Q O terreno do lado está abandonado. Vocês limpam?|Só com autorização do dono. Denúncia é pelo canal da Prefeitura.
 Q Emitem recibo do serviço?|Combine isso no orçamento, antes da data.
 Q Trabalham em galpão?|Sim, mediante consulta de acesso e segurança.
-# Jacarezinho|Jacarezinho|no|Zona Norte|vasos
+B Pai e filho no mapa
+t Costa Barros e Barros Filho são vizinhos e parentes: os dois nomes vêm da mesma família, dona das terras quando a ferrovia chegou. O filho virou nome de estação, e a estação virou bairro. Hoje a Avenida Brasil corta a área, com casas, conjuntos e galpões dos dois lados.
+B Entre o Rio Acari e o Rio Calogi
+t O terreno perto dos rios é plano, e água parada demora a sair. Antes de plantar na divisa, cave um buraco de dois palmos e encha de água. Se depois de um dia ainda houver água, escolha planta que tolere encharcamento ou eleve o canteiro.
+t Não use entulho para subir o nível do lote por conta própria. A água que saía do seu quintal vai para o do vizinho, e a briga começa ali.
+B A cerca que substitui metro de muro
+t Para divisa de galpão ou lote, plante em linha dupla desencontrada, com meio metro entre as mudas. Murta fecha bem e aceita corte. Primavera e coroa-de-cristo têm espinho, mas a coroa-de-cristo solta um leite que irrita pele e olhos, então não serve perto de calçada, escola ou área de criança.
+t Deixe uma faixa de brita de meio metro junto ao muro. Ela mantém a umidade longe do reboco, facilita ver o que está jogado ali e dá passagem para a poda.
+B Lote vazio: um calendário simples
+t Outubro, dezembro, fevereiro e abril costumam dar conta de um terreno sem árvore. No inverno, uma visita só para tirar o capim seco. Fotografe a cada roçada, com data. Se chegar notificação por causa de mato, o registro ajuda a mostrar o cuidado.
+t Outra saída é plantar. Lote coberto por forração ou com meia dúzia de frutíferas dá menos trabalho que lote que só recebe roçadeira.
+Q O capim do lote vizinho passa para o meu. Como segurar?|Uma faixa de brita com manta por baixo atrapalha a raiz. O corte antes de o capim soltar semente ajuda mais ainda.
+Q Vocês recolhem entulho e móvel velho?|Só o resíduo do jardim. Para entulho e bens inservíveis, peça a remoção à Comlurb pelo 1746.
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
+X Barros Filho, Wikipedia|https://en.wikipedia.org/wiki/Barros_Filho
+# Jacarezinho|Jacarezinho|no|Zona Norte|
 T Jardineiro no Jacarezinho, RJ | Laje e casa
 D Jardineiro no Jacarezinho, Zona Norte do Rio, para laje, casa, comércio e projeto social: vasos, horta e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para lajes, casas e projetos do Jacarezinho.
@@ -493,6 +623,20 @@ F limpeza|Laje livre de entulho: menos peso, menos bicho, mais lugar para planta
 Q Terra em cano seca rápido?|Seca. Regue uma ou duas vezes por dia no calor.
 Q Projeto social pode pedir oficina?|O serviço é de jardinagem. Uma demonstração durante o plantio pode ser combinada.
 Q Como marcar o acesso?|Com ponto de encontro e acompanhante da casa.
+B De onde vem o nome, e por que ele fala de água
+t Jacarezinho não é filhote de jacaré. O nome vem do Rio Jacaré, e a origem tupi citada para o rio é "yacaré", algo torto, sinuoso, como as curvas dele. As casas chegaram aos poucos, numa antiga chácara entre o rio e uma fábrica, e a ocupação cresceu a partir dos anos 1920, com as indústrias da região.
+t Para quem planta, a lição do rio é simples: perto dele o chão é baixo e úmido, e na laje é o contrário, seca em horas. São dois jardins diferentes na mesma rua.
+B Uma horta de quarenta metros quadrados dentro do bairro
+t Na Clínica da Família Anthidio Dias da Silveira existe uma horta comunitária criada em 2016 por profissionais e moradores voluntários, com material reciclado e doações. São nove canteiros em cerca de 40 m², com frutíferas, hortaliças e ervas como boldo, saião e erva-cidreira.
+t É quase o tamanho de uma laje. Ela prova que a medida apertada não impede colheita: o que manda é sol, terra solta e alguém que regue. Pertinho, em Manguinhos, outra horta comunitária beneficiava mais de 800 famílias por mês, segundo reportagem de 2021.
+B Como dividir uma laje pequena
+t Comece pela sombra. Veja onde o sol bate às oito, ao meio-dia e às quatro da tarde. Onde pega sol forte o dia todo, vão pimenta, manjericão e cebolinha. Onde pega só o da manhã, alface e hortelã sofrem menos.
+t Encoste o peso nas bordas apoiadas em parede, nunca no meio do vão, e espalhe os vasos em vez de juntar tudo num canto. Terra molhada pesa muito mais que terra seca. Se a laje tem trinca ou infiltração, chame um profissional de obra antes de levar qualquer vaso.
+Q Posso usar cano que já serviu para esgoto?|Não para comida. Use cano novo ou vaso próprio, com furos embaixo.
+Q Que erva pega fácil para começar?|Boldo, hortelã e cebolinha pegam bem de muda. Deixe a hortelã sozinha no vaso, porque ela toma o espaço das outras.
+X Horta Viva Jacarezinho, Unirio|https://www.unirio.br/reitoria-1/ppgsan/dissertacoes-1/2025/horta-201cviva-jacarezinho201d-por-um-cuidado-agroecologico-em-saude
+X Horta de Manguinhos, Diário do Rio|https://diariodorio.com/horta-de-manguinhos-produz-2-toneladas-de-alimentos-por-mes/
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 # Cidade de Deus|Cidade de Deus|na|Zona Sudoeste|plantio
 T Jardineiro na Cidade de Deus, RJ | Casa e praça
 D Jardineiro na Cidade de Deus, em Jacarepaguá, para casa, apartamento e projeto: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.

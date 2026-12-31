@@ -24,6 +24,8 @@ QUADROS = [("Casas", "Jardim de frente, quintal, varanda e área da piscina.", "
 AVISO = '<p class="note">Os nomes indicam locais da região onde o serviço pode ser pedido. Não representam parceria.</p>'
 def locais(): return f'<section class="section" id="locais">{cab("ONDE FAZEMOS O SERVIÇO", "Casas, condomínios, empresas, hospitais, cemitérios e mais")}<div class="contatos locais">' + "".join(f'<div><h3>{e(t)}</h3><p>{e(x)}</p><a href="{u}">{e(r)}</a></div>' for t, x, u, r in QUADROS) + f"</div>{AVISO}</section>"
 def frentes(t, l): return f'<section class="section lugares frentes">{cab("PARA CADA NECESSIDADE", t)}<ul>' + "".join(f'<li><a href="{SV[i]["arquivo"]}"><strong>{e(SV[i]["h1"])}</strong></a>: {e(x)}</li>' for i, x in l) + "</ul></section>"
+def fontes(l): return '<p class="note">Fontes: ' + "; ".join(f'<a href="{e(u)}" rel="noopener">{e(t)}</a>' for t, u in l) + ".</p>" if l else ""
+def guia(b): return '<article class="section artigo">' + "".join(f"<h2>{e(t)}</h2>{ps(l)}" for t, l in b["blocos"]) + "</article>" + f'<div class="section fontes">{fontes(b["fontes"])}</div>' if b.get("blocos") else ""
 def faq(l, t): return f'<section class="section faq" id="duvidas">{cab("DÚVIDAS FREQUENTES", t)}' + "".join(f"<details><summary>{e(p)}</summary><p>{e(r)}</p></details>" for p, r in l) + "</section>"
 def area(t, lugar, links):
     q = urllib.parse.quote(lugar)
@@ -76,7 +78,7 @@ for b in B:
     pagina(b["arquivo"], b["titulo"], b["descricao"],
       topo(f'{b["curto"]} · {b["regiao"]}'.upper(), "Jardineiro", loc, b["chamada"], "Consultar atendimento " + cur, msg, b.get("arte") or b["arquivo"][:-5])
       + intro(f"COMO É CUIDAR DO JARDIM {cur}".upper(), b["subtitulo"], b["intro"])
-      + frentes("O que combina com o jardim " + cur, b["frentes"]) + servicos("Como podemos ajudar " + cur, b.get("arte")) + lugares("VERDE E PASSEIOS", b["lugares_titulo"], b["lugares"]) + faq(b["faq"], "Perguntas sobre jardineiro " + cur)
+      + guia(b) + frentes("O que combina com o jardim " + cur, b["frentes"]) + servicos("Como podemos ajudar " + cur, b.get("arte")) + lugares("VERDE E PASSEIOS", b["lugares_titulo"], b["lugares"]) + faq(b["faq"], "Perguntas sobre jardineiro " + cur)
       + area(f'{b["curto"]} e bairros vizinhos', b["nome"] + ", Rio de Janeiro, RJ", "<strong>Perto daqui:</strong> " + viz + '. <a href="index.html#bairros">Ver todos os bairros →</a>'), "Jardim bem cuidado " + cur, b["nome"],
       [{"@type": "Service", "name": "Jardineiro " + loc, "provider": {"@id": D+"/#empresa"}, "areaServed": {"@type": "Place", "name": b["nome"] + ", Rio de Janeiro, RJ"}}], tags=f'jardineiro {loc}, jardinagem {loc}, corte de grama {loc}, poda de cerca viva {loc}, jardineiro RJ')
 for s in S:
