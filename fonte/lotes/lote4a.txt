@@ -486,7 +486,7 @@ F cerca|Divisa verde com espécie que não invade a mata. Evite planta agressiva
 Q Tenho nascente no terreno. Posso fazer lago?|Não sem licença. Consulte o órgão ambiental antes de mexer na água.
 Q Que planta não devo pôr perto da mata?|As que se espalham sozinhas. Pergunte antes; algumas viram praga na floresta.
 Q O acesso é difícil. Vocês avaliam?|Mande vídeo da entrada e da subida.
-# Gericinó|Gericinó|em|Zona Oeste|plantio
+# Gericinó|Gericinó|em|Zona Oeste|
 T Jardineiro em Gericinó, RJ | Casa e terreno
 D Jardineiro em Gericinó, junto de Bangu, para casa, quintal e terreno: plantio, limpeza, grama e poda. Mande fotos no WhatsApp (21) 97202-5533.
 C Jardineiro para casas e terrenos de Gericinó, vizinho de Bangu.
@@ -503,7 +503,7 @@ F limpeza|Terreno aberto seca e pega fogo fácil. Mantenha baixo perto da casa.
 Q Quando plantar em lugar tão quente?|No começo da estação chuvosa, com rega garantida nos dias secos.
 Q A palha não atrai bicho?|Em camada fina e longe do tronco, o benefício é maior. Areje de vez em quando.
 Q Atendem Gericinó e Bangu no mesmo dia?|É possível, conforme a agenda.
-# Engenheiro Leal|Engenheiro Leal|em|Zona Norte|vasos
+# Engenheiro Leal|Engenheiro Leal|em|Zona Norte|
 T Jardineiro em Engenheiro Leal, RJ | Casa e vila
 D Jardineiro em Engenheiro Leal, perto de Cascadura e Madureira, para casa, vila e quintal: vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e vilas de Engenheiro Leal.
@@ -551,7 +551,7 @@ Q Costela-de-adão cabe em apartamento?|Cabe, com espaço para abrir a folha e u
 Q Subir vaso em sobrado sem elevador é possível?|Sim. O vaso sobe vazio, e a terra vai em sacos menores. Diga quantos andares são.
 X O jardim do palácio, Museu da República|https://museudarepublica.museus.gov.br/wp-content/uploads/2019/05/republica-em-documentos_jardim_web.pdf
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
-# Pitangueiras|Pitangueiras|nas|Zona Norte · Ilha do Governador|cerca
+# Pitangueiras|Pitangueiras|nas|Zona Norte · Ilha do Governador|
 T Jardineiro nas Pitangueiras, Ilha, RJ | Casa
 D Jardineiro nas Pitangueiras, na Ilha do Governador, para casa perto da praia e quintal: cerca viva, grama e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas das Pitangueiras, na orla da Ilha do Governador.
@@ -568,7 +568,7 @@ F vasos|Pitanga em vaso grande também produz, com sol e água.
 Q Pitangueira demora para fechar?|Leva alguns anos a partir de muda pequena. Muda maior encurta a espera.
 Q Fruta mancha o piso?|Mancha. Deixe a cerca longe de piso claro ou varra na época.
 Q Fornecem as mudas?|Pode ser combinado antes, com quantidade, tamanho e valor.
-# Catumbi|Catumbi|no|Centro e arredores|limpeza
+# Catumbi|Catumbi|no|Centro e arredores|
 T Jardineiro no Catumbi, RJ | Casa, vila e quintal
 D Jardineiro no Catumbi, ao lado de Santa Teresa, para casa, vila e quintal em encosta: limpeza, poda e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e vilas do Catumbi.
@@ -585,7 +585,7 @@ F vasos|Nos fundos sombreados, folhagem em vaso longe da parede úmida.
 Q Planta segura barranco?|Ajuda na camada de cima. Não resolve risco de deslizamento, que é caso de Defesa Civil.
 Q Mato do terreno de cima invade o meu. E aí?|O dono de cima deve cuidar. Do seu lado, a limpeza pode ser feita até a divisa.
 Q Atendem o Catumbi e Santa Teresa juntos?|Pode ser, conforme acesso e agenda.
-# Cidade Universitária|Cidade Universitária|na|Zona Norte|manutencao
+# Cidade Universitária|Cidade Universitária|na|Zona Norte|
 T Jardineiro na Cidade Universitária, Fundão, RJ
 D Jardineiro na Cidade Universitária, Ilha do Fundão, para empresa, laboratório e projeto: canteiro, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para empresas, unidades e projetos da Ilha do Fundão.
@@ -602,7 +602,7 @@ F plantio|Vento aberto da baía: plante em grupos, com tutor nas mudas altas.
 Q Vocês trabalham para a universidade?|Não há vínculo. Unidade, empresa ou projeto que queira orçamento pode consultar.
 Q Precisa de cadastro para entrar?|Informe a regra da unidade, com documento e horário.
 Q Fazem horta para projeto?|Montagem de canteiro pode ser consultada, com foto e responsável.
-# Ribeira|Ribeira|na|Zona Norte · Ilha do Governador|manutencao
+# Ribeira|Ribeira|na|Zona Norte · Ilha do Governador|
 T Jardineiro na Ribeira, Ilha do Governador, RJ
 D Jardineiro na Ribeira, na Ilha do Governador, para casa à beira da baía, quintal e varanda: poda, reparos e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas da Ribeira, na ponta sul da Ilha do Governador.

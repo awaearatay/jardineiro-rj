@@ -14834,7 +14834,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-gericino.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Gericinó se separou de Bangu e tem pouca casa e muito espaço aberto. Ao fundo está a serra do Mendanha, com mata protegida. O clima é de Bangu: verão pesado, chuva forte em pouco tempo e sol que racha a terra.",
    "Terra rachada não absorve água. Molhe devagar, cubra com palha ou folha e plante no fim do dia. Uma cova bem preparada vale por dez regas."
@@ -14888,6 +14888,10 @@
    [
     "Atendem Gericinó e Bangu no mesmo dia?",
     "É possível, conforme a agenda."
+   ],
+   [
+    "Com que frequência a faixa precisa de capina?",
+    "Uma vez no começo da seca e um retoque no meio dela. No verão, com o capim verde, basta aparar."
    ]
   ],
   "titulo": "Jardineiro em Gericinó, RJ | Casa e terreno",
@@ -14896,6 +14900,32 @@
   "subtitulo": "Aos pés da Serra do Mendanha",
   "vizinhos": [
    "Bangu"
+  ],
+  "blocos": [
+   [
+    "Morro liso no nome",
+    [
+     "Gericinó vem do tupi e costuma ser traduzido como morro liso e fechado, em referência ao pico de 889 metros. O bairro só virou bairro em 2004, quando saiu de Bangu. Morro liso lembra terreno aberto, e terreno aberto com capim seco pede uma defesa simples contra o fogo."
+    ]
+   ],
+   [
+    "A faixa limpa em volta da casa",
+    [
+     "Entre junho e setembro, deixe dois a três metros de chão limpo entre o capim e a cerca, o depósito ou a parede. Rastele a palha solta e leve para longe. Capina baixa basta: não precisa raspar até o barro, porque a primeira chuva carregaria a terra."
+    ]
+   ],
+   [
+    "Quando o vizinho põe fogo",
+    [
+     "Queimar lixo ou mato é proibido e foge do controle em minutos. Se a chama aparecer, ligue 193 e não tente apagar sozinho. Mantenha a mangueira pronta e a calha sem folha seca, que é por onde a fagulha costuma entrar na casa."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -14904,7 +14934,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-engenheiro-leal.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "Engenheiro Leal cabe em meio dia de caminhada: pouco mais de meio quilômetro quadrado, entre Cascadura, Madureira e Cavalcanti. Uma rua homenageia Barbosa Rodrigues, botânico que dirigiu o Jardim Botânico. Bom sinal para quem gosta de planta.",
    "As casas são pequenas, com escada e pátio. O jardim é o que se põe na escada, no muro, na janela. Poucas plantas bem cuidadas contam mais que muitas sobrevivendo."
@@ -14958,6 +14988,10 @@
    [
     "Vêm só para replantar cinco vasos?",
     "Pode consultar. Junte com a vizinha e o valor rende mais."
+   ],
+   [
+    "Posso prender a orquídea na árvore da rua?",
+    "Em árvore do seu quintal, sim, com barbante de algodão e sem prego. Na árvore da calçada, que é pública, não amarre nada."
    ]
   ],
   "titulo": "Jardineiro em Engenheiro Leal, RJ | Casa e vila",
@@ -14968,6 +15002,32 @@
    "Cascadura",
    "Madureira",
    "Cavalcanti"
+  ],
+  "blocos": [
+   [
+    "Uma estação de 1892",
+    [
+     "O nome é o da estação aberta em 1892, homenagem a um engenheiro que trabalhou com Paulo de Frontin e Magno de Carvalho. Antes disso, as terras pertenciam ao Engenho da Portela. De engenho a casas com escada, o espaço encolheu, e uma planta combina com isso: a orquídea."
+    ]
+   ],
+   [
+    "Orquídea depois que a flor cai",
+    [
+     "A planta não morreu, está descansando. Na phalaenopsis, corte a haste seca rente à base. Se ela ainda estiver verde, deixe, porque pode brotar outra vez. Mantenha em claridade sem sol do meio-dia, regue quando o substrato secar e adube fraco, a cada quinze dias."
+    ]
+   ],
+   [
+    "Trocar a casca, não a terra",
+    [
+     "Orquídea de vaso vive em casca de pinus ou fibra de coco, nunca em terra de jardim. A cada dois anos a casca apodrece. Tire tudo, corte raiz mole e escura com tesoura limpa e replante num vaso só um pouco maior, com furos dos lados."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15095,7 +15155,7 @@
   "prep": "nas",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-pitangueiras.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "Pitangueira dá uma cerca viva excelente: aceita poda, aguenta brisa do mar, tem folha nova avermelhada e ainda oferece fruta. O bairro que leva o nome dela é pequeno, à beira da baía, com casa, ladeira e algumas piscinas.",
    "Se podar muito, a cerca fica reta e quase sem fruta. Se podar pouco, vira árvore. O meio-termo é cortar o topo e deixar a lateral mais solta do lado de dentro."
@@ -15149,6 +15209,10 @@
    [
     "Fornecem as mudas?",
     "Pode ser combinado antes, com quantidade, tamanho e valor."
+   ],
+   [
+    "Qual o tamanho certo do vaso novo?",
+    "Dois dedos a mais de cada lado. Vaso grande demais guarda água que a raiz pequena não consegue beber."
    ]
   ],
   "titulo": "Jardineiro nas Pitangueiras, Ilha, RJ | Casa",
@@ -15159,6 +15223,32 @@
    "Cacuia",
    "Praia da Bandeira",
    "Zumbi"
+  ],
+  "blocos": [
+   [
+    "O nome não veio da fruta",
+    [
+     "Apesar do que parece, a explicação corrente é que Pitangueiras deriva de uma palavra indígena ligada à ideia de apertado ou afogado. Serve de lembrete para o vaso: raiz apertada e raiz afogada são os dois jeitos mais comuns de perder uma planta sem notar."
+    ]
+   ],
+   [
+    "Raiz apertada",
+    [
+     "Sinais: água que passa direto, raiz saindo pelo furo, planta que murcha horas depois da rega. Tire do vaso e solte o bolo com os dedos. Se a raiz deu voltas no fundo, faça três cortes rasos de cima para baixo e replante com terra nova em volta."
+    ]
+   ],
+   [
+    "Raiz afogada",
+    [
+     "Folha amarela e mole, terra com cheiro de azedo, mosquinha preta voando. Suspenda a rega, tire o prato e deixe secar à sombra. Se o caule ainda estiver firme, corte a raiz podre e recomece em terra solta. Caule mole na base não volta: guarde uma ponta sadia para muda."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15167,7 +15257,7 @@
   "prep": "no",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-catumbi.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "O Catumbi fica no vale, com Santa Teresa por cima. A água, a folha e às vezes a planta do quintal de cima descem até aqui. A casa típica é geminada, com fundos virados para o barranco.",
    "Fundo de casa em barranco precisa ser visto com seriedade. Planta ajuda a segurar terra solta, mas não substitui obra. Se há rachadura ou terra se movendo, chame a Defesa Civil antes de qualquer jardim."
@@ -15221,6 +15311,10 @@
    [
     "Atendem o Catumbi e Santa Teresa juntos?",
     "Pode ser, conforme acesso e agenda."
+   ],
+   [
+    "Parede clara ajuda um pátio escuro?",
+    "Ajuda. Pintar de branco o muro oposto à planta devolve parte da luz e aumenta o número de espécies que se dão bem ali."
    ]
   ],
   "titulo": "Jardineiro no Catumbi, RJ | Casa, vila e quintal",
@@ -15232,6 +15326,32 @@
    "Estácio",
    "Rio Comprido",
    "Cidade Nova"
+  ],
+  "blocos": [
+   [
+    "Água do mato escuro",
+    [
+     "O bairro herdou o nome do rio Catumbi, que em língua indígena seria a água do mato escuro, ou o rio sombreado. Fundo de vale continua com pouca luz, e brigar com isso cansa. Melhor escolher planta que nasceu para a sombra e que tenha cor na folha."
+    ]
+   ],
+   [
+    "Caládio, cor sem sol",
+    [
+     "O tinhorão, ou caládio, faz folha branca, rosa e vermelha onde nenhuma flor abre. Plante o bulbo a cinco centímetros, com terra solta e úmida. No frio a folha some: é descanso. Marque o lugar com uma estaca e pare de regar até brotar na primavera."
+    ]
+   ],
+   [
+    "Atenção com criança e bicho",
+    [
+     "A seiva do tinhorão irrita boca e pele, e ele é tóxico para cão e gato. Use luva na limpeza e plante atrás de outra folhagem, longe do alcance. Onde o cachorro circula, prefira maranta e calateia, que têm desenho bonito e não trazem esse risco."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15240,7 +15360,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-cidade-universitaria.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "A Cidade Universitária é uma ilha de estudo, com quase nenhuma casa. Mesmo assim, é um dos lugares da cidade onde mais se planta: tem horto, horta de restaurante universitário, agrofloresta e uma reserva na ponta do Catalão.",
    "Prédio de empresa e laboratório precisa de jardim que funcione sozinho no recesso. Espécie nativa, cobertura de solo e pouca grama exigem menos água e menos corte num lugar tão aberto ao vento da baía."
@@ -15294,13 +15414,43 @@
    [
     "Fazem horta para projeto?",
     "Montagem de canteiro pode ser consultada, com foto e responsável."
+   ],
+   [
+    "De quanto em quanto tempo limpar em volta das mudas?",
+    "A cada dois meses no primeiro ano. Capim alto em volta abafa a muda e esconde o caule de quem passa com a roçadeira."
    ]
   ],
   "titulo": "Jardineiro na Cidade Universitária, Fundão, RJ",
   "descricao": "Jardineiro na Cidade Universitária, Ilha do Fundão, para empresa, laboratório e projeto: canteiro, grama e vasos. WhatsApp (21) 97202-5533.",
   "chamada": "Jardineiro para empresas, unidades e projetos da Ilha do Fundão.",
   "subtitulo": "Campus com horto, horta e agrofloresta",
-  "vizinhos": []
+  "vizinhos": [],
+  "blocos": [
+   [
+    "Mata na ponta do campus",
+    [
+     "O Parque da Mata Atlântica, na antiga Ilha do Catalão, tem 17 hectares. A implantação recebeu verba federal em 1996, e a universidade registra ali 180 espécies de aves, além de mangue e de uma lagoa que enche na maré alta. A equipe retira capim-colonião e planta mudas no lugar."
+    ]
+   ],
+   [
+    "Placa que ensina quem passa",
+    [
+     "Jardim de escola e de empresa ganha muito com identificação. Anote nome popular, nome científico e mês do plantio. Madeira tratada com texto gravado dura mais que papel plastificado. Finque a estaca a um palmo do caule e nunca pregue nada no tronco."
+    ]
+   ],
+   [
+    "Um caderno do jardim",
+    [
+     "Conte as mudas no plantio e volte a contar aos três, seis e doze meses. Quem morreu, onde e por quê? Com essa lista, a segunda compra acerta mais. É o tipo de registro simples que também ajuda projeto de aluno."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Parque do Catalão, Prefeitura Universitária da UFRJ",
+    "https://prefeitura.ufrj.br/?p=1596"
+   ]
+  ]
  },
  {
   "nome": "Ribeira",
@@ -15308,7 +15458,7 @@
   "prep": "na",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-ribeira.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "A Ribeira tem casa grande, rua curta e barco à vista. Está entre três águas, e o sal é presença constante. O jardim de quem mora perto do cais é feito de coqueiro, planta de folha dura e madeira que pede verniz.",
    "Madeira perto do mar tem calendário próprio. Uma lixa e uma demão por ano custam muito menos que trocar tudo no quinto. O mesmo vale para parafuso: inox desde o começo."
@@ -15362,6 +15512,10 @@
    [
     "O sal mata a grama?",
     "Prejudica. Rega com água doce depois da ventania ajuda a lavar."
+   ],
+   [
+    "Verniz ou óleo para madeira?",
+    "O óleo não descasca e é fácil de renovar, mas pede reaplicação mais frequente. O verniz dura mais e, quando falha, exige lixar tudo."
    ]
   ],
   "titulo": "Jardineiro na Ribeira, Ilha do Governador, RJ",
@@ -15370,6 +15524,32 @@
   "subtitulo": "Casa antiga, barco e jardim de mar",
   "vizinhos": [
    "Zumbi"
+  ],
+  "blocos": [
+   [
+    "A fazenda na beira do mar",
+    [
+     "O bairro vem da Fazenda da Ribeira, do século 19, assim chamada por ficar junto à água. Casa perto do cais tem mais madeira do lado de fora do que se imagina: banco, treliça, pérgula, portãozinho. O verniz é o protetor solar de tudo isso."
+    ]
+   ],
+   [
+    "Passo a passo do banco",
+    [
+     "Lave com escova e sabão neutro e espere dois dias de sol. Lixe no sentido do veio, primeiro grossa, depois fina. Tire o pó com pano úmido. Aplique verniz marítimo em três demãos finas, com lixa leve entre elas. Demão grossa escorre e descasca antes."
+    ]
+   ],
+   [
+    "O dia certo para envernizar",
+    [
+     "Escolha manhã seca, sem vento forte, e termine até o meio da tarde. Orvalho sobre o produto fresco deixa mancha branca. Forre a grama e cubra as plantas próximas. Lata, pincel e pano sujos não vão para o ralo nem para o canteiro."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15378,7 +15558,7 @@
   "prep": "no",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-jabour.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "O Jabour é um miolo de casas em um terço de quilômetro quadrado. A construção média passa dos cem metros quadrados, maior que na vizinhança, e a frente da casa costuma ter recuo. É bairro em que o jardim pode ter desenho, mesmo pequeno.",
    "Como as casas são parecidas em tamanho, a diferença está no cuidado. Portão limpo, arbusto na medida e um canteiro que não invade a calçada já mudam a impressão de quem chega."
@@ -15432,6 +15612,10 @@
    [
     "O Jabour é bairro ou parte de Senador Camará?",
     "Muita gente usa os dois nomes. Informe a rua e está resolvido."
+   ],
+   [
+    "É a mesma figueira que quebra calçada?",
+    "Não. A que levanta piso é outra espécie do mesmo gênero, de porte enorme. A de figo comestível fica pequena com poda anual."
    ]
   ],
   "titulo": "Jardineiro no Jabour, RJ | Casa com jardim",
@@ -15440,6 +15624,32 @@
   "subtitulo": "Loteamento de casas, uma ao lado da outra",
   "vizinhos": [
    "Senador Camará"
+  ],
+  "blocos": [
+   [
+    "Um sobrenome libanês",
+    [
+     "Abrahão Jabour, imigrante libanês nascido em 1884, fundou o bairro que leva o nome da família. No quintal, a homenagem mais saborosa é uma figueira de figo comestível, fruta antiga do Mediterrâneo que se adapta ao calor daqui quando tem sol cheio e terra drenada."
+    ]
+   ],
+   [
+    "Figo em casa",
+    [
+     "Plante a mais de quatro metros da parede ou use um vaso de sessenta litros. No fim do inverno, encurte bem os ramos, porque o fruto nasce no broto novo. Ferrugem na folha é o problema mais comum no verão úmido: recolha as folhas caídas e mantenha a copa aberta."
+    ]
+   ],
+   [
+    "Colher na hora certa",
+    [
+     "O figo maduro amolece e pende no galho. Verde, solta um leite que irrita a pele, e ele não amadurece direito depois de colhido. Use luva e manga comprida. Uma rede fina sobre a copa divide a safra com os passarinhos em vez de perder tudo."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15448,7 +15658,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-praca-da-bandeira.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "A Praça da Bandeira é passagem entre a Tijuca e o Centro, e também virou ponto de bares e restaurantes em ruas pequenas. Sobrado com pátio é o cenário típico. Planta ali precisa aguentar cadeira arrastando, fumaça da cozinha e luz de noite.",
    "A região é baixa e ficou famosa por alagamentos. Vaso no térreo deve ser alto e pesado, e nada pode tapar o ralo. Terra solta na calçada, nem pensar."
@@ -15502,6 +15712,10 @@
    [
     "Que planta aguenta ambiente noturno?",
     "Folhagem de sombra, desde que receba luz de dia ou entre em rodízio."
+   ],
+   [
+    "Dá para desinfetar o vaso?",
+    "Sim. Esvazie, escove e deixe de molho em água com um pouco de água sanitária. Enxágue bem e seque ao sol antes de plantar outra vez."
    ]
   ],
   "titulo": "Jardineiro na Praça da Bandeira, RJ | Casa e prédio",
@@ -15514,6 +15728,36 @@
    "Maracanã",
    "Cidade Nova",
    "Estácio"
+  ],
+  "blocos": [
+   [
+    "O tanque embaixo da praça",
+    [
+     "Desde 29 de dezembro de 2013 existe sob a praça um reservatório para 18 milhões de litros de chuva. O nome antigo do lugar tem outra história: ali funcionou o matadouro da cidade, de 1853 a 1881. Mesmo com o reservatório, jardim em rua baixa deve estar pronto para molhar."
+    ]
+   ],
+   [
+    "Depois que a água baixa",
+    [
+     "Use bota e luva, porque água de enchente transmite doença. Lave o barro das folhas com jato fraco ainda no mesmo dia, pois lama seca tapa os poros. Retire a camada de cima da terra do vaso e descarte. Só volte a regar quando o solo secar."
+    ]
+   ],
+   [
+    "O que jogar fora",
+    [
+     "Tempero, alface e qualquer verdura que ficou debaixo da enchente vão para o lixo, sem discussão. Fruta de casca que não encostou na água pode ser lavada. Arbusto firme costuma se recuperar em um mês, mesmo perdendo as folhas de baixo."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Reservatório da praça, Super Rádio Tupi",
+    "https://www.tupi.fm/?p=1731002"
+   ],
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15522,7 +15766,7 @@
   "prep": "na",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-saude.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "O bairro da Saúde sobe o Morro da Conceição por ladeiras de pedra, com casinhas coloridas e vasos na janela. Embaixo, há prédio envidraçado e escritório. São duas escalas de verde: a lata de manjericão e o jardim corporativo.",
    "Na ladeira, o encanto está na simplicidade. Vaso de barro, planta de avó, cor. Quem vem reformar um sobrado faz bem em manter esse jeito, em vez de trazer um jardim pronto de revista."
@@ -15576,6 +15820,10 @@
    [
     "É página de saúde?",
     "Não. Saúde é o nome do bairro na região portuária do Rio."
+   ],
+   [
+    "Jardineira de janela pode cair?",
+    "Pode, se estiver só apoiada. Prenda com suporte por dentro ou com trava de metal, e confira o parafuso a cada seis meses."
    ]
   ],
   "titulo": "Jardineiro no bairro da Saúde, RJ | Sobrado",
@@ -15586,6 +15834,32 @@
    "Pequena África",
    "Centro",
    "Gamboa"
+  ],
+  "blocos": [
+   [
+    "A promessa de um marido",
+    [
+     "A capela de Nossa Senhora da Saúde, de 1742, teria sido erguida por Manuel Negreiros em agradecimento pela melhora da esposa. O bairro ficou com o nome da santa. Nas janelas em volta, a flor que mais combina com a casa antiga continua sendo o gerânio."
+    ]
+   ],
+   [
+    "Gerânio que não para de florir",
+    [
+     "Ele quer quatro horas de sol e terra que seque entre uma rega e outra. Quebre a haste da flor murcha na junta com o caule, a cada semana. Fevereiro é o mês difícil: calor com chuva apodrece a base. Leve para baixo do beiral até o tempo firmar."
+    ]
+   ],
+   [
+    "Muda de galho, de graça",
+    [
+     "Corte uma ponta de dez centímetros sem flor, tire as folhas de baixo e deixe o corte secar por um dia. Plante em areia úmida, à sombra clara. Em três semanas enraíza. Faça isso em maio e terá planta nova quando a velha ficar lenhosa."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15594,7 +15868,7 @@
   "prep": "na",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-praia-da-bandeira.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "A Praia da Bandeira tem menos de quatrocentos mil metros quadrados e casas com área média de quase cento e cinquenta, uma das maiores da Ilha. Isso quer dizer fachada larga, garagem funda e quintal que ainda respira.",
    "Casa grande com jardim pequeno fica pesada. Planta alta nos cantos e trepadeira na parede equilibram. O gramado, se houver, deve ser um retângulo limpo, sem recortes difíceis de aparar."
@@ -15648,6 +15922,10 @@
    [
     "Fazem visita na Ilha em sábado?",
     "Depende da agenda. Sugira duas datas."
+   ],
+   [
+    "Treliça de PVC serve?",
+    "Serve para planta leve. Para trepadeira de madeira grossa, use madeira tratada ou metal, porque o PVC enverga com o peso e com o sol."
    ]
   ],
   "titulo": "Jardineiro na Praia da Bandeira, Ilha, RJ | Casa",
@@ -15658,6 +15936,32 @@
    "Cocotá",
    "Pitangueiras",
    "Cacuia"
+  ],
+  "blocos": [
+   [
+    "A bandeira ao lado do canhão",
+    [
+     "Nos anos 1920, uma bandeira ficava hasteada junto a um canhão, no pequeno forte da Ponta do Tiro. Daí o nome da praia. O que faz bandeira tremular também sacode trepadeira, e parede larga de frente para a baía precisa de uma treliça bem presa."
+    ]
+   ],
+   [
+    "Montar a treliça",
+    [
+     "Deixe cinco centímetros entre a madeira e a parede, com calço, para o ar passar e a pintura não mofar. Use parafuso inox e bucha certa para o tipo de tijolo. Dois fixadores por metro resolvem. Se um dia for pintar, basta soltar por baixo e inclinar."
+    ]
+   ],
+   [
+    "Sete-léguas, flor rosa sem grude",
+    [
+     "A sete-léguas é rápida, dá cachos rosados e não gruda na parede, então depende dos seus nós. Amarre com fita macia em oito, com folga. Depois de cada florada, corte um terço. Sem poda ela vira um tufo no alto, com a base pelada."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15666,7 +15970,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-sao-francisco-xavier.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "São Francisco Xavier está entre viadutos, trilhos e grandes avenidas, mas tem casa de esquina com varanda, vila e prédio baixo. A janela costuma ser fechada por causa do ruído, e a planta de dentro ganha importância.",
    "Planta de interior perto de janela fechada recebe luz, mas pouco ar. Abrir de manhã, girar o vaso e limpar a folha com pano úmido são cuidados que custam minutos."
@@ -15720,6 +16024,10 @@
    [
     "Fica perto da estação do metrô com esse nome?",
     "O nome é parecido, mas a estação fica na Tijuca. Aqui é o bairro."
+   ],
+   [
+    "Jiboia faz mal para gato?",
+    "Faz. Mastigada, irrita a boca e causa vômito. Deixe o pote em prateleira alta ou troque por clorofito, a planta-aranha, que não é tóxica para gatos."
    ]
   ],
   "titulo": "Jardineiro em São Francisco Xavier, RJ | Casa",
@@ -15732,6 +16040,32 @@
    "Benfica",
    "Vila Isabel",
    "Maracanã"
+  ],
+  "blocos": [
+   [
+    "Pedaço das terras dos jesuítas",
+    [
+     "Um dos menores bairros da cidade ocupa parte do que foi o Engenho Novo dos jesuítas, de 1707. Hoje o terreno coube na janela. E a janela é um bom lugar para multiplicar planta sem gastar nada, usando só água e vidro."
+    ]
+   ],
+   [
+    "Jiboia no pote",
+    [
+     "Corte o ramo logo abaixo de um nó, aquele ponto com um botão escuro. Mergulhe o nó, nunca a folha. Troque a água a cada três dias, para não apodrecer nem criar mosquito. Em duas ou três semanas saem raízes brancas, e aí já pode ir para a terra."
+    ]
+   ],
+   [
+    "Outras que aceitam água",
+    [
+     "Singônio, tradescância, hortelã e lírio-da-paz enraízam do mesmo jeito. Suculenta não: apodrece. Vidro escuro forma menos limo que o transparente. Se quiser manter para sempre na água, pingue adubo líquido muito diluído uma vez por mês."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -15740,7 +16074,7 @@
   "prep": "no",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-campo-dos-afonsos.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "O Campo dos Afonsos é o berço da aviação militar no Brasil. Tem muita área aberta, poucas construções e um museu com aviões. Onde há moradia, o terreno é plano e o gramado, generoso.",
    "Terreno plano engana. Sem uma leve queda, a água para no meio. Antes de reclamar da grama amarela, vale pôr uma mangueira por meia hora e ver para que lado a água anda."
@@ -15794,6 +16128,10 @@
    [
     "Qual a altura da grama em área grande?",
     "Um pouco mais alta que em jardim pequeno. Aguenta melhor o sol e o vento."
+   ],
+   [
+    "Quanto material preciso?",
+    "Um centímetro em cem metros quadrados dá um metro cúbico de mistura. Meça os buracos antes de pedir caminhão, porque quase sempre é bem menos."
    ]
   ],
   "titulo": "Jardineiro no Campo dos Afonsos, RJ | Casa e grama",
@@ -15806,6 +16144,36 @@
    "Marechal Hermes",
    "Vila Valqueire",
    "Deodoro"
+  ],
+  "blocos": [
+   [
+    "De engenho a pista de pouso",
+    [
+     "O Engenho dos Afonsos tinha cana e gado. Em 1912 o Aeroclube Brasileiro começou a funcionar no campo, com Santos Dumont como presidente de honra. O Museu Aeroespacial abriu em 1976. Pista e gramado têm uma exigência em comum: superfície sem buraco."
+    ]
+   ],
+   [
+    "Nivelar com areia",
+    [
+     "Buraco raso não pede arrancar a placa. Corte a grama baixa e espalhe uma mistura de areia lavada e terra peneirada, com no máximo um centímetro por vez. Passe o rastelo de costas até as pontas das folhas aparecerem. Repita depois de um mês, se faltar."
+    ]
+   ],
+   [
+    "Quando fazer e o que evitar",
+    [
+     "Setembro a novembro, com a grama crescendo, é a melhor época. Nunca use areia de praia, por causa do sal. Não cubra a folha inteira, senão ela apodrece. E buraco que volta no mesmo ponto pode ser cano furado ou formigueiro: investigue antes de encher."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História do Campo dos Afonsos, Diário do Rio",
+    "https://diariodorio.com/historia-do-campo-dos-afonsos/"
+   ],
+   [
+    "Museu Aeroespacial, Diário do Rio",
+    "https://diariodorio.com/historia-do-museu-aeroespacial-no-campo-dos-afonsos/"
+   ]
   ]
  },
  {
@@ -15814,7 +16182,7 @@
   "prep": "na",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-cidade-nova.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "Na Cidade Nova, o vidro dos prédios reflete sol para o outro lado da rua. Um canteiro que deveria estar na sombra acaba queimado por um facho de luz às três da tarde. Quem projeta sem ver o lugar em horários diferentes erra a planta.",
    "Entre os edifícios sobrevive casario antigo, com porta na calçada e quintal nos fundos. Ali o serviço é o mesmo de qualquer bairro, só que o carro para mais longe."
@@ -15868,6 +16236,10 @@
    [
     "No Carnaval há atendimento na região?",
     "O acesso muda bastante. Programe para antes ou depois."
+   ],
+   [
+    "Existe exame de terra?",
+    "Existe. Laboratórios de solo recebem amostra e informam acidez e nutrientes. Para suspeita de contaminação, peça a análise específica de metais."
    ]
   ],
   "titulo": "Jardineiro na Cidade Nova, RJ | Prédio e empresa",
@@ -15880,6 +16252,36 @@
    "Centro",
    "Praça da Bandeira",
    "Santa Teresa"
+  ],
+  "blocos": [
+   [
+    "Chão que veio de fora",
+    [
+     "A região era um alagadiço no caminho entre o Centro e a Tijuca, aterrado a partir do tempo de Dom João VI. O Canal do Mangue foi inaugurado em 7 de setembro de 1860. Quem cava num quintal daqui pode achar caco, tijolo e pedra em vez de terra."
+    ]
+   ],
+   [
+    "Peneirar o canteiro",
+    [
+     "Cave trinta centímetros e passe a terra numa peneira de malha média, apoiada no carrinho. O que ficar em cima, separe: pedra vira dreno, vidro e ferro vão para o descarte. Devolva a terra fina com um terço de composto. Use luva grossa, por causa do vidro."
+    ]
+   ],
+   [
+    "Terra duvidosa pede cuidado",
+    [
+     "Onde houve oficina, posto ou entulho de obra, não plante comida direto no chão. Metal e óleo não aparecem a olho nu. Faça a horta em caixa com fundo e terra comprada, e deixe o canteiro antigo para arbusto e flor."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História da Cidade Nova, Diário do Rio",
+    "https://diariodorio.com/historia-da-cidade-nova/"
+   ],
+   [
+    "Canal do Mangue, Diário do Rio",
+    "https://diariodorio.com/historia-do-canal-do-mangue"
+   ]
   ]
  },
  {
@@ -15888,7 +16290,7 @@
   "prep": "na",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-lapa.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "A Lapa dorme tarde, então o jardim trabalha de manhã. Bar e hostel costumam ter pátio ou terraço em que a planta faz a decoração. O desafio é resistir a copo, cinza e aperto no fim de semana.",
    "Vaso no chão tomba ou vira banco. Melhor subir: jardineira na parede, planta pendente no alto, treliça no canto. O verde fica ao alcance do olhar e longe do copo."
@@ -15942,6 +16344,10 @@
    [
     "Atendem apartamento pequeno na Lapa?",
     "Sim, para vasos e replantio, com fotos."
+   ],
+   [
+    "Ráfis aguenta sol direto?",
+    "O da manhã, sim. Sol forte da tarde amarela a folha inteira. Se for mudar de lugar, faça em etapas de uma semana."
    ]
   ],
   "titulo": "Jardineiro na Lapa, Rio de Janeiro | Sobrado e bar",
@@ -15952,6 +16358,32 @@
    "Centro",
    "Santa Teresa",
    "Glória"
+  ],
+  "blocos": [
+   [
+    "O jardim mais antigo do pedaço",
+    [
+     "O Passeio Público foi encomendado a Mestre Valentim em 1779 e ficou pronto em 1783. Em 1864, o paisagista Glaziou recebeu a tarefa de refazer tudo em estilo inglês. A lição serve para pátio de sobrado: até jardim famoso é redesenhado quando o uso muda."
+    ]
+   ],
+   [
+    "Ráfis, a palmeira do canto escuro",
+    [
+     "A palmeira-ráfis aguenta pátio com pouca luz, vento de porta e esbarrão de cliente. Cresce devagar e não suja o chão. Ponta marrom é ar seco ou excesso de adubo. Apare com tesoura, seguindo o formato da folha, e deixe um fio marrom para não ferir o verde."
+    ]
+   ],
+   [
+    "Dividir em vez de comprar",
+    [
+     "Touceira que lota o vaso rende duas ou três. Em outubro, tire do vaso, separe com serra limpa e garanta raiz em cada parte. Regue pouco na primeira semana. Assim um pátio inteiro ganha o mesmo desenho a partir de uma planta só."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Passeio Público, Wikipédia em inglês",
+    "https://en.wikipedia.org/wiki/Passeio_P%C3%BAblico_(Rio_de_Janeiro)"
+   ]
   ]
  },
  {
@@ -15960,7 +16392,7 @@
   "prep": "no",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-cocota.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "O Cocotá é um dos centros da Ilha: tem comércio, estação das barcas e um parque à beira d'água com nome de poeta. A rua é movimentada de dia e calma à noite. O verde de loja e de prédio pequeno pesa bastante na aparência do lugar.",
    "A orla traz vento e umidade. Para a frente de loja, escolha planta que aguente os dois e não solte folha na porta. Para casa atrás da avenida, a liberdade é maior."
@@ -16014,6 +16446,10 @@
    [
     "Atendem prédio residencial no Cocotá?",
     "Sim, mediante consulta com fotos da frente e dos fundos."
+   ],
+   [
+    "Toda mandioca de quintal pode ser comida?",
+    "Não. Existe a mansa, ou aipim, e a brava, que tem veneno e exige preparo próprio. Só plante rama de origem conhecida e nunca coma crua."
    ]
   ],
   "titulo": "Jardineiro no Cocotá, Ilha do Governador, RJ",
@@ -16026,6 +16462,32 @@
    "Jardim Carioca",
    "Bancários",
    "Cacuia"
+  ],
+  "blocos": [
+   [
+    "Roça no nome",
+    [
+     "Cocotá quer dizer roças, e a praia já se chamou da Olaria. Uma das plantas de roça mais fáceis continua cabendo no quintal: a mandioca, também chamada de aipim. Pede sol, terra solta e quase nenhum cuidado durante uns oito a dez meses."
+    ]
+   ],
+   [
+    "Plantar o pedaço certo",
+    [
+     "O que se planta é o caule, não a raiz. Corte um pedaço de quinze centímetros da parte do meio, com cinco ou seis nós, e deite na cova rasa. Um metro entre as plantas. Terra encharcada apodrece tudo, então faça um montinho se o terreno segura água."
+    ]
+   ],
+   [
+    "Colher sem quebrar",
+    [
+     "Pode a rama dias antes e solte a terra em volta com garfo, longe do caule. Puxe devagar, com as duas mãos. Depois de arrancada, ela escurece em dois ou três dias. Descasque, corte e congele crua, ou deixe na terra o que não for usar logo."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -16034,7 +16496,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-leme.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "O Leme é o canto tranquilo da praia de Copacabana. De um lado o mar, do outro o morro com mata protegida, e só duas ruas no meio. Por isso um apartamento pode ouvir onda e passarinho ao mesmo tempo.",
    "Na Avenida Atlântica, sal e vento mandam. Na Gustavo Sampaio, a sombra dos prédios. Nos fundos, perto do morro, umidade. Três ambientes em duzentos metros, e três listas de plantas."
@@ -16088,6 +16550,10 @@
    [
     "Atendem hotel no Leme?",
     "Pode consultar com horário, áreas e frequência."
+   ],
+   [
+    "Posso buscar muda na praia?",
+    "Não. Vegetação de restinga é protegida. Compre em viveiro que trabalhe com espécie nativa e peça nota."
    ]
   ],
   "titulo": "Jardineiro no Leme, RJ | Varanda, prédio e casa",
@@ -16097,6 +16563,36 @@
   "vizinhos": [
    "Copacabana",
    "Urca"
+  ],
+  "blocos": [
+   [
+    "Uma pedra em forma de leme",
+    [
+     "O morro lembra a peça que dá direção ao navio, e o bairro ficou com o nome. Lá em cima, o Forte Duque de Caxias se alcança por uma ladeira de paralelepípedo de uns 800 metros, sombreada por Mata Atlântica. É boa aula de planta que vive perto do sal."
+    ]
+   ],
+   [
+    "Ipomeia-da-praia no canteiro",
+    [
+     "Na vizinha Copacabana, um trecho de restinga vem sendo refeito desde 2021. A ideia vale para a portaria: a ipomeia-da-praia rasteja, segura a areia e abre flor roxa. Plante em solo arenoso, com pleno sol e vinte centímetros entre as mudas. Adubo demais só atrapalha."
+    ]
+   ],
+   [
+    "Canteiro de areia não é descuido",
+    [
+     "Quem passa pode achar que faltou grama. Uma borda baixa de pedra e uma plaquinha resolvem a impressão. Retire copo e bituca toda semana e pise o menos possível. Depois de fechada, a cobertura quase não pede rega fora da estiagem."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Forte do Leme, Catraca Livre",
+    "https://catracalivre.com.br/agenda/forte-do-leme-rio/"
+   ],
+   [
+    "Restinga em Copacabana, Diário do Rio",
+    "https://diariodorio.com/praia-de-copacabana-ganha-restauro-de-ecossistema-e-ve-nascimento-de-restinga-na-orla/"
+   ]
   ]
  },
  {
@@ -16105,7 +16601,7 @@
   "prep": "no",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-zumbi.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Com só 160 mil metros quadrados, o Zumbi é um dos menores bairros do Rio. São pouco mais de trezentas construções e, mesmo assim, uma dúzia de piscinas no mapa. É lugar de casa cuidada e churrasco de domingo.",
    "Em quintal pequeno com piscina, sobra uma faixa em volta. Pode ser grama, pedra ou deck. O segredo é usar um material só, com uma planta forte em cada ponta."
@@ -16159,6 +16655,10 @@
    [
     "Um bairro tão pequeno é atendido?",
     "É, mediante agenda, junto com os vizinhos da Ilha."
+   ],
+   [
+    "Preciso de cimento na borda?",
+    "Em jardim de casa, não. Areia socada segura, deixa a água passar e permite refazer a linha se você mudar de ideia."
    ]
   ],
   "titulo": "Jardineiro no Zumbi, Ilha do Governador, RJ",
@@ -16169,6 +16669,32 @@
    "Cacuia",
    "Pitangueiras",
    "Ribeira"
+  ],
+  "blocos": [
+   [
+    "Cintura, não quilombo",
+    [
+     "O nome não se refere a Zumbi dos Palmares. Viria do tupi tumby, cintura, pela curva que a praia desenha. Curva também é o melhor recurso para quintal estreito: uma linha sinuosa faz o olho demorar mais e o espaço parecer maior."
+    ]
+   ],
+   [
+    "Riscar a curva",
+    [
+     "Estenda a mangueira no gramado e ajuste até gostar. Olhe da janela, de onde o jardim é mais visto. Poucas curvas largas, nunca um zigue-zague. Passe o cortador ao lado antes de cavar: se ele não faz a volta de uma vez, a curva está fechada demais."
+    ]
+   ],
+   [
+    "Assentar o tijolo",
+    [
+     "Abra uma vala de dez centímetros, ponha cinco de areia socada e deite o tijolo maciço bem encostado no outro. O topo fica na altura da grama, para a roda do cortador passar por cima. Tijolo em pé e inclinado é bonito, mas solta fácil."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -16177,7 +16703,7 @@
   "prep": "em",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-grumari.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Grumari tem menos de cem construções e mais de 70% de mata, dentro de área de proteção ambiental. Aqui a primeira pergunta não é qual planta usar, e sim o que é permitido. Jardim só no entorno da casa já existente, com espécie da região.",
    "Restinga e mata atlântica oferecem planta linda e acostumada ao vento e ao sal. Trazer espécie de fora pode causar problema, porque algumas escapam do quintal e tomam a encosta."
@@ -16236,6 +16762,10 @@
    [
     "Fazem visita única?",
     "Pode ser consultada, com localização e fotos."
+   ],
+   [
+    "Achei um lagarto no jardim. E agora?",
+    "Deixe seguir. Ele come inseto e não ataca. Se estiver ferido, chame a Patrulha Ambiental pelo 1746 em vez de pegar com a mão."
    ]
   ],
   "titulo": "Jardineiro em Grumari, RJ | Sítio e casa na mata",
@@ -16245,6 +16775,36 @@
   "vizinhos": [
    "Recreio dos Bandeirantes",
    "Barra de Guaratiba"
+  ],
+  "blocos": [
+   [
+    "804 hectares de cuidado",
+    [
+     "A área estudada de Grumari soma 804,73 hectares, com restinga junto da praia e sobreposição com o Parque Estadual da Pedra Branca acima dos cem metros. A cidade mapeou suas restingas com imagens de 2024. O levantamento registra o lagartinho-branco-da-praia, ameaçado e exclusivo do litoral do Rio."
+    ]
+   ],
+   [
+    "Cerca baixa que protege sem fechar",
+    [
+     "Uma cerca de madeira na altura do joelho já mostra onde não pisar. Deixe vão embaixo, de um palmo, para bicho pequeno atravessar. Trabalhe pelo lado de dentro do terreno, com furo manual, sem máquina na areia. Nada de arame farpado perto da mata."
+    ]
+   ],
+   [
+    "Luz e som contam",
+    [
+     "À noite, lâmpada forte virada para a vegetação confunde inseto e ave. Use luz amarela, baixa, apontada para o chão e com sensor. Ferramenta a motor, só no meio do dia e por pouco tempo. Resto de comida e saco de lixo ficam dentro de casa até a coleta."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Área de Grumari, revista Uso Público, UFF",
+    "https://periodicos.uff.br/uso_publico/article/download/28745/16682"
+   ],
+   [
+    "Restingas Cariocas, Diário do Rio",
+    "https://diariodorio.com/restingas-cariocas-reune-dados-sobre-ecossistema-ameacado-no-rio/"
+   ]
   ]
  },
  {
@@ -16253,7 +16813,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-vigario-geral.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Vigário Geral está na borda norte do Rio, separado de Duque de Caxias pelo rio. Quase não tem mata, e o sol bate firme do começo ao fim do dia. Uma árvore de quintal serve a duas ou três casas em volta.",
    "Para quem começa do zero, a ordem é terra, sombra, tempero. Um canteiro elevado feito com blocos, uma frutífera pequena e uma jardineira na cozinha já dão resultado em uma estação."
@@ -16307,6 +16867,10 @@
    [
     "Atendem Caxias também?",
     "O site é do Rio. Para fora da cidade, pergunte pelo WhatsApp."
+   ],
+   [
+    "A raiz da amoreira é agressiva?",
+    "Cresce bastante e busca umidade. Fique a três metros de esgoto e cisterna, e controle o tamanho da copa com a poda de inverno."
    ]
   ],
   "titulo": "Jardineiro em Vigário Geral, RJ | Casa e quintal",
@@ -16317,6 +16881,32 @@
    "Parada de Lucas",
    "Jardim América",
    "Irajá"
+  ],
+  "blocos": [
+   [
+    "Terras de um cônego",
+    [
+     "A versão mais citada liga o nome ao Engenho do Vigário Geral, do século 18, do cônego Luiz Borges da Silva Oliveira. Existem outras. De um quintal antigo, o que muita família lembra é a árvore de fruta que mancha a roupa: a amoreira."
+    ]
+   ],
+   [
+    "Amora em dois anos",
+    [
+     "Poucas frutíferas dão tão cedo. Estaca de galho grosso, plantada em julho, enraíza sozinha. Precisa de sol e de três metros livres. Pode no inverno, encurtando os ramos, e a fruta vem no broto novo. Depois da colheita, uma segunda poda leve costuma render outra carga."
+    ]
+   ],
+   [
+    "Mancha, varal e calçada",
+    [
+     "Não plante perto do varal, do carro nem do piso claro. O suco tinge tecido e cimento. Uma lona no chão, sacudida duas vezes por semana na safra, evita formiga e fruta pisada. Na pele, a mancha sai esfregando uma amora ainda verde."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -16325,7 +16915,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-complexo-do-alemao.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "O Alemão fica na Serra da Misericórdia, um maciço que ainda guarda trechos verdes entre os bairros. Na comunidade, com casa média de menos de sessenta metros quadrados, a laje é o quintal. E laje com sol é ótima para horta.",
    "Balde, caixote e garrafa viram vaso, com furo e pedrisco no fundo. Alface, cebolinha e couve crescem rápido e animam a continuar. Depois dá para pensar em maracujá na grade, que ainda faz sombra."
@@ -16379,6 +16969,10 @@
    [
     "Como combinar o acesso?",
     "Com ponto de encontro e uma pessoa da casa acompanhando."
+   ],
+   [
+    "Balde de tinta serve?",
+    "Prefira balde que guardou alimento, como o de margarina de padaria. Resto de tinta ou de produto químico pode passar para a planta que você vai comer."
    ]
   ],
   "titulo": "Jardineiro no Complexo do Alemão, RJ | Laje e casa",
@@ -16391,6 +16985,36 @@
    "Ramos",
    "Bonsucesso",
    "Higienópolis"
+  ],
+  "blocos": [
+   [
+    "O alemão era polonês",
+    [
+     "Leonard Kacsmarkiewiez comprou terras na Serra da Misericórdia e ganhou o apelido de Alemão. Na mesma serra atua o Verdejar, grupo criado em 1997 por Luiz Marins, o Luiz Poeta, que em 1998 abriu uma horta para frear a ocupação da mata."
+    ]
+   ],
+   [
+    "Pimenta em balde",
+    [
+     "Balde de dez litros com seis furos no fundo sustenta um pé de pimenta por dois anos. Dedo-de-moça, biquinho e malagueta adoram laje quente. Regue cedo e só repita quando a terra secar na superfície. Tutor de bambu evita que o vento quebre o galho carregado."
+    ]
+   ],
+   [
+    "Colher mais e arder menos",
+    [
+     "Quanto mais se colhe, mais flor aparece. Corte com tesoura, deixando o cabinho. Use luva e não passe a mão no olho. Lavar com óleo de cozinha e depois detergente tira o ardor melhor que água pura. Pimenta que sobra seca em varal de linha, à sombra."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Verdejar e a Serra da Misericórdia, RioOnWatch",
+    "https://rioonwatch.org/?p=3825"
+   ],
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {

@@ -1,4 +1,4 @@
-# Jabour|Jabour|no|Zona Oeste|cerca
+# Jabour|Jabour|no|Zona Oeste|
 T Jardineiro no Jabour, RJ | Casa com jardim
 D Jardineiro no Jabour, em Senador Camará, para casa com jardim de frente, quintal e varanda: poda, grama e canteiro. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas do Jabour, ao lado de Senador Camará e Bangu.
@@ -15,7 +15,7 @@ F plantio|Um canteiro em curva quebra a rigidez da frente reta.
 Q Dá para mudar a frente sem obra?|Dá, com poda, troca de terra, poucas mudas e uma borda nova.
 Q O calor queima a grama da frente. O que fazer?|Regar cedo, cortar mais alto e, se for muito, trocar parte por forração.
 Q O Jabour é bairro ou parte de Senador Camará?|Muita gente usa os dois nomes. Informe a rua e está resolvido.
-# Praça da Bandeira|Praça da Bandeira|na|Zona Norte|limpeza
+# Praça da Bandeira|Praça da Bandeira|na|Zona Norte|
 T Jardineiro na Praça da Bandeira, RJ | Casa e prédio
 D Jardineiro na Praça da Bandeira, entre a Tijuca e o Centro, para prédio, sobrado, bar e quintal: vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, sobrados e restaurantes da Praça da Bandeira.
@@ -32,7 +32,7 @@ F manutencao|Visita antes da abertura, com troca das plantas cansadas.
 Q Fumaça da cozinha prejudica as plantas?|Gordura e calor prejudicam. Afaste do exaustor e lave as folhas.
 Q Atendem restaurante toda semana?|Pode ser combinado. Informe dias, horário e número de vasos.
 Q Que planta aguenta ambiente noturno?|Folhagem de sombra, desde que receba luz de dia ou entre em rodízio.
-# Saúde|Saúde|na|Centro e arredores|plantio
+# Saúde|Saúde|na|Centro e arredores|
 T Jardineiro no bairro da Saúde, RJ | Sobrado
 D Jardineiro no bairro da Saúde, na região portuária do Rio, para sobrado, terraço e escritório: vasos, plantio e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, terraços e escritórios do bairro da Saúde.
@@ -49,7 +49,7 @@ F manutencao|Escritório com jardim interno: visita quinzenal, fora do horário 
 Q Subir material pela ladeira é possível?|É, em volumes pequenos. Avise se carro não chega à porta.
 Q Posso mudar a fachada com jardineira?|Em área protegida, consulte o órgão de patrimônio antes de fixar.
 Q É página de saúde?|Não. Saúde é o nome do bairro na região portuária do Rio.
-# Praia da Bandeira|Praia da Bandeira|na|Zona Norte · Ilha do Governador|grama
+# Praia da Bandeira|Praia da Bandeira|na|Zona Norte · Ilha do Governador|
 T Jardineiro na Praia da Bandeira, Ilha, RJ | Casa
 D Jardineiro na Praia da Bandeira, na Ilha do Governador, para casa grande, quintal e jardim de frente: grama e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas da Praia da Bandeira, na Ilha do Governador.
@@ -66,7 +66,7 @@ F reparos|Portão e pérgula expostos à brisa: revise ferragem e verniz.
 Q Quanto de jardim uma casa grande precisa?|O suficiente para emoldurar entrada e quintal. Não é preciso preencher tudo.
 Q Trepadeira na parede da frente estraga?|Com suporte afastado, não. Grudada, pode soltar a pintura.
 Q Fazem visita na Ilha em sábado?|Depende da agenda. Sugira duas datas.
-# São Francisco Xavier|São Francisco Xavier|em|Zona Norte|vasos
+# São Francisco Xavier|São Francisco Xavier|em|Zona Norte|
 T Jardineiro em São Francisco Xavier, RJ | Casa
 D Jardineiro em São Francisco Xavier, perto do Maracanã, para casa, vila e prédio: vasos, poda, limpeza e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do bairro de São Francisco Xavier.
@@ -83,7 +83,7 @@ F cerca|Casa de esquina: arbusto baixo para não tapar a visão de quem dirige.
 Q Produto para dar brilho na folha é bom?|Não é necessário e pode entupir os poros. Água basta.
 Q Esquina pode ter cerca viva alta?|Alta demais atrapalha a visão do trânsito. Mantenha baixa junto da curva.
 Q Fica perto da estação do metrô com esse nome?|O nome é parecido, mas a estação fica na Tijuca. Aqui é o bairro.
-# Campo dos Afonsos|Campo dos Afonsos|no|Zona Oeste|grama
+# Campo dos Afonsos|Campo dos Afonsos|no|Zona Oeste|
 T Jardineiro no Campo dos Afonsos, RJ | Casa e grama
 D Jardineiro no Campo dos Afonsos, ao lado de Sulacap, para casa, vila e área gramada: grama, poda e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e áreas gramadas do Campo dos Afonsos.
@@ -100,7 +100,7 @@ F plantio|Vento em área aberta derruba muda alta. Tutor firme no primeiro ano.
 Q Entram em área militar?|Só com autorização de quem administra. Casa particular é consultada normalmente.
 Q Como corrigir a água parada no gramado?|Nivelando com areia e terra ou abrindo saída. Mande foto depois da chuva.
 Q Qual a altura da grama em área grande?|Um pouco mais alta que em jardim pequeno. Aguenta melhor o sol e o vento.
-# Cidade Nova|Cidade Nova|na|Centro e arredores|manutencao
+# Cidade Nova|Cidade Nova|na|Centro e arredores|
 T Jardineiro na Cidade Nova, RJ | Prédio e empresa
 D Jardineiro na Cidade Nova, no Centro do Rio, para prédio comercial, empresa, escola e casa: vasos e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, empresas e casas da Cidade Nova.
@@ -117,7 +117,7 @@ F vasos|Hall amplo aceita planta alta, mas pede luz ou rodízio.
 Q O reflexo do prédio queima a planta mesmo?|Pode queimar. Manchas claras de um lado só da folha são a pista.
 Q Trabalham à noite ou no fim de semana?|Depende da agenda e da regra do prédio. Informe a janela permitida.
 Q No Carnaval há atendimento na região?|O acesso muda bastante. Programe para antes ou depois.
-# Lapa|Lapa|na|Centro e arredores|vasos
+# Lapa|Lapa|na|Centro e arredores|
 T Jardineiro na Lapa, Rio de Janeiro | Sobrado e bar
 D Jardineiro na Lapa, no Rio de Janeiro, para sobrado, hostel, bar, terraço e apartamento: vasos, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, bares, hostels e apartamentos da Lapa carioca.
@@ -134,7 +134,7 @@ F limpeza|Cinza e bituca na terra envenenam a planta. Troque a camada de cima.
 Q É a Lapa de São Paulo?|Não, a do Rio de Janeiro, ao lado do Centro e de Santa Teresa.
 Q Planta pendente em bar é segura?|Se o gancho for próprio para o peso molhado e revisado. A água dobra o peso.
 Q Atendem apartamento pequeno na Lapa?|Sim, para vasos e replantio, com fotos.
-# Cocotá|Cocotá|no|Zona Norte · Ilha do Governador|plantio
+# Cocotá|Cocotá|no|Zona Norte · Ilha do Governador|
 T Jardineiro no Cocotá, Ilha do Governador, RJ
 D Jardineiro no Cocotá, na Ilha do Governador, para casa, prédio e comércio perto da orla: plantio, vasos e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e lojas do Cocotá.
@@ -151,7 +151,7 @@ F manutencao|Comércio: visita rápida e frequente vale mais que uma longa.
 Q Posso pôr vaso na calçada da loja?|A calçada é pública e tem regra. Consulte a Prefeitura sobre a faixa livre.
 Q Que planta não solta folha?|Todas soltam alguma. As de folha grande sujam menos e são fáceis de recolher.
 Q Atendem prédio residencial no Cocotá?|Sim, mediante consulta com fotos da frente e dos fundos.
-# Leme|Leme|no|Zona Sul|vasos
+# Leme|Leme|no|Zona Sul|
 T Jardineiro no Leme, RJ | Varanda, prédio e casa
 D Jardineiro no Leme para apartamento, varanda de frente para o mar, prédio e hotel: vasos, poda e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para apartamentos, prédios e varandas do Leme.
@@ -168,7 +168,7 @@ F plantio|Fundos junto do morro: folhagem de sombra e drenagem boa.
 Q Quantos vasos cabem numa varanda pequena?|Menos do que parece. Deixe livre o caminho até o guarda-corpo.
 Q O condomínio proíbe planta na fachada?|Alguns proíbem. Leia a convenção antes de comprar.
 Q Atendem hotel no Leme?|Pode consultar com horário, áreas e frequência.
-# Zumbi|Zumbi|no|Zona Norte · Ilha do Governador|grama
+# Zumbi|Zumbi|no|Zona Norte · Ilha do Governador|
 T Jardineiro no Zumbi, Ilha do Governador, RJ
 D Jardineiro no Zumbi, bairro da Ilha do Governador, para casa com piscina, quintal e jardim: grama, poda e reparos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas com quintal e piscina no Zumbi, na Ilha do Governador.
@@ -185,7 +185,7 @@ F vasos|Dois vasos altos nos cantos dão moldura à piscina sem ocupar passagem.
 Q Folha da planta entupiu o filtro. Que espécie usar?|Folha grande e perene, longe da borda. Evite bambu e primavera.
 Q Trabalham junto com piscineiro?|Sim, é só combinar os dias para um não atrapalhar o outro.
 Q Um bairro tão pequeno é atendido?|É, mediante agenda, junto com os vizinhos da Ilha.
-# Grumari|Grumari|em|Zona Sudoeste|plantio
+# Grumari|Grumari|em|Zona Sudoeste|
 T Jardineiro em Grumari, RJ | Sítio e casa na mata
 D Jardineiro em Grumari para sítio e casa regular dentro de área protegida: poda leve, limpeza e plantio nativo. WhatsApp (21) 97202-5533.
 C Jardineiro para as poucas casas e sítios de Grumari, com respeito à área protegida.
@@ -203,7 +203,7 @@ F reparos|Madeira perto do mar e da mata sofre em dobro. Revise a cada seis mese
 Q Posso abrir área nova em Grumari?|Não sem licença ambiental. O serviço se limita ao jardim existente e regular.
 Q Vocês colhem muda na mata?|Não. É proibido e prejudica a floresta.
 Q Fazem visita única?|Pode ser consultada, com localização e fotos.
-# Vigário Geral|Vigário Geral|em|Zona Norte|plantio
+# Vigário Geral|Vigário Geral|em|Zona Norte|
 T Jardineiro em Vigário Geral, RJ | Casa e quintal
 D Jardineiro em Vigário Geral, Zona Norte do Rio, para casa, vila, laje e quintal: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e quintais de Vigário Geral.
@@ -220,7 +220,7 @@ F limpeza|Beira de muro limpa evita rato e facilita ver vazamento.
 Q Bloco de cimento prejudica a planta?|Não costuma. Deixe furos para a água sair.
 Q Que frutífera cresce em quintal pequeno?|Acerola, pitanga e limão em vaso grande são opções comuns, com sol.
 Q Atendem Caxias também?|O site é do Rio. Para fora da cidade, pergunte pelo WhatsApp.
-# Complexo do Alemão|Complexo do Alemão|no|Zona Norte|vasos
+# Complexo do Alemão|Complexo do Alemão|no|Zona Norte|
 T Jardineiro no Complexo do Alemão, RJ | Laje e casa
 D Jardineiro no Complexo do Alemão para laje, casa, comércio e projeto comunitário: vasos, horta, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para lajes, casas e projetos do Complexo do Alemão.
