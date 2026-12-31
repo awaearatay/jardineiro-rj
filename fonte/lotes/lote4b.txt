@@ -237,7 +237,7 @@ F reparos|Grade para trepadeira precisa ser firme e não encostar em fio.
 Q Horta comunitária: vocês ajudam a montar?|Pode consultar com foto do espaço, tamanho e responsável.
 Q Quanto sol a horta precisa?|Pelo menos quatro horas. Folhas toleram menos que frutos.
 Q Como combinar o acesso?|Com ponto de encontro e uma pessoa da casa acompanhando.
-# Maré|Maré|na|Zona Norte|plantio
+# Maré|Maré|na|Zona Norte|
 T Jardineiro na Maré, RJ | Casa, laje e projeto
 D Jardineiro na Maré, Zona Norte do Rio, para casa, laje, comércio e projeto comunitário: vasos, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, lajes e projetos da Maré.
@@ -317,7 +317,7 @@ Q Alecrim morreu no vaso. O que houve?|Quase sempre é excesso de água ou vaso 
 Q Vocês atendem perto do metrô Coelho Neto?|Sim, mediante consulta. Diga a rua e se há portaria ou acesso direto.
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 X Guia de Coelho Neto, ZAP Imóveis|https://www.zapimoveis.com.br/guia-de-bairros/rj+rio-de-janeiro+coelho-neto/
-# Galeão|Galeão|no|Zona Norte · Ilha do Governador|grama
+# Galeão|Galeão|no|Zona Norte · Ilha do Governador|
 T Jardineiro no Galeão, Ilha do Governador, RJ
 D Jardineiro no Galeão, na Ilha do Governador, para casa, hotel, empresa e vila: grama, manutenção, poda e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, hotéis e empresas do Galeão.
@@ -396,7 +396,7 @@ Q Qual a melhor época para plantar árvore em Cavalcanti?|O começo das chuvas,
 Q Vocês fazem escada ou muro no quintal?|Só reparo leve do jardim. Escada de alvenaria e muro de arrimo são obra.
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 X Parque Piedade, Diário do Rio|https://diariodorio.com/rio-ganha-o-parque-piedade-arlindo-cruz-no-terreno-da-gama-filho-prefeitura-investe-r-724-mi-e-ativa-onibus-especial/
-# Caju|Caju|no|Centro e arredores|plantio
+# Caju|Caju|no|Centro e arredores|
 T Jardineiro no Caju, bairro do Rio | Casa e empresa
 D Jardineiro no Caju, na região portuária do Rio, para casa, empresa, pátio e vila: plantio, vasos, limpeza e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e pátios de empresa no Caju.
@@ -445,7 +445,7 @@ Q Que planta aguenta terreno que encharca?|Helicônia e copo-de-leite toleram um
 Q Posso plantar na beira do rio?|Não sem orientação do poder público. A margem é área protegida, e o solo ali se move na cheia.
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 X Rio Acari, Wikipedia|https://en.wikipedia.org/wiki/Acari_River_(Rio_de_Janeiro)
-# Pequena África|Pequena África|na|Centro e arredores|manutencao
+# Pequena África|Pequena África|na|Centro e arredores|
 T Jardineiro na Pequena África, RJ | Sobrado e pátio
 D Jardineiro na Pequena África, região portuária do Rio, para sobrado, centro cultural e pátio: vasos, plantio e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, pátios e espaços culturais da Pequena África.
@@ -526,7 +526,7 @@ Q Vale a pena um timer na torneira?|Vale para quem viaja ou trabalha o dia intei
 Q Grama sintética resolve?|Não precisa de corte, mas esquenta bastante ao sol e suja. Para área pequena e coberta, pode servir.
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 X Tomás Coelho, Wikipedia|https://en.wikipedia.org/wiki/Tom%C3%A1s_Coelho
-# Parada de Lucas|Parada de Lucas|em|Zona Norte|manutencao
+# Parada de Lucas|Parada de Lucas|em|Zona Norte|
 T Jardineiro em Parada de Lucas, RJ | Casa e pátio
 D Jardineiro em Parada de Lucas, Zona Norte do Rio, para casa, vila e pátio de empresa: limpeza, poda, reparos e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e pátios de Parada de Lucas.
@@ -637,7 +637,7 @@ Q Que erva pega fácil para começar?|Boldo, hortelã e cebolinha pegam bem de m
 X Horta Viva Jacarezinho, Unirio|https://www.unirio.br/reitoria-1/ppgsan/dissertacoes-1/2025/horta-201cviva-jacarezinho201d-por-um-cuidado-agroecologico-em-saude
 X Horta de Manguinhos, Diário do Rio|https://diariodorio.com/horta-de-manguinhos-produz-2-toneladas-de-alimentos-por-mes/
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
-# Cidade de Deus|Cidade de Deus|na|Zona Sudoeste|plantio
+# Cidade de Deus|Cidade de Deus|na|Zona Sudoeste|
 T Jardineiro na Cidade de Deus, RJ | Casa e praça
 D Jardineiro na Cidade de Deus, em Jacarepaguá, para casa, apartamento e projeto: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, apartamentos e projetos da Cidade de Deus.
@@ -654,7 +654,7 @@ F limpeza|Beira de canal pede atenção com mosquito. Vire tudo que junta água.
 Q Posso plantar na pracinha?|Praça é pública. Combine com a Prefeitura e com os vizinhos.
 Q Atendem apartamento do conjunto?|Sim, para vasos e janela, com fotos.
 Q Horta de quadra: como começar?|Um canteiro, três famílias e uma escala de rega. Depois cresce.
-# Santo Cristo|Santo Cristo|no|Centro e arredores|manutencao
+# Santo Cristo|Santo Cristo|no|Centro e arredores|
 T Jardineiro no Santo Cristo, RJ | Prédio e sobrado
 D Jardineiro no Santo Cristo, no Porto do Rio, para condomínio novo, sobrado e empresa: vasos, poda e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para condomínios novos, sobrados e empresas do Santo Cristo.
@@ -671,7 +671,7 @@ F limpeza|Quintal do morro: desça os restos em sacos médios, com ponto de cole
 Q Quem verifica a impermeabilização do jardim do prédio?|Empresa de engenharia. Se houver infiltração, resolva antes de replantar.
 Q As plantas da entrega morreram. Trocam?|Sim, mas primeiro se descobre o motivo: rega, vento ou terra rasa.
 Q Atendem o Morro do Pinto?|Mediante consulta com a rua e o acesso.
-# Engenho da Rainha|Engenho da Rainha|no|Zona Norte|grama
+# Engenho da Rainha|Engenho da Rainha|no|Zona Norte|
 T Jardineiro no Engenho da Rainha, RJ | Conjunto
 D Jardineiro no Engenho da Rainha, Zona Norte do Rio, para conjunto, condomínio e casa: grama, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para conjuntos, condomínios e casas do Engenho da Rainha.
@@ -688,7 +688,7 @@ F cerca|Arbusto na borda reduz descarte de lixo e atalho.
 Q Quanto custa manter o gramado do conjunto?|Depende da metragem, do terreno e do recolhimento. Um croqui com medidas já permite propor.
 Q Dá para fazer só as áreas perto dos blocos?|Dá, e é um bom começo.
 Q Removem sofá e entulho?|Não. Isso é coleta especial. O jardim entra depois.
-# Vaz Lobo|Vaz Lobo|em|Zona Norte|vasos
+# Vaz Lobo|Vaz Lobo|em|Zona Norte|
 T Jardineiro em Vaz Lobo, RJ | Casa, vila e varanda
 D Jardineiro em Vaz Lobo, entre Madureira e Irajá, para casa, vila e varanda: vasos, poda, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e varandas de Vaz Lobo.
@@ -705,7 +705,7 @@ F reparos|Gancho de teto: confira a bucha. Samambaia molhada pesa bastante.
 Q Por que minha samambaia seca nas pontas?|Ar seco, vento ou falta de água. Mude de lugar antes de adubar.
 Q Quanto adubo usar?|Pouco e com regularidade. Excesso queima a raiz.
 Q Fazem a varanda inteira?|Sim. Mande foto geral, número de vasos e o horário do sol.
-# Manguinhos|Manguinhos|em|Zona Norte|plantio
+# Manguinhos|Manguinhos|em|Zona Norte|
 T Jardineiro em Manguinhos, RJ | Casa e projeto
 D Jardineiro em Manguinhos, Zona Norte do Rio, para casa, conjunto, horta comunitária e empresa: plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e projetos de Manguinhos.
