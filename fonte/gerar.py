@@ -98,7 +98,7 @@ pagina("contato.html", "Contato | Jardineiro RJ no Rio de Janeiro", f'Fale com o
 <div><h2>O que mandar</h2><ul><li>Bairro e tipo de imóvel</li><li>Uma foto da área toda</li><li>Uma foto de perto do problema</li><li>Medida aproximada</li><li>O melhor dia para o serviço</li></ul></div></div></section>"""
   + area("Bairros do Rio de Janeiro", "Rio de Janeiro, RJ", zonas()), "Jardim bem cuidado no Rio de Janeiro", "Contato", pai=None, raiz="index.html")
 msg = "Olá! Li o blog e gostaria de um orçamento de jardinagem."
-def posts(l): return '<div class="cards">' + "".join(f'<article><div class="arte-box">{arte(p["arquivo"][:-5], N["telefone"])}</div><div><h3>{e(p["h1"])} {e(p["em"])}</h3><p>{e(p["resumo"])}</p><a href="{p["arquivo"]}">Ler o texto →</a></div></article>' for p in l) + "</div>"
+def posts(l): return '<div class="cards posts">' + "".join(f'<article><div class="arte-box">{arte(p["arquivo"][:-5], N["telefone"])}</div><div><h3>{e(p["h1"])} {e(p["em"])}</h3><p>{e(p["resumo"])}</p><a href="{p["arquivo"]}">Ler o texto →</a></div></article>' for p in l) + "</div>"
 pagina("blog.html", "Blog de jardinagem no Rio de Janeiro | Jardineiro RJ", "Dicas de jardinagem para quem mora no Rio: cuidados por estação, plantas para varanda, altura da grama e fotos para pedir orçamento.",
   f'<section class="section services"><p class="eyebrow">BLOG</p><h1>Dicas de jardinagem <em>para quem mora no Rio</em></h1>{posts(P)}</section>', "Jardim bem cuidado no Rio de Janeiro", "Blog", pai=None, raiz="index.html")
 for p in P:
