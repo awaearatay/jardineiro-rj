@@ -37,22 +37,22 @@
   "lugares": [
    [
     "Barra da Tijuca",
-    "Península, Novo Leblon, Nova Ipanema, Mandala, Santa Mônica Jardins e Pedra de Itaúna. Perto da lagoa e do mar, o vento pesa na escolha das plantas.",
+    "Península, Novo Leblon, Nova Ipanema, Mandala, Santa Mônica Jardins, Pedra de Itaúna, Alphaville, Quintas do Rio, Vivendas do Bosque, Interlagos de Itaúna, Riserva Uno, Malibu e Alfa Barra. Perto da lagoa e do mar, o vento pesa na escolha das plantas.",
     "Barra da Tijuca"
    ],
    [
     "Barra Olímpica",
-    "Rio 2, Cidade Jardim e Ilha Pura. Em varanda alta, vaso pesado e planta compacta duram mais.",
+    "Rio 2, Cidade Jardim, Ilha Pura, Barra Central Park, Minha Praia e Aquagreen. Em varanda alta, vaso pesado e planta compacta duram mais.",
     "Barra Olímpica"
    ],
    [
     "Freguesia",
-    "Green Place, Belle Epoque e Campestre. Árvore grande perto do gramado pede atenção à sombra e às folhas.",
+    "Green Place, Belle Epoque, Vivance e Campestre. Árvore grande perto do gramado pede atenção à sombra e às folhas.",
     "Freguesia"
    ],
    [
     "Botafogo",
-    "Morada do Sol. Canteiro entre prédios pode ter pouca luz: confira as horas de sol antes de plantar.",
+    "Morada do Sol, Piazza Verde e Parque Maria Cândida Pareto. Canteiro entre prédios pode ter pouca luz: confira as horas de sol antes de plantar.",
     "Botafogo"
    ],
    [
@@ -67,7 +67,7 @@
    ],
    [
     "Campo Grande",
-    "Golden Village, Bosque do Tingui e Parque Dourado. No calor da Zona Oeste, a rega cedo faz diferença.",
+    "Golden Village, Golden Garden, Bosque do Tingui, Parque Dourado, Jóia do Campo e Morada do Campo Verde. No calor da Zona Oeste, a rega cedo faz diferença.",
     "Campo Grande"
    ]
   ],
@@ -124,12 +124,12 @@
   "lugares": [
    [
     "Barra da Tijuca",
-    "Centro Empresarial Barra Shopping, Centro Empresarial Mário Henrique Simonsen, Città Office e O2 Corporate. Sol e vento forte pedem planta resistente na fachada.",
+    "Centro Empresarial Barra Shopping, Centro Empresarial Mário Henrique Simonsen, Città Office, O2 Corporate, Downtown, Américas Corporate e Barra Business Center. Sol e vento forte pedem planta resistente na fachada.",
     "Barra da Tijuca"
    ],
    [
     "Barra Olímpica",
-    "Universe Empresarial, One World Offices e Dimension Offices. Área aberta ao redor traz poeira e semente de mato.",
+    "Universe Empresarial, One World Offices, Dimension Offices, The City Business District e Polo Rio Cine Vídeo. Área aberta ao redor traz poeira e semente de mato.",
     "Barra Olímpica"
    ],
    [
@@ -151,6 +151,16 @@
     "Cidade Universitária",
     "Parque Tecnológico da UFRJ, na Ilha do Fundão. Gramado grande rende mais com corte programado.",
     "Cidade Universitária"
+   ],
+   [
+    "Cidade Nova",
+    "Rio Cidade Nova Centro Empresarial. Calçada larga e muito concreto esquentam o vaso: rega cedo ajuda.",
+    "Cidade Nova"
+   ],
+   [
+    "Caju",
+    "Port Corporate, perto do porto. Poeira na folha pede limpeza junto com a rega.",
+    "Caju"
    ]
   ],
   "faq": [
