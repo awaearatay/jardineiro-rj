@@ -76,6 +76,7 @@ aside p{margin:14px 0;font-size:14px}
 details{padding:20px 0;border-bottom:1px solid var(--mint)}
 summary{color:var(--ink);font-weight:700;cursor:pointer}
 details p{margin:14px 0 0;max-width:850px;font-size:16px}
+.faq{text-align:center}.faq details{max-width:850px;margin-inline:auto}
 .contatos{display:grid;grid-template-columns:repeat(3,1fr);gap:23px;margin-top:28px}
 .contatos>div{display:flex;flex-direction:column;padding:28px;border-radius:16px;background:var(--mint)}
 .contatos h2{font-size:26px}.contatos .numero{color:var(--ink);font-size:23px;font-weight:700}.contatos .button{margin-top:auto;align-self:start}

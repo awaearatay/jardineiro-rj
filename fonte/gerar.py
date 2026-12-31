@@ -58,7 +58,7 @@ msg = "Olá! Vim pelo site e gostaria de um orçamento de jardinagem."
 pagina("index.html", "Jardineiro no Rio de Janeiro, RJ | Jardineiro RJ", f'Jardineiro no Rio de Janeiro para poda, grama, plantio e manutenção de jardim. Mande fotos e peça orçamento pelo WhatsApp {N["telefone"]}.',
   topo("RIO DE JANEIRO · RJ", "Jardineiro", "no Rio de Janeiro", "Poda, grama, plantio e manutenção para casas, varandas e condomínios.", "Pedir orçamento", msg, "inicio")
   + intro("COMO É CUIDAR DO JARDIM NO RIO", "O jardim de quem mora no Rio", ["Cada bairro do Rio pede um cuidado diferente. Perto da praia pesam o vento e a maresia. No quintal sombreado, a grama abre falhas. Na varanda, o vaso seca rápido.", "Por isso o orçamento começa pelo lugar. Mande uma foto da área toda, outra de perto do problema e a medida aproximada."])
-  + lugares("VERDE E PASSEIOS", N["lugares_titulo"], N["lugares"]) + servicos("Como podemos ajudar no seu jardim") + faq(N["faq"], "Perguntas sobre jardinagem")
+  + servicos("Como podemos ajudar no seu jardim") + lugares("VERDE E PASSEIOS", N["lugares_titulo"], N["lugares"]) + faq(N["faq"], "Perguntas sobre jardinagem")
   + area("Bairros do Rio de Janeiro", "Rio de Janeiro, RJ", zonas()), "Jardim bem cuidado no Rio de Janeiro")
 for b in B:
     loc = f'{b["prep"]} {b["nome"]}'; cur = f'{b["prep"]} {b["curto"]}'; msg = f"Olá! Vim pelo site e gostaria de um orçamento de jardinagem {loc}."
@@ -66,8 +66,7 @@ for b in B:
     pagina(b["arquivo"], b["titulo"], b["descricao"],
       topo(f'{b["curto"]} · {b["regiao"]}'.upper(), "Jardineiro", loc, b["chamada"], "Consultar atendimento " + cur, msg, b.get("arte") or b["arquivo"][:-5])
       + intro(f"COMO É CUIDAR DO JARDIM {cur}".upper(), b["subtitulo"], b["intro"])
-      + lugares("VERDE E PASSEIOS", b["lugares_titulo"], b["lugares"])
-      + frentes("O que combina com o jardim " + cur, b["frentes"]) + servicos("Como podemos ajudar " + cur, b.get("arte")) + faq(b["faq"], "Perguntas sobre jardineiro " + cur)
+      + frentes("O que combina com o jardim " + cur, b["frentes"]) + servicos("Como podemos ajudar " + cur, b.get("arte")) + lugares("VERDE E PASSEIOS", b["lugares_titulo"], b["lugares"]) + faq(b["faq"], "Perguntas sobre jardineiro " + cur)
       + area(f'{b["curto"]} e bairros vizinhos', b["nome"] + ", Rio de Janeiro, RJ", "<strong>Perto daqui:</strong> " + viz + '. <a href="index.html#bairros">Ver todos os bairros →</a>'), "Jardim bem cuidado " + cur, b["nome"],
       [{"@type": "Service", "name": "Jardineiro " + loc, "provider": {"@id": D+"/#empresa"}, "areaServed": {"@type": "Place", "name": b["nome"] + ", Rio de Janeiro, RJ"}}])
 for s in S:
