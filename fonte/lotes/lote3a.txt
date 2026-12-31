@@ -1,4 +1,4 @@
-# Paciência|Paciência|em|Zona Oeste|grama
+# Paciência|Paciência|em|Zona Oeste|
 T Jardineiro em Paciência, RJ | Quintal e condomínio
 D Jardineiro em Paciência, na Zona Oeste, para quintal, terreno e condomínio de casas: grama, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, terrenos e condomínios de Paciência.
@@ -18,7 +18,7 @@ F limpeza|Lote ao lado vazio manda semente para o seu quintal. Uma faixa limpa j
 Q Comprei casa em condomínio novo. Por onde começo o jardim?|Pela terra. Veja se há entulho enterrado, corrija o solo e só depois escolha a grama e as plantas.
 Q Quanto de terra boa preciso?|Depende da área e do que será plantado. Com a metragem do jardim dá para calcular os sacos.
 Q Atendem o condomínio inteiro ou casa por casa?|As duas formas podem ser orçadas. Para várias casas, junte os pedidos numa mensagem só.
-# Cosmos|Cosmos|em|Zona Oeste|plantio
+# Cosmos|Cosmos|em|Zona Oeste|
 T Jardineiro em Cosmos, RJ | Casa e quintal
 D Jardineiro em Cosmos, Zona Oeste do Rio, para quintal, frente de casa e terreno: plantio, poda, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para quintais e frentes de casa em Cosmos.
@@ -38,7 +38,7 @@ F vasos|Quintal cimentado não é desculpa. Vaso grande com frutífera anã prod
 Q Qual a distância entre a árvore e a casa?|Varia com a espécie. Mande a medida do quintal e a fruta que você quer para avaliar o lugar.
 Q Meu cachorro cava tudo. Tem jeito?|Pedra em volta da muda e uma área só dele costumam resolver melhor que bronca.
 Q Vocês fazem horta?|Montagem de canteiro para horta pode ser pedida como plantio. A colheita e a rega ficam com você.
-# Inhoaíba|Inhoaíba|em|Zona Oeste|limpeza
+# Inhoaíba|Inhoaíba|em|Zona Oeste|
 T Jardineiro em Inhoaíba, RJ | Limpeza de quintal
 D Jardineiro em Inhoaíba, perto de Campo Grande e Cosmos, para limpeza de quintal, poda, grama e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e condomínios de Inhoaíba, entre Campo Grande e Cosmos.
@@ -57,7 +57,7 @@ F manutencao|Quintal curto pode ter visita mais espaçada, desde que o mato da j
 Q O mato nasce entre as pedras do piso. O que fazer?|Arrancar com a raiz depois da chuva e preencher a junta com areia ou grama anã.
 Q Vale chamar jardineiro para área pequena?|Vale se junta mais de um serviço: limpeza, poda e troca de terra na mesma visita.
 Q Inhoaíba é atendida junto com Campo Grande?|A região é a mesma. Mande a rua para encaixar no dia certo.
-# Senador Camará|Senador Camará|em|Zona Oeste|manutencao
+# Senador Camará|Senador Camará|em|Zona Oeste|
 T Jardineiro em Senador Camará, RJ | Casa e quintal
 D Jardineiro em Senador Camará para casa, quintal inclinado e condomínio: poda, limpeza, grama e plantas de sombra. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Senador Camará, da Avenida de Santa Cruz à encosta.
@@ -77,7 +77,7 @@ F reparos|Cerca de divisa com o morro apodrece onde a folha acumula. Limpe o pé
 Q Passarinho come minhas frutas. Dá para evitar?|Dá para cobrir alguns galhos com tela e deixar o resto para eles. Assim sobra para todos.
 Q Fazem poda em terreno inclinado?|De arbusto e cerca viva, mediante foto do acesso. A inclinação muda o tempo do serviço.
 Q O solo da encosta é bom para plantar?|Costuma ser raso em alguns pontos. Um buraco de teste mostra se há pedra logo abaixo.
-# Santíssimo|Santíssimo|em|Zona Oeste|grama
+# Santíssimo|Santíssimo|em|Zona Oeste|
 T Jardineiro em Santíssimo, RJ | Sítio, casa e terreno
 D Jardineiro em Santíssimo para casa, sítio pequeno e terreno: limpeza, grama, poda e reparo de cerca. Fotos pelo WhatsApp (21) 97202-5533.
 C Jardineiro para casas e terrenos de Santíssimo, entre Bangu e Campo Grande.

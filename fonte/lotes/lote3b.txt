@@ -405,7 +405,7 @@ F reparos|Deck e irrigação de terraço ficam expostos ao sol. Revise antes do 
 Q Atendem empresa no Centro?|Pode consultar. Informe cadastro, horário de carga e frequência desejada.
 Q Que planta usar em escritório com ar-condicionado?|As de folha firme e crescimento lento. Longe da saída de ar.
 Q Fazem jardim em terraço de prédio comercial?|Vasos e plantio, sim, após liberação do condomínio sobre peso e impermeabilização.
-# Rio Comprido|Rio Comprido|no|Centro e arredores|limpeza
+# Rio Comprido|Rio Comprido|no|Centro e arredores|
 T Jardineiro no Rio Comprido, RJ | Casa e quintal
 D Jardineiro no Rio Comprido para casarão, prédio, quintal com piscina e vila: limpeza, poda, vasos e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casarões, vilas e prédios do Rio Comprido.
@@ -425,7 +425,7 @@ F plantio|Embaixo do elevado, só folhagem de sombra e lavagem frequente das fol
 Q Achei um chafariz no mato. Restauram?|A limpeza em volta, sim. Restauro de peça antiga é para profissional da área.
 Q Quantos dias leva um quintal grande?|Depende do volume. Com um vídeo andando pelo terreno dá para estimar em dias.
 Q Atendem escola e clínica no bairro?|Pode consultar com fotos, horário e metragem.
-# São Cristóvão|São Cristóvão|em|Centro e arredores|manutencao
+# São Cristóvão|São Cristóvão|em|Centro e arredores|
 T Jardineiro em São Cristóvão, RJ | Casa e empresa
 D Jardineiro em São Cristóvão para sobrado, prédio, empresa e quintal: manutenção, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, prédios e empresas de São Cristóvão, o bairro da Quinta da Boa Vista.
@@ -445,7 +445,7 @@ F limpeza|Telhado antigo solta poeira e folha no quintal. Limpe o jardim depois 
 Q Vocês cuidam da Quinta da Boa Vista?|Não. É parque público e não há vínculo. Citamos como inspiração e passeio.
 Q Dá para fazer alameda em casa?|Em miniatura, sim. Repetir a mesma planta em linha já dá essa sensação.
 Q Meu sobrado é tombado. Posso mexer no jardim?|Planta em vaso, sim. Mudança em piso, muro ou fachada pode exigir autorização do órgão de patrimônio.
-# Glória|Glória|na|Zona Sul|vasos
+# Glória|Glória|na|Zona Sul|
 T Jardineiro na Glória, RJ | Prédio, casa e varanda
 D Jardineiro na Glória, no Rio, para prédio antigo, varanda, casa em ladeira e hotel: vasos, poda e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios antigos, varandas e casas da Glória.
@@ -465,7 +465,7 @@ F plantio|Jardineira de fachada: troque a terra, confira o escoamento e use plan
 Q Fazem poda em formato?|Formas simples, como reta, bola e cone, podem ser avaliadas. A planta precisa ser adequada.
 Q Jardineira de fachada pode vazar para o vizinho?|Pode, se o escoamento estiver ruim. Teste com pouca água antes de plantar.
 Q Atendem Catete e Flamengo também?|São vizinhos. Informe o endereço pelo WhatsApp.
-# Flamengo|Flamengo|no|Zona Sul|manutencao
+# Flamengo|Flamengo|no|Zona Sul|
 T Jardineiro no Flamengo, RJ | Prédio e apartamento
 D Jardineiro no Flamengo para jardim de prédio, área interna, varanda e cobertura: poda, vasos e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para os prédios e apartamentos do Flamengo.
@@ -485,7 +485,7 @@ F vasos|Apartamento antigo tem parapeito largo por dentro. Bom lugar para três 
 Q O prédio quer refazer o jardim da frente. Como pedir?|Mande fotos, medidas e o que os moradores não gostam hoje. A decisão em assembleia fica mais simples com isso.
 Q Posso copiar plantas do Aterro?|Pode se inspirar nas espécies, mas compre em viveiro. Retirar muda de parque é proibido.
 Q Fazem poda sobre a calçada?|Planta do recuo do prédio, sim, com isolamento da passagem. Árvore pública é da Prefeitura.
-# Maracanã|Maracanã|no|Zona Norte|cerca
+# Maracanã|Maracanã|no|Zona Norte|
 T Jardineiro no bairro do Maracanã, RJ | Prédio e casa
 D Jardineiro no bairro do Maracanã, no Rio, para prédio, casa, vila e varanda: poda, canteiro, vasos e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, casas e vilas do bairro do Maracanã.

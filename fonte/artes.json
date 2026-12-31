@@ -365,5 +365,105 @@
   "frase": "Rosa cortada",
   "destaque": "chama a próxima.",
   "alt": "Jardineiro de cabelo branco corta rosa murcha no pátio de um casarão antigo"
+ },
+ "jardineiro-barra-olimpica": {
+  "frase": "Tutor bem preso,",
+  "destaque": "muda que firma.",
+  "alt": "Jardineira confere o tutor de uma muda de árvore no jardim de um condomínio"
+ },
+ "jardineiro-humaita": {
+  "frase": "Pouca luz",
+  "destaque": "também tempera.",
+  "alt": "Jardineiro de óculos planta hortelã na janela diante de um morro verde"
+ },
+ "jardineiro-cosme-velho": {
+  "frase": "Ervas no vale,",
+  "destaque": "chá no quintal.",
+  "alt": "Jardineira planta ervas em canteiro de pedra ao lado de casa colonial"
+ },
+ "jardineiro-vila-isabel": {
+  "frase": "Samambaia nova",
+  "destaque": "na porta da vila.",
+  "alt": "Jardineiro de boina pendura samambaia acima da porta em uma vila colorida"
+ },
+ "jardineiro-andarai": {
+  "frase": "Flor branca,",
+  "destaque": "perfume à noite.",
+  "alt": "Jardineira cuida de uma gardênia florida no fim da tarde"
+ },
+ "jardineiro-meier": {
+  "frase": "Dois arbustos,",
+  "destaque": "uma só medida.",
+  "alt": "Jardineiro apara arbustos iguais na entrada de um prédio"
+ },
+ "jardineiro-cachambi": {
+  "frase": "Capim leve",
+  "destaque": "esconde o muro.",
+  "alt": "Jardineiro ruivo planta capim ornamental ao longo de um muro"
+ },
+ "jardineiro-vila-da-penha": {
+  "frase": "Primavera alta,",
+  "destaque": "terraço florido.",
+  "alt": "Jardineira amarra uma primavera cor-de-rosa no pergolado do terraço"
+ },
+ "jardineiro-monero": {
+  "frase": "Cerca de fruta",
+  "destaque": "cresce na divisa.",
+  "alt": "Jardineiro de chapéu planta mudas de cerca viva junto à calçada"
+ },
+ "jardineiro-portuguesa": {
+  "frase": "Cor na varanda,",
+  "destaque": "tempero à mão.",
+  "alt": "Jardineira de tranças arruma vasos de gerânio e temperos na varanda"
+ },
+ "jardineiro-flamengo": {
+  "frase": "Folha limpa",
+  "destaque": "na portaria.",
+  "alt": "Jardineiro limpa as folhas de uma palmeira ráfia na entrada de um prédio antigo"
+ },
+ "jardineiro-gloria": {
+  "frase": "Tesoura afinada,",
+  "destaque": "forma perfeita.",
+  "alt": "Jardineira de cabelo prateado dá forma redonda a um buxinho"
+ },
+ "jardineiro-maracana": {
+  "frase": "Água limpa",
+  "destaque": "chama passarinho.",
+  "alt": "Jardineiro enche um bebedouro de aves em um jardim"
+ },
+ "jardineiro-rio-comprido": {
+  "frase": "Escada limpa,",
+  "destaque": "passo seguro.",
+  "alt": "Jardineira tira o mato dos degraus de uma escada de pedra"
+ },
+ "jardineiro-sao-cristovao": {
+  "frase": "Caminho curvo,",
+  "destaque": "passeio longo.",
+  "alt": "Jardineiro grisalho acerta com ancinho um caminho curvo de saibro"
+ },
+ "jardineiro-paciencia": {
+  "frase": "Casa nova,",
+  "destaque": "grama no lugar.",
+  "alt": "Jovem jardineiro assenta placas de grama na frente de uma casa nova"
+ },
+ "jardineiro-cosmos": {
+  "frase": "Cosmos em flor",
+  "destaque": "no quintal.",
+  "alt": "Jardineira cuida de flores cosmos ao lado de um cachorro"
+ },
+ "jardineiro-inhoaiba": {
+  "frase": "Flor na frente,",
+  "destaque": "rua mais bonita.",
+  "alt": "Jardineiro planta tagetes no canteiro da frente de uma casa"
+ },
+ "jardineiro-senador-camara": {
+  "frase": "Café maduro",
+  "destaque": "colhido à mão.",
+  "alt": "Jardineira de cabelo branco colhe café em um quintal"
+ },
+ "jardineiro-santissimo": {
+  "frase": "Leira aberta,",
+  "destaque": "horta no rumo.",
+  "alt": "Jardineiro de chapéu capina leiras de horta com galinhas ao fundo"
  }
 }
