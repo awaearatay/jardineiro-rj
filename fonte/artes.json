@@ -665,5 +665,105 @@
   "frase": "Sem quintal,",
   "destaque": "verde na parede.",
   "alt": "Jardineira monta uma parede verde em uma laje"
+ },
+ "jardineiro-encantado": {
+  "frase": "Água correndo,",
+  "destaque": "samambaia feliz.",
+  "alt": "Jardineira planta samambaias ao lado de uma bica de pedra no quintal"
+ },
+ "jardineiro-gamboa": {
+  "frase": "Muro de pedra",
+  "destaque": "sem mato na fresta.",
+  "alt": "Jardineiro em uma escada arranca mato das frestas de um muro de pedra"
+ },
+ "jardineiro-turiacu": {
+  "frase": "Helicônia no canto,",
+  "destaque": "flor na sala.",
+  "alt": "Jardineira corta flores de helicônia vermelha em um quintal"
+ },
+ "jardineiro-ilha-de-guaratiba": {
+  "frase": "Muda boa",
+  "destaque": "começa no viveiro.",
+  "alt": "Jardineiro de chapéu escolhe mudas em um viveiro de plantas"
+ },
+ "jardineiro-deodoro": {
+  "frase": "Distância certa",
+  "destaque": "entre as árvores.",
+  "alt": "Jardineira mede com trena a distância entre árvores jovens"
+ },
+ "jardineiro-estacio": {
+  "frase": "Cesta suspensa",
+  "destaque": "na sacada antiga.",
+  "alt": "Jardineiro de bigode grisalho pendura cestas de plantas em uma sacada de ferro"
+ },
+ "jardineiro-del-castilho": {
+  "frase": "Jardim seguro",
+  "destaque": "perto do parquinho.",
+  "alt": "Jardineiro planta arbustos ao lado de um parquinho infantil"
+ },
+ "jardineiro-maria-da-graca": {
+  "frase": "Piscina limpa,",
+  "destaque": "jardim no lugar.",
+  "alt": "Jardineira recolhe folhas da piscina com uma peneira"
+ },
+ "jardineiro-gardenia-azul": {
+  "frase": "Azul de verdade",
+  "destaque": "na cerca do jardim.",
+  "alt": "Jardineiro poda um arbusto de bela-emília com flores azuis"
+ },
+ "jardineiro-parque-columbia": {
+  "frase": "Pátio roçado",
+  "destaque": "com segurança.",
+  "alt": "Jardineiro com protetor facial usa roçadeira no pátio de um galpão"
+ },
+ "jardineiro-todos-os-santos": {
+  "frase": "Antúrio na sombra,",
+  "destaque": "flor o ano todo.",
+  "alt": "Jardineira corta flores de antúrio em um canteiro sombreado"
+ },
+ "jardineiro-bancarios": {
+  "frase": "Coqueiro cuidado,",
+  "destaque": "base limpa.",
+  "alt": "Jardineiro rastela a areia em volta de coqueiros"
+ },
+ "jardineiro-rocha": {
+  "frase": "Bromélia na pedra,",
+  "destaque": "sem terra.",
+  "alt": "Jardineira prende bromélias em um paredão de pedra"
+ },
+ "jardineiro-riachuelo": {
+  "frase": "Borda reta",
+  "destaque": "muda o gramado.",
+  "alt": "Jardineiro corta a borda do gramado junto ao caminho"
+ },
+ "jardineiro-vidigal": {
+  "frase": "Horta em pneu",
+  "destaque": "na encosta.",
+  "alt": "Jardineiro planta hortaliças em canteiros feitos de pneus"
+ },
+ "jardineiro-jacare": {
+  "frase": "Um caminho de laje",
+  "destaque": "entre as plantas.",
+  "alt": "Jardineira assenta lajotas de pedra em um caminho de jardim"
+ },
+ "jardineiro-paqueta": {
+  "frase": "Jardim que chega",
+  "destaque": "de bicicleta.",
+  "alt": "Jardineiro empurra uma bicicleta com mudas no cesto"
+ },
+ "jardineiro-cacuia": {
+  "frase": "Galho amarrado,",
+  "destaque": "quintal livre.",
+  "alt": "Jardineira amarra feixes de galhos podados com corda"
+ },
+ "jardineiro-vasco-da-gama": {
+  "frase": "Moreia branca",
+  "destaque": "na beira da calçada.",
+  "alt": "Jardineiro planta moreias brancas ao longo de um caminho"
+ },
+ "jardineiro-agua-santa": {
+  "frase": "Um laguinho",
+  "destaque": "com ninfeias.",
+  "alt": "Jardineira de cabelo branco coloca ninfeias em um pequeno lago"
  }
 }
