@@ -1,4 +1,4 @@
-# Engenho de Dentro|Engenho de Dentro|no|Zona Norte|limpeza
+# Engenho de Dentro|Engenho de Dentro|no|Zona Norte|
 T Jardineiro no Engenho de Dentro, RJ | Casa e vila
 D Jardineiro no Engenho de Dentro para casa, vila, prédio e quintal: limpeza, poda, vasos e plantio. Mande fotos no WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do Engenho de Dentro.
@@ -17,7 +17,7 @@ F plantio|Quintal com azulejo e pouca terra fica bem com canteiro em L encostado
 Q Em dia de jogo dá para fazer o serviço?|É melhor evitar. O trânsito e o estacionamento atrapalham a chegada e a retirada das aparas.
 Q Cada morador da vila paga separado?|Vocês escolhem. O orçamento pode detalhar corredor comum e cada quintal.
 Q Fazem canteiro no corredor?|Fazemos o plantio se a passagem continuar livre e todos concordarem.
-# Engenho Novo|Engenho Novo|no|Zona Norte|cerca
+# Engenho Novo|Engenho Novo|no|Zona Norte|
 T Jardineiro no Engenho Novo, RJ | Casa e prédio
 D Jardineiro no Engenho Novo para casa em ladeira, prédio e quintal: poda de arbusto, limpeza, vasos e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas em ladeira e prédios do Engenho Novo.
@@ -37,7 +37,7 @@ F manutencao|Dois níveis, dois ritmos: em cima uma vez por estação, embaixo t
 Q Como levam terra para o nível de cima?|Em sacos pequenos. Conte os degraus para calcular tempo e quantidade.
 Q Dá para fazer mirante com plantas?|Dá para plantar em volta e manter a vista aberta. Deck e estrutura nova dependem de avaliação.
 Q Meu muro tem planta nascendo na fresta. Tiro?|Tire enquanto é pequena. Figueira em fresta cresce e abre o muro.
-# Lins de Vasconcelos|Lins|no|Zona Norte|limpeza
+# Lins de Vasconcelos|Lins|no|Zona Norte|
 T Jardineiro no Lins de Vasconcelos, RJ | Casa
 D Jardineiro no Lins de Vasconcelos, perto do Méier, para casa, vila e quintal em ladeira: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Lins, vizinho do Méier e da serra.

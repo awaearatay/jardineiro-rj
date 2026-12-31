@@ -465,5 +465,105 @@
   "frase": "Leira aberta,",
   "destaque": "horta no rumo.",
   "alt": "Jardineiro de chapéu capina leiras de horta com galinhas ao fundo"
+ },
+ "jardineiro-padre-miguel": {
+  "frase": "Goiabeira baixa,",
+  "destaque": "fruta na mão.",
+  "alt": "Jardineiro de cabelo trançado poda uma goiabeira no quintal"
+ },
+ "jardineiro-magalhaes-bastos": {
+  "frase": "Ixora em linha,",
+  "destaque": "muro com flor.",
+  "alt": "Jardineira de bandana varre folhas ao lado de uma cerca viva de ixora"
+ },
+ "jardineiro-vila-kennedy": {
+  "frase": "Acerola madura,",
+  "destaque": "quintal pequeno.",
+  "alt": "Jardineira de cabelo grisalho colhe acerolas em um quintal"
+ },
+ "jardineiro-senador-vasconcelos": {
+  "frase": "Poda leve",
+  "destaque": "fecha o arbusto.",
+  "alt": "Jardineiro de barba apara um arbusto florido na frente da casa"
+ },
+ "jardineiro-iraja": {
+  "frase": "Horta molhada,",
+  "destaque": "folha crescida.",
+  "alt": "Jardineiro de chapéu rega um canteiro de alface com mangueira"
+ },
+ "jardineiro-marechal-hermes": {
+  "frase": "Casa antiga,",
+  "destaque": "canteiro novo.",
+  "alt": "Jardineira planta flores brancas e amarelas na frente de uma casa antiga"
+ },
+ "jardineiro-bento-ribeiro": {
+  "frase": "Uma touceira,",
+  "destaque": "três vasos novos.",
+  "alt": "Jardineiro de óculos divide uma espada-de-são-jorge em uma varanda"
+ },
+ "jardineiro-osvaldo-cruz": {
+  "frase": "Folha no monte,",
+  "destaque": "sombra livre.",
+  "alt": "Jardineiro alto junta folhas debaixo de uma mangueira"
+ },
+ "jardineiro-madureira": {
+  "frase": "Vaso na porta",
+  "destaque": "chama o cliente.",
+  "alt": "Jardineira coloca um vaso branco grande na entrada de uma loja"
+ },
+ "jardineiro-cascadura": {
+  "frase": "Fundo arrumado,",
+  "destaque": "canto de conversa.",
+  "alt": "Jardineiro de bigode arruma folhagens em volta de uma mesa no quintal"
+ },
+ "jardineiro-quintino-bocaiuva": {
+  "frase": "Vala limpa,",
+  "destaque": "chuva sem susto.",
+  "alt": "Jardineira retira folhas de uma canaleta de pedra junto à mata"
+ },
+ "jardineiro-piedade": {
+  "frase": "Roseira velha",
+  "destaque": "em lugar novo.",
+  "alt": "Jardineiro idoso replanta uma roseira cor-de-rosa ao sol"
+ },
+ "jardineiro-rocha-miranda": {
+  "frase": "Erva fresca",
+  "destaque": "do canteiro.",
+  "alt": "Jardineira colhe capim-limão e alecrim em um canteiro de pedra"
+ },
+ "jardineiro-guadalupe": {
+  "frase": "Grama aparada",
+  "destaque": "entre os blocos.",
+  "alt": "Jardineiro corta a grama entre prédios baixos de um conjunto"
+ },
+ "jardineiro-anchieta": {
+  "frase": "Carro em cima,",
+  "destaque": "grama no meio.",
+  "alt": "Jardineira planta grama entre as trilhas de concreto da garagem"
+ },
+ "jardineiro-parque-anchieta": {
+  "frase": "Vala com linha,",
+  "destaque": "cerca certinha.",
+  "alt": "Jardineiro abre uma vala com barbante para plantar cerca viva"
+ },
+ "jardineiro-pavuna": {
+  "frase": "Lata pintada,",
+  "destaque": "muro com vida.",
+  "alt": "Jardineira de lenço coloca latas pintadas com plantas em uma prateleira"
+ },
+ "jardineiro-engenho-de-dentro": {
+  "frase": "Vaso igual",
+  "destaque": "em cada porta.",
+  "alt": "Jardineiro rega vasos ao longo do corredor de uma vila antiga"
+ },
+ "jardineiro-engenho-novo": {
+  "frase": "Degrau firme,",
+  "destaque": "muda no alto.",
+  "alt": "Jardineira sobe uma escada de pedra com uma bandeja de mudas"
+ },
+ "jardineiro-lins-de-vasconcelos": {
+  "frase": "Olhe o avesso",
+  "destaque": "da folha grande.",
+  "alt": "Jardineiro de boina examina folhas de filodendro em um jardim de sombra"
  }
 }

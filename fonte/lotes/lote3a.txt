@@ -97,7 +97,7 @@ F plantio|Pomar atrás da casa fica melhor em linha, com espaço para passar o c
 Q Fazem cerca nova ou só consertam?|Mande metros e tipo de cerca. O trecho em volta do jardim pode ser avaliado.
 Q Terreno perto de córrego pode ser limpo?|A margem é protegida. A limpeza fica fora dela, na parte já usada do lote.
 Q Quanto tempo leva roçar mil metros?|Depende da altura do mato, das pedras e da inclinação. As fotos dão a resposta mais honesta.
-# Senador Vasconcelos|Senador Vasconcelos|em|Zona Oeste|cerca
+# Senador Vasconcelos|Senador Vasconcelos|em|Zona Oeste|
 T Jardineiro em Senador Vasconcelos, RJ | Casa
 D Jardineiro em Senador Vasconcelos, junto de Campo Grande, para casa e quintal: poda, cerca viva, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas de Senador Vasconcelos, vizinho de Campo Grande.
@@ -117,7 +117,7 @@ F vasos|Varanda de frente para o sol da tarde pede planta de folha firme e vaso 
 Q Podam na altura que eu quiser?|Dentro do que a planta aguenta. Se o corte desejado for muito baixo, ele é feito em etapas.
 Q A cerca viva morreu só em um trecho. Por quê?|Raiz encharcada, praga ou falta de luz são os suspeitos. A foto do pé da planta ajuda a descobrir.
 Q É a mesma equipe de Campo Grande?|O contato é o mesmo. Informe o bairro para combinar a rota.
-# Padre Miguel|Padre Miguel|em|Zona Oeste|vasos
+# Padre Miguel|Padre Miguel|em|Zona Oeste|
 T Jardineiro em Padre Miguel, RJ | Casa, laje e vila
 D Jardineiro em Padre Miguel para casa, laje, vila e conjunto: vasos, canteiros, poda e limpeza de quintal. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, lajes e conjuntos de Padre Miguel.
@@ -136,7 +136,7 @@ F reparos|Suporte de vaso e treliça na laje precisam de fixação firme antes d
 Q Laje aguenta terra e plantas?|Só quem conhece a estrutura pode afirmar. Prefira poucos vasos, perto das paredes, com substrato leve.
 Q Canteiro do conjunto é área comum. Posso pedir?|Pode, com o acordo dos moradores ou do síndico por escrito.
 Q Quais temperos aguentam sol forte?|Alecrim, orégano e pimenta gostam de sol. Salsa e hortelã preferem um pouco de sombra.
-# Magalhães Bastos|Magalhães Bastos|em|Zona Oeste|limpeza
+# Magalhães Bastos|Magalhães Bastos|em|Zona Oeste|
 T Jardineiro em Magalhães Bastos, RJ | Casa e vila
 D Jardineiro em Magalhães Bastos, perto da Vila Militar, para casa, vila e quintal: limpeza, poda, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas e vilas de Magalhães Bastos.
@@ -155,7 +155,7 @@ F cerca|Divisa verde entre casas da mesma vila deve ficar baixa para não tirar 
 Q Podem trabalhar em quintal de várias famílias?|Sim, quando todos estiverem de acordo. Uma pessoa deve responder pelo grupo.
 Q Qual trepadeira usar na garagem?|Uma que tenha pouca folha caindo e não manche. A escolha depende do sol e da estrutura.
 Q A visita demora?|Quintal pequeno costuma ser rápido. O que atrasa é acesso difícil e volume de restos.
-# Vila Kennedy|Vila Kennedy|na|Zona Oeste|plantio
+# Vila Kennedy|Vila Kennedy|na|Zona Oeste|
 T Jardineiro na Vila Kennedy, RJ | Casa e quintal
 D Jardineiro na Vila Kennedy, Zona Oeste do Rio, para quintal, frente de casa e laje: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais da Vila Kennedy, às margens da Avenida Brasil.
@@ -173,7 +173,7 @@ F limpeza|Tire a folha do ralo da laje antes do verão. É o reparo mais barato 
 Q Tenho pouquíssima terra. O que escolher?|Uma planta só, com função clara. Diga se quer sombra, fruta ou flor e quantas horas de sol há.
 Q Como tirar a poeira das folhas?|Com água, de manhã, sem jato forte. Folha peluda prefere pincel seco.
 Q Atendem serviço pequeno?|Mande a foto. Às vezes compensa juntar com o vizinho no mesmo dia.
-# Irajá|Irajá|em|Zona Norte|manutencao
+# Irajá|Irajá|em|Zona Norte|
 T Jardineiro em Irajá, RJ | Casa, prédio e quintal
 D Jardineiro em Irajá para casa com quintal, prédio e condomínio: poda, grama, vasos e manutenção. Orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e condomínios de Irajá.
@@ -193,7 +193,7 @@ F grama|Playground gasto pede reforço de placa no fim do inverno, antes da temp
 Q Cuidam de coqueiro?|Retirada de folha seca pode ser avaliada conforme a altura. Coqueiro muito alto exige equipe própria para isso.
 Q Temos prédio sem síndico fixo. Quem contrata?|Um morador pode ser o contato, com o acordo dos demais. O orçamento vai no nome combinado.
 Q Quintal com jaqueira suja muito. Tem solução?|Na época da fruta, recolher toda semana evita mosca e cheiro. O resto do ano é folha.
-# Marechal Hermes|Marechal Hermes|em|Zona Norte|cerca
+# Marechal Hermes|Marechal Hermes|em|Zona Norte|
 T Jardineiro em Marechal Hermes, RJ | Casa com jardim
 D Jardineiro em Marechal Hermes para casa antiga, jardim de frente e quintal: poda, canteiro, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas e jardins de frente de Marechal Hermes.
@@ -213,7 +213,7 @@ F limpeza|Casa antiga tem canaleta de pedra. Se a folha entope, a água volta pa
 Q Dá para recuperar o jardim original da casa?|Dá para se inspirar nele. Uma foto antiga da família é o melhor projeto que existe.
 Q Posso trocar o jardim por garagem?|Isso é obra e pode ter regra de preservação. Consulte a Prefeitura antes de quebrar.
 Q Fazem só a frente da casa?|Sim, pode pedir só o jardim de frente. Mande a largura e a profundidade do recuo.
-# Bento Ribeiro|Bento Ribeiro|em|Zona Norte|vasos
+# Bento Ribeiro|Bento Ribeiro|em|Zona Norte|
 T Jardineiro em Bento Ribeiro, RJ | Casa e varanda
 D Jardineiro em Bento Ribeiro para casa, varanda, quintal pequeno e vila: vasos, poda, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e varandas de Bento Ribeiro.
@@ -232,7 +232,7 @@ F cerca|Planta que passa do muro para a calçada deve ser aparada antes de atrap
 Q Minha planta era da minha avó. Tem risco em trocar o vaso?|Sempre há algum. Por isso se mexe o mínimo na raiz e se guarda uma muda de reserva.
 Q Espada-de-são-jorge pega em qualquer lugar?|Quase. O que ela não perdoa é terra encharcada.
 Q Quantos vasos dá para replantar numa visita?|Depende do tamanho. Mande uma foto com todos juntos e um objeto para dar escala.
-# Osvaldo Cruz|Osvaldo Cruz|em|Zona Norte|limpeza
+# Osvaldo Cruz|Osvaldo Cruz|em|Zona Norte|
 T Jardineiro em Osvaldo Cruz, RJ | Quintal de casa
 D Jardineiro em Osvaldo Cruz, ao lado de Madureira, para quintal, casa e vila: limpeza, poda, plantio e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para os quintais de Osvaldo Cruz.
@@ -251,7 +251,7 @@ F reparos|Bancada, cerca e pergolado de quintal merecem um aperto antes de receb
 Q Limpam o quintal depois da festa?|O serviço é de jardim: folha, galho e planta. Lixo da festa deve ser ensacado antes.
 Q Raiz da mangueira está levantando o piso. Posso cortar?|Cortar raiz grossa pode derrubar a árvore. Peça avaliação e consulte a Prefeitura.
 Q Que planta fica bem debaixo de mangueira?|Quase nenhuma gosta da sombra e da raiz disputando água. Vaso com folhagem é o caminho mais fácil.
-# Madureira|Madureira|em|Zona Norte|vasos
+# Madureira|Madureira|em|Zona Norte|
 T Jardineiro em Madureira, RJ | Casa, loja e prédio
 D Jardineiro em Madureira para casa, prédio, loja e quintal: vasos, canteiro de entrada, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e entradas de loja em Madureira.
@@ -271,7 +271,7 @@ F limpeza|Fundos de loja com mato atraem bicho. Uma limpeza por estação evita 
 Q Atendem loja e escritório?|Pode consultar. Diga o horário de abertura e se há água por perto.
 Q Planta viva ou artificial na entrada?|Viva, se houver luz e alguém para regar. Sem isso, melhor um vaso bonito com planta resistente e revezamento.
 Q Dá para fazer o serviço num domingo?|Depende da agenda e da regra do prédio sobre barulho. Sugira a data na mensagem.
-# Cascadura|Cascadura|em|Zona Norte|plantio
+# Cascadura|Cascadura|em|Zona Norte|
 T Jardineiro em Cascadura, RJ | Quintal e vila
 D Jardineiro em Cascadura para casa, vila, sobrado e quintal: plantio, poda, limpeza e vasos. Mande fotos pelo WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e sobrados de Cascadura.
@@ -290,7 +290,7 @@ F limpeza|Fundo de quintal guarda telha, cano e lata. Separe antes, porque nem t
 Q Tenho terra, mas não tenho projeto. Como faço?|Mande um desenho à mão com medidas e diga como quer usar o espaço. Isso já orienta o plantio.
 Q Uma árvore no fundo sombreia o quarto. É bom?|No calor do subúrbio, costuma ser. Só cuide da distância e dos galhos sobre a telha.
 Q Demora para o jardim ficar pronto?|O plantio é rápido. O jardim fechado leva uma ou duas estações.
-# Quintino Bocaiúva|Quintino|em|Zona Norte|manutencao
+# Quintino Bocaiúva|Quintino|em|Zona Norte|
 T Jardineiro em Quintino Bocaiúva, RJ | Casa e quintal
 D Jardineiro em Quintino Bocaiúva para casa com piscina, quintal e jardim perto da mata: poda, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Quintino, do lado do trem e do lado do morro.
@@ -309,7 +309,7 @@ F grama|Do lado da serra a grama cresce na umidade e afina na sombra. Aceite doi
 Q Apareceu bicho no quintal. O que faço?|Afaste-se e chame o órgão responsável. A limpeza do mato alto pode ser feita depois da retirada.
 Q Piscina em quintal inclinado precisa de que planta?|Forração que segura a terra acima dela, para não descer barro na água quando chove.
 Q Fazem visita única para avaliar?|Em geral as fotos bastam para uma estimativa. Se o caso exigir ida, isso é combinado antes.
-# Piedade|Piedade|na|Zona Norte|grama
+# Piedade|Piedade|na|Zona Norte|
 T Jardineiro na Piedade, RJ | Casa, vila e quintal
 D Jardineiro na Piedade, Zona Norte do Rio, para casa, vila e quintal: grama, poda, plantio e limpeza. Orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para casas e vilas da Piedade.
@@ -328,7 +328,7 @@ F cerca|Na vila, uma cerca viva baixa separa sem brigar com a luz do vizinho.
 Q Placa de grama ou semente?|Placa cobre na hora e custa mais. Muda e semente exigem espera e rega. Para quintal com criança, placa costuma compensar.
 Q Quando a grama nova pode ser pisada?|Depois que enraizar. Puxe uma ponta com a mão: se resistir, já está presa.
 Q Replantam roseira velha?|Dá para tentar, com poda antes e torrão grande. Não há garantia, por isso vale fazer estacas.
-# Rocha Miranda|Rocha Miranda|em|Zona Norte|plantio
+# Rocha Miranda|Rocha Miranda|em|Zona Norte|
 T Jardineiro em Rocha Miranda, RJ | Casa e quintal
 D Jardineiro em Rocha Miranda para casa, quintal e varanda: canteiro medicinal, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas do bairro das pedras preciosas.
@@ -348,7 +348,7 @@ F limpeza|Antes de plantar para comer, tire entulho e troque a camada de cima da
 Q Vocês indicam erva para tratar doença?|Não. O serviço é de plantio. Uso como remédio deve ser conversado com um profissional de saúde.
 Q Posso plantar comida em terra que tinha entulho?|Melhor não. Use canteiro elevado ou vaso com terra nova.
 Q Com que frequência colher?|Aos poucos e sempre. Nunca tire mais de um terço de uma vez.
-# Guadalupe|Guadalupe|em|Zona Norte|manutencao
+# Guadalupe|Guadalupe|em|Zona Norte|
 T Jardineiro em Guadalupe, RJ | Casa e condomínio
 D Jardineiro em Guadalupe para casa, conjunto e condomínio: manutenção, grama, poda e limpeza de quintal. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e condomínios de Guadalupe, junto da Avenida Brasil.
@@ -367,7 +367,7 @@ F plantio|Árvore em área comum precisa de acordo dos moradores e de espécie a
 Q Como dividir o custo entre os blocos?|Vocês decidem a divisão. O orçamento pode vir separado por área para facilitar a conversa.
 Q Fazem um bloco só para testar?|Pode ser. Mande foto do trecho e o que incomoda mais.
 Q Criança quebra as plantas novas. O que fazer?|Proteja a muda com tutor e cercadinho, e chame as crianças para plantar. Quem planta cuida.
-# Anchieta|Anchieta|em|Zona Norte|grama
+# Anchieta|Anchieta|em|Zona Norte|
 T Jardineiro em Anchieta, RJ | Casa e quintal
 D Jardineiro em Anchieta, no limite norte do Rio, para casa e quintal: grama, limpeza, poda e canteiro. WhatsApp (21) 97202-5533.
 C Jardineiro para os quintais de Anchieta, no extremo norte da cidade.
@@ -386,7 +386,7 @@ F reparos|Mangueira furada e torneira solta fazem a rega falhar no pior mês. Co
 Q Dá para quebrar o cimento e fazer jardim?|A quebra é serviço de obra. Depois dela, preparo de terra e plantio podem ser orçados.
 Q Que grama aguenta carro em cima?|Nenhuma, todo dia. Combine piso para o pneu com grama entre as faixas.
 Q Atendem até a divisa com Nilópolis?|Dentro do Rio, consulte com a rua. Fora da cidade, pergunte antes.
-# Parque Anchieta|Parque Anchieta|no|Zona Norte|cerca
+# Parque Anchieta|Parque Anchieta|no|Zona Norte|
 T Jardineiro no Parque Anchieta, RJ | Casa com jardim
 D Jardineiro no Parque Anchieta para casa com jardim, quintal e terreno em subida: poda, cerca viva, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas do Parque Anchieta, ao pé do Morro do Periquito.
@@ -406,7 +406,7 @@ F plantio|Perto do morro, use planta que segura a terra na parte mais alta do lo
 Q Qual a diferença para a página de Anchieta?|São bairros vizinhos com moradias diferentes. Escolha o do seu endereço; o contato é o mesmo.
 Q Quantas mudas por metro de cerca viva?|Depende da espécie e da pressa. Muda pequena mais junta fecha antes e exige mais poda.
 Q Limpam a parte do terreno que é morro?|Só o que for do seu lote e permitido. Encosta com mata nativa tem regra própria.
-# Pavuna|Pavuna|na|Zona Norte|limpeza
+# Pavuna|Pavuna|na|Zona Norte|
 T Jardineiro na Pavuna, RJ | Quintal, casa e vila
 D Jardineiro na Pavuna, Zona Norte do Rio, para quintal, vila, prédio e terreno: limpeza, poda, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para quintais, vilas e prédios da Pavuna.
