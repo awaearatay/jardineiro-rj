@@ -20476,7 +20476,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-rio-2.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O Rio 2 é um conjunto de condomínios com áreas comuns próprias, perto da Arena e das pistas da Abelardo Bueno. O jardim de baixo já tem dono. O que falta é a varanda: um retângulo com churrasqueira, bicicleta e duas plantas tristes.",
    "Planta triste de varanda quase sempre tem um de dois problemas: vento da lagoa ou água demais. Um dedo na terra responde metade. Uma fita amarrada na grade mostra a outra metade."
@@ -20530,6 +20530,10 @@
    [
     "Atendem o condomínio todo?",
     "A administração pode consultar com planta, áreas e rotina atual."
+   ],
+   [
+    "De quanto em quanto tempo molho?",
+    "No verão, a cada dez dias. No inverno, uma vez por mês pode bastar. Folha enrugada pede água, e folha mole e transparente já recebeu demais."
    ]
   ],
   "titulo": "Jardineiro no Rio 2, Barra Olímpica, RJ | Varanda",
@@ -20542,6 +20546,32 @@
    "Jacarepaguá",
    "Curicica",
    "Taquara"
+  ],
+  "blocos": [
+   [
+    "O primeiro bairro planejado da construtora",
+    [
+     "O Rio 2 nasceu em 1994, em uma área de cerca de 600 mil metros quadrados. Quem mora no alto recebe sol forte por poucas horas e vento quase o tempo todo. Uma bacia baixa de suculentas aproveita exatamente isso e cabe na mesa da varanda."
+    ]
+   ],
+   [
+    "Montar a bacia de suculentas",
+    [
+     "Escolha recipiente raso com furo. Ponha um dedo de pedrisco e encha com metade terra, metade areia grossa. Comece pela maior, fora do centro, e preencha com as rasteiras. Deixe dois dedos entre elas. Finalize com pedrisco e espere cinco dias para a primeira rega."
+    ]
+   ],
+   [
+    "Esticou, perdeu a cor",
+    [
+     "Suculenta comprida e pálida está procurando luz. Leve para perto da grade aos poucos, uma hora a mais por dia. A parte esticada não encolhe: corte a cabeça, deixe secar por três dias e replante. O toco costuma soltar filhotes."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Rio 2, site da Carvalho Hosken",
+    "https://www.carvalhohosken.com.br/sobre-nos/"
+   ]
   ]
  },
  {
@@ -20550,7 +20580,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-cidade-jardim.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Na Cidade Jardim muita gente recebeu a chave e deixou a varanda para depois. Ela segue com piso, ponto de luz e nada mais. É uma vantagem: dá para pensar no uso antes de comprar o primeiro vaso.",
    "Três perguntas bastam. Quem usa a varanda, em que horário e quem vai regar. Se a resposta da última for ninguém, comece por plantas que perdoam e por vaso com reserva de água."
@@ -20604,6 +20634,10 @@
    [
     "Posso furar a parede da varanda?",
     "Consulte o manual do imóvel. Há paredes que não podem ser furadas."
+   ],
+   [
+    "Preciso tirar as folhas de baixo?",
+    "Só as totalmente secas. Folha verde ainda alimenta a planta, mesmo feia, e arrancar antes da hora enfraquece o tronco."
    ]
   ],
   "titulo": "Jardineiro na Cidade Jardim, RJ | Barra Olímpica",
@@ -20616,6 +20650,32 @@
    "Curicica",
    "Barra da Tijuca",
    "Taquara"
+  ],
+  "blocos": [
+   [
+    "Um nome que cobra verde",
+    [
+     "Lançada entre 2006 e 2007, em mais de 450 mil metros quadrados, a Cidade Jardim leva a promessa no nome. Dentro do apartamento, uma palmeira-areca em vaso grande faz mais efeito que dez vasinhos. Ela filtra a luz e esconde a vista do prédio da frente."
+    ]
+   ],
+   [
+    "Areca que não amarela",
+    [
+     "Quer claridade, sem sol do meio-dia, e terra úmida que nunca encharca. Folha toda amarela é excesso de sol ou de água. Ponta seca é ar-condicionado. Vaso de quarenta litros, com rodízio, dura uns três anos antes da próxima troca."
+    ]
+   ],
+   [
+    "Abrir a touceira",
+    [
+     "A areca de loja costuma ter muitas mudas apertadas no mesmo vaso. Com o tempo, as fracas morrem e a base fica feia. Corte rente as hastes finas do meio, uma ou duas por vez. Entra ar, e as fortes engrossam."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Cidade Jardim, site da Carvalho Hosken",
+    "https://www.carvalhohosken.com.br/sobre-nos/"
+   ]
   ]
  },
  {
@@ -20744,7 +20804,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-centro-metropolitano.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O Centro Metropolitano ainda está sendo preenchido. Há prédio comercial pronto ao lado de terreno aberto, e as praças receberam nomes de mestres de luta: Pastinha, Conde Koma, Tanaka. Sem vizinho para fazer sombra, o jardim recebe sol cheio e muita poeira.",
    "Em jardim de empresa, o que se nota é a falha: a planta seca no meio da fila, a borda torta. Uma visita curta e fixa, com reposição rápida, vale mais que uma reforma por ano."
@@ -20798,6 +20858,10 @@
    [
     "Podem entrar antes das oito?",
     "Depende do prédio e da agenda. Informe a regra."
+   ],
+   [
+    "A raiz vai levantar o piso?",
+    "Raiz levanta piso quando só encontra água e ar logo abaixo dele. Cova larga e funda reduz muito o problema."
    ]
   ],
   "titulo": "Jardineiro no Centro Metropolitano, Barra, RJ",
@@ -20810,6 +20874,32 @@
    "Jacarepaguá",
    "Curicica",
    "Gardênia Azul"
+  ],
+  "blocos": [
+   [
+    "Ideia dos anos 1960",
+    [
+     "Lúcio Costa imaginou este centro ainda nos anos 1960, e hoje a área passa de um milhão de metros quadrados. Onde há escritório, há estacionamento. Piso escuro ao sol guarda calor até a noite, e árvore bem plantada entre as vagas resolve melhor que toldo."
+    ]
+   ],
+   [
+    "Cova de estacionamento",
+    [
+     "O erro comum é o buraco de um palmo no asfalto. Reserve pelo menos um metro e meio por um metro e meio de terra aberta. Afrouxe o fundo, ponha brita na superfície e um batente que impeça o para-choque de encostar no tronco."
+    ]
+   ],
+   [
+    "Que árvore escolher",
+    [
+     "Prefira copa alta, folha miúda e fruto pequeno. Fruta grande amassa capô, e resina mancha pintura. Uma árvore a cada quatro ou cinco vagas já forma sombra contínua em alguns anos. Regue de caminhão ou mangueira no primeiro verão, sem falhar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Centro Metropolitano, site da Carvalho Hosken",
+    "https://www.carvalhohosken.com.br/sobre-nos/"
+   ]
   ]
  },
  {
@@ -20818,7 +20908,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-gleba-finch.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "A Gleba Finch fica no Recreio, entre a praia e o canal. O chão é de areia, e a água some nela como em peneira. O gramado que fica verde ali recebeu uma camada de terra boa antes, não depois.",
    "Cerca viva cresce depressa com adubo e água, mas a areia leva os dois embora. Dividir o adubo em porções pequenas, mais vezes, rende mais e custa o mesmo."
@@ -20877,6 +20967,10 @@
    [
     "Gleba Finch é Recreio?",
     "Sim, é uma parte do Recreio dos Bandeirantes."
+   ],
+   [
+    "Casca de pinus atrai cupim?",
+    "O cupim prefere madeira úmida e encostada. Mantenha a cobertura fina perto da casa e longe de porta e deck, e reponha uma vez por ano."
    ]
   ],
   "titulo": "Jardineiro na Gleba Finch, Recreio, RJ | Casa",
@@ -20889,6 +20983,32 @@
    "Grumari",
    "Barra da Tijuca",
    "Vargem Pequena"
+  ],
+  "blocos": [
+   [
+    "Quem foi Finch",
+    [
+     "Joseph Wesley Finch comprou a Gleba B no início do século 20, quando a outra parte ficou com um banco. O projeto de urbanização foi aprovado em 1953, e os lotes foram vendidos entre 1958 e 1959. A areia, porém, continua a mesma, e quer cobertura."
+    ]
+   ],
+   [
+    "Casca de pinus no canteiro",
+    [
+     "Uma camada de cinco centímetros reduz a evaporação, abafa o mato e evita que a chuva espirre areia na parede. Molhe a terra antes de cobrir. Deixe um palmo livre em volta de cada caule, porque casca encostada no tronco apodrece a base."
+    ]
+   ],
+   [
+    "Qual tamanho comprar",
+    [
+     "A miúda some em poucos meses e serve para vaso. A média é a melhor para canteiro. A grande dura mais, mas rola com o vento e escapa para o piso. Um saco de cinquenta litros cobre perto de um metro quadrado."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História do Recreio, Diário do Rio",
+    "https://diariodorio.com/do-barracao-de-madeira-aos-predios-de-luxo-a-historia-do-recreio-dos-bandeirantes/"
+   ]
   ]
  },
  {
@@ -20897,7 +21017,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-americas-park.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "A Avenida das Américas passa ao lado, mas o Américas Park tem ruas internas com casas e prédios de poucos andares. O ruído chega baixinho. Uma cerca viva não elimina o som, mas esconde a origem, e isso já muda a sensação.",
    "Folhagem densa em duas camadas funciona melhor que um paredão fino. A da frente fica baixa e florida, a de trás sobe. Entre as duas, meio metro para quem poda conseguir passar."
@@ -20956,6 +21076,10 @@
    [
     "Atendem centro comercial?",
     "Sim, mediante consulta com horário e áreas."
+   ],
+   [
+    "Podocarpo seca de repente. Por quê?",
+    "Normalmente é raiz encharcada. Verifique se o canteiro tem saída de água e se a rega automática não está rodando em dia de chuva."
    ]
   ],
   "titulo": "Jardineiro no Américas Park, Barra da Tijuca, RJ",
@@ -20968,6 +21092,32 @@
    "Camorim",
    "Recreio dos Bandeirantes",
    "Jacarepaguá"
+  ],
+  "blocos": [
+   [
+    "Vizinho de um parque de 1978",
+    [
+     "O Parque Natural Municipal de Marapendi foi criado em 1978 e tem cerca de 155 hectares. A reserva é larga, mas o recuo dos prédios é estreito. Para fechar a vista num corredor de sessenta centímetros, poucas plantas são tão eficientes quanto o podocarpo."
+    ]
+   ],
+   [
+    "Podocarpo em fila",
+    [
+     "Folha fina, verde-escura, crescimento em coluna. Plante a cada cinquenta centímetros, em linha reta marcada com barbante. Quer sol ou meia-sombra e terra que escoe. Chega a três metros em alguns anos e não perde folha no inverno."
+    ]
+   ],
+   [
+    "Forma desde o começo",
+    [
+     "Não espere atingir a altura para podar. Apare as laterais duas vezes por ano desde o primeiro, para engrossar embaixo. O topo só é cortado quando passar do ponto desejado. Deixe a base um pouco mais larga: assim o sol alcança os galhos baixos."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Parque de Marapendi, Wikipédia em inglês",
+    "https://en.wikipedia.org/wiki/Marapendi_Municipal_Nature_Park"
+   ]
   ]
  },
  {
@@ -20976,7 +21126,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-jardim-oceanico.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "O Jardim Oceânico é a parte da Barra com metrô, calçada e prédio de poucos andares. Todo prédio tem um pequeno jardim na frente, e é ele que diferencia um do outro. Nas coberturas, piscina e verde dividem a laje.",
    "Do mar vem sal, do canal vem umidade. A três quadras da praia, a mesma planta já tem outra vida. Observar o que cresce bem no prédio vizinho é a pesquisa mais barata que existe."
@@ -21035,6 +21185,10 @@
    [
     "Fazem projeto para o jardim do prédio?",
     "Propõem plantio simples com lista de espécies. Projeto com responsável técnico é outro serviço."
+   ],
+   [
+    "Dá para trocar a argila por isopor?",
+    "Isopor pesa pouco, mas esfarela e entope o ralo. Argila expandida ou placa de drenagem própria são escolhas melhores."
    ]
   ],
   "titulo": "Jardineiro no Jardim Oceânico, Barra, RJ | Casa",
@@ -21047,6 +21201,32 @@
    "Joá",
    "São Conrado",
    "Alto da Boa Vista"
+  ],
+  "blocos": [
+   [
+    "Rua com árvore desde o plano",
+    [
+     "Quando Lúcio Costa fez o plano da Barra, em 1969, o Jardim Oceânico já era habitado. O arquiteto recomendou arborizar as ruas para dar sombra e ligar o bairro à paisagem. Nas coberturas, o equivalente é a jardineira fixa, e ela depende do que está embaixo da terra."
+    ]
+   ],
+   [
+    "As camadas de uma jardineira",
+    [
+     "De baixo para cima: impermeabilização testada, cinco centímetros de argila expandida, manta de drenagem e, por fim, a terra leve. A manta sobe até a borda. Sem ela, a terra desce, entope o dreno e a água procura a sala do vizinho."
+    ]
+   ],
+   [
+    "Teste antes de plantar",
+    [
+     "Tampe a saída, encha com água e espere três dias. Se o nível baixar mais do que a evaporação explica, ou se surgir mancha no andar de baixo, pare e chame quem impermeabilizou. É muito mais barato agora do que com arbusto adulto em cima."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "O nascimento da Barra, Diário do Rio",
+    "https://diariodorio.com/o-nascimento-da-barra-da-tijuca/"
+   ]
   ]
  },
  {
@@ -21055,7 +21235,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-barrinha.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "A Barrinha é a ponta da Barra, antes da ponte, com o paredão da Joatinga de um lado e o canal do outro. O sol some mais cedo atrás da pedra. O canto é úmido, com cheiro de mar e movimento de restaurante à noite.",
    "Sol da manhã, sombra da tarde: isso amplia as opções. Planta que torra no Recreio pode ir bem aqui, desde que esteja protegida do vento salgado."
@@ -21114,6 +21294,10 @@
    [
     "O serviço inclui vasos novos?",
     "Pode incluir. O orçamento separa material e mão de obra."
+   ],
+   [
+    "Cróton pode ficar dentro do salão?",
+    "Só perto de janela bem clara. No fundo do salão ele fica verde e perde folha em poucas semanas."
    ]
   ],
   "titulo": "Jardineiro na Barrinha, Barra da Tijuca, RJ",
@@ -21126,6 +21310,32 @@
    "Itanhangá",
    "São Conrado",
    "Alto da Boa Vista"
+  ],
+  "blocos": [
+   [
+    "Por onde a Barra começou",
+    [
+     "A ocupação da Barra começou pelas pontas, e a Barrinha é uma delas, junto do canal que liga as lagoas ao mar. Com mesa na calçada e sol só de manhã, o que falta é cor que dure mais que flor de florista. O cróton faz isso com a folha."
+    ]
+   ],
+   [
+    "Cróton, cor o ano inteiro",
+    [
+     "Vermelho, amarelo e verde na mesma planta. Quanto mais luz, mais forte a cor: três horas de sol da manhã bastam. Não tolera ser mudado toda semana. Se perder folhas depois da compra, é só estranhamento. Mantenha a rega e espere."
+    ]
+   ],
+   [
+    "Mesa, garçom e vaso",
+    [
+     "Use vaso pesado, sem quina, com largura parecida com a altura. Forme grupos nas pontas, nunca no meio da passagem. Poda com luva: a seiva branca mancha roupa e irrita a pele. Onde circula cachorro ou criança pequena, escolha outra planta."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Barra da Tijuca, Wikipédia",
+    "https://pt.wikipedia.org/wiki/Barra_da_Tijuca_(bairro_do_Rio_de_Janeiro)"
+   ]
   ]
  },
  {
@@ -21134,7 +21344,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-colonia-juliano-moreira.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "A Colônia foi engenho, depois hospital psiquiátrico, e hoje é bairro com casas, conjuntos e um museu dedicado a Bispo do Rosário. Restam árvores centenárias, um aqueduto e muito espaço verde. É um lugar com história difícil, que pede respeito.",
    "Para quem se mudou para os conjuntos novos, o desafio é outro: terra remexida de obra, sem vida. Adubo verde, folha seca e tempo devolvem o que o trator levou."
@@ -21188,6 +21398,10 @@
    [
     "Há ligação com o museu ou a saúde?",
     "Nenhuma. São citados como parte do bairro."
+   ],
+   [
+    "Por que minha mangueira dá um ano sim e outro não?",
+    "É comum: depois de safra grande, ela descansa. Adubar após a colheita e abrir a copa ajudam a equilibrar."
    ]
   ],
   "titulo": "Jardineiro na Colônia Juliano Moreira, RJ",
@@ -21200,6 +21414,36 @@
    "Taquara",
    "Barra Olímpica",
    "Cidade de Deus"
+  ],
+  "blocos": [
+   [
+    "Engenho, aqueduto e mangueira",
+    [
+     "As obras do engenho e da capela dos Remédios começaram em 1660. O aqueduto teve o trecho final tombado em 1938. Quem mora perto de chácara antiga convive com outra herança: a mangueira enorme, que dá sombra o ano todo e muita fruta de uma vez só."
+    ]
+   ],
+   [
+    "Safra de manga sem sujeira",
+    [
+     "Entre novembro e janeiro, recolha as caídas todo dia. Fruta no chão chama mosca, vespa e rato em dois dias. Colha com vara e cesto, deixando um dedo do cabo, porque o leite queima a casca e a pele. Dê o excesso antes que estrague."
+    ]
+   ],
+   [
+    "Cuidar do gigante",
+    [
+     "Não ponha terra nem cimento sobre as raízes, e não estacione embaixo. Galho seco grande, oco no tronco ou cogumelo na base pedem avaliação de profissional habilitado. Poda pesada em árvore velha só faz sentido com laudo e, quando for exigida, autorização."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Museu Bispo do Rosário, Diário do Rio",
+    "https://diariodorio.com/historia-do-museu-bispo-do-rosario/"
+   ],
+   [
+    "Construções históricas da Colônia, Diário do Rio",
+    "https://www.diariodorio.com/construcoes-historicas-da-colonia-juliano-moreira-estao-em-pessimo-estado-de-conservacao/"
+   ]
   ]
  },
  {
@@ -21208,7 +21452,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-pau-da-fome.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "No fim da Estrada do Pau da Fome fica a sede do Parque Estadual da Pedra Branca. Antes dela, sítios de caqui, banana e hortaliça, além de casas com riacho no fundo. O barulho mais comum é de água.",
    "Beira de rio é faixa protegida. O jardim ali deve ser discreto: planta nativa que segura a margem e um caminho que não vire enxurrada. O resto do sítio aguenta o pomar."
@@ -21262,6 +21506,10 @@
    [
     "Onde fica exatamente?",
     "Na região da Taquara, em Jacarepaguá, no caminho da sede do parque. Mande a localização."
+   ],
+   [
+    "Caquizeiro vai bem em lugar quente?",
+    "Ele prefere encosta fresca. Na baixada, produz menos e em geral pede variedade adaptada. Pergunte no viveiro antes de comprar."
    ]
   ],
   "titulo": "Jardineiro no Pau da Fome, Taquara, RJ | Sítio",
@@ -21274,6 +21522,32 @@
    "Taquara",
    "Camorim",
    "Jardim Sulacap"
+  ],
+  "blocos": [
+   [
+    "A figueira do almoço",
+    [
+     "Há duas versões, e as duas terminam em comida. Tropeiros almoçavam à sombra de uma figueira, ou caçadores do Barão da Taquara deixavam ali a refeição. A figueira mata-pau ainda existe dentro do parque estadual, criado em 28 de junho de 1974."
+    ]
+   ],
+   [
+    "Caqui no ponto",
+    [
+     "Nos sítios da região, a safra de caqui vai mais ou menos de março a junho. Corte com tesoura, deixando o chapeuzinho verde, sem puxar. O tipo que amarra a boca precisa amolecer antes. O de polpa firme se come logo, como maçã."
+    ]
+   ],
+   [
+    "Tirar o travo em casa",
+    [
+     "Feche os caquis numa caixa com um copinho de vinagre ou de álcool, sem encostar na fruta, por três ou quatro dias, à sombra. Funciona melhor com fruta já toda alaranjada. Verde demais não resolve com nada, então espere no pé."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "A história do Pau da Fome, Agência Lume",
+    "https://www.agencialume.com/post/a-historia-do-pau-da-fome"
+   ]
   ]
  },
  {
@@ -21282,7 +21556,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-boiuna.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "A Boiúna, na ponta da Taquara, tem casas em terreno largo, condomínios e sítios alugados para festa. Quem aluga sabe: na sexta, a grama tem que estar curta, a piscina livre de folha e o caminho iluminado e limpo.",
    "Grama pisada por cem pessoas no sábado precisa descansar. Trocar a posição da mesa e do pula-pula a cada evento evita a clareira de terra que ninguém consegue recuperar."
@@ -21341,6 +21615,10 @@
    [
     "Atendem com pouca antecedência?",
     "Só se houver agenda. Data de festa pede reserva."
+   ],
+   [
+    "Alguma planta espanta cobra?",
+    "Não há prova de que alguma funcione. O que ajuda é grama baixa, lixo fechado, sem ração exposta e sem rato."
    ]
   ],
   "titulo": "Jardineiro na Boiúna, Taquara, RJ | Casa e sítio",
@@ -21353,6 +21631,32 @@
    "Jardim Sulacap",
    "Realengo",
    "Tanque"
+  ],
+  "blocos": [
+   [
+    "Cobra preta no nome",
+    [
+     "Boiúna vem do tupi e quer dizer cobra preta. Em 1945 a antiga Estrada da Grota ganhou o nome atual. Perto da mata, elas de fato aparecem, quase sempre atrás de rato. Quintal arrumado é a melhor forma de não receber essa visita."
+    ]
+   ],
+   [
+    "Lenha fora do chão",
+    [
+     "Pilha encostada na parede é o abrigo preferido. Monte um estrado a trinta centímetros do chão, longe da casa, com cobertura e vento passando. Mexa sempre com luva grossa e bota, começando por cima. O mesmo vale para telha, tábua e entulho."
+    ]
+   ],
+   [
+    "Achou uma cobra?",
+    [
+     "Afaste gente e bicho, não tente pegar nem matar, e ligue para o Corpo de Bombeiros, 193. Em caso de picada, lave com água e sabão, mantenha a pessoa calma e vá direto ao hospital. Nada de corte, torniquete ou remédio caseiro."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "A história do Jardim Boiúna, Agência Lume",
+    "https://www.agencialume.com/post/a-historia-do-jardim-boiuna"
+   ]
   ]
  },
  {
@@ -21361,7 +21665,7 @@
   "prep": "em",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-rio-das-pedras.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "Rio das Pedras tem muito comércio e pouca terra à vista. O solo é mole, formado perto da lagoa, e as construções sabem disso. Para o jardim, a regra é a mesma: nada de peso exagerado, de preferência perto das paredes.",
    "Substrato leve, com casca e fibra, pesa bem menos que terra comum. Em vaso de plástico, uma horta inteira de laje fica mais leve que uma caixa d'água pequena."
@@ -21415,6 +21719,10 @@
    [
     "Orçamento por foto funciona?",
     "Para vaso e laje, quase sempre dá uma boa ideia. O valor final depende do acesso."
+   ],
+   [
+    "Terra de jardim pura serve no vaso?",
+    "Não é boa ideia. Ela compacta, pesa mais e segura água demais no fundo. Use no máximo uma parte em quatro."
    ]
   ],
   "titulo": "Jardineiro em Rio das Pedras, RJ | Casa e laje",
@@ -21427,6 +21735,32 @@
    "Anil",
    "Barra da Tijuca",
    "Barra Olímpica"
+  ],
+  "blocos": [
+   [
+    "Um rio que desce da Tijuca",
+    [
+     "O nome é o do rio que nasce na floresta e atravessa a comunidade até a lagoa. Quem hoje planta em laje precisa de terra que não pese. A boa notícia é que dá para preparar em casa uma mistura leve, mais barata que a pronta."
+    ]
+   ],
+   [
+    "Receita de terra leve",
+    [
+     "Duas partes de fibra de coco, uma de composto peneirado e uma de casca de arroz carbonizada ou perlita. Molhe a fibra antes, porque seca ela repele a água. Misture numa bacia, com máscara e luva. A mão deve sair úmida, sem pingar."
+    ]
+   ],
+   [
+    "O que muda no cuidado",
+    [
+     "Substrato leve tem pouco alimento próprio. Adube fraco a cada quinze dias. Em vaso pequeno, confira a umidade todo dia no verão. Uma vez por ano, renove um terço da mistura, que vai se desmanchando e afundando."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Rio das Pedras, RioOnWatch",
+    "https://rioonwatch.org/?p=30692"
+   ]
   ]
  },
  {
@@ -21435,7 +21769,7 @@
   "prep": "no",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-mendanha.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "O Mendanha é rural de verdade: aipim, banana, quiabo e feira de produtor. A serra atrás guarda mata e nascentes. Para quem tem sítio de descanso, o vizinho agricultor é a melhor fonte sobre a época de plantar.",
    "O sítio de descanso erra ao tentar ser jardim inteiro. Cuide de uma área em volta da casa, deixe o pomar com roçada simples e o resto com cobertura. O dinheiro da manutenção rende muito mais."
@@ -21494,6 +21828,10 @@
    [
     "Queimam o mato cortado?",
     "Não. O material vira cobertura ou composto."
+   ],
+   [
+    "Foto não resolve?",
+    "Ajuda bastante. Faça três: folha dos dois lados, flor de perto e planta inteira. A folha prensada completa quando a foto deixa dúvida."
    ]
   ],
   "titulo": "Jardineiro no Mendanha, Campo Grande, RJ | Sítio",
@@ -21506,6 +21844,32 @@
    "Bangu",
    "Senador Vasconcelos",
    "Senador Camará"
+  ],
+  "blocos": [
+   [
+    "Café em 1789 e um botânico famoso",
+    [
+     "Por volta de 1789, o padre Antônio Couto da Fonseca começou o plantio de café na Fazenda do Mendanha. Ali nasceu Francisco Freire Alemão, médico que largou a escola em 1853 para se dedicar só às plantas. Ele guardava folhas prensadas, e você também pode."
+    ]
+   ],
+   [
+    "Seu herbário de quintal",
+    [
+     "Colha um raminho com folha e, se houver, flor. Abra entre folhas de jornal e ponha peso em cima. Troque o jornal todo dia por uma semana. Depois cole em cartolina e anote nome, data, lugar e altura da planta."
+    ]
+   ],
+   [
+    "Para que isso serve",
+    [
+     "Com um ramo seco e bem anotado, fica fácil pedir ajuda para descobrir o nome de uma planta, comparar uma praga ou lembrar o que havia num canteiro antigo. É atividade ótima para criança em dia de chuva. Não colha nada dentro de parque."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Fazenda do Mendanha, Saiba História",
+    "https://saibahistoria.blogspot.com/2021/09/a-fazenda-do-mendanha-as-primeiras.html"
+   ]
   ]
  },
  {
@@ -21514,7 +21878,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-santa-margarida.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "Santa Margarida é loteamento de casa própria, erguida aos poucos. O campo de futebol fica a poucas quadras, e a bola cai no quintal. É natural que o jardim divida espaço com material de obra guardado para a próxima etapa.",
    "Não dá para esperar a casa ficar pronta para ter verde. Uma árvore plantada hoje, no lugar certo, faz sombra no ano em que o telhado da varanda chegar."
@@ -21568,6 +21932,10 @@
    [
     "Santa Margarida é Campo Grande ou Cosmos?",
     "Depende da rua. Mande a localização."
+   ],
+   [
+    "Margarida dá em vaso?",
+    "Dá, com quinze litros de terra e sol direto. Em lugar sombreado ela estica, tomba e quase não floresce."
    ]
   ],
   "titulo": "Jardineiro em Santa Margarida, RJ | Casa e quintal",
@@ -21580,6 +21948,32 @@
    "Inhoaíba",
    "Paciência",
    "Santa Cruz"
+  ],
+  "blocos": [
+   [
+    "Um barão e sua Margarida",
+    [
+     "O título de Barão de Santa Margarida foi dado em 1887 a Fernando Vidal Leite Ribeiro, casado com Margarida de Castro. Os primeiros documentos de venda de lotes daqui são de 1939. Com um nome assim, margarida no canteiro é quase obrigação."
+    ]
+   ],
+   [
+    "Margarida que aguenta calor",
+    [
+     "Escolha a de flor branca e miolo amarelo vendida como margarida de jardim, ou a margaridinha rasteira. Sol pleno, terra comum e rega ao entardecer só no pé. Trinta centímetros entre as mudas. Corte a flor velha e outra aparece em duas semanas."
+    ]
+   ],
+   [
+    "Renovar todo ano",
+    [
+     "A touceira abre no meio depois da segunda floração. Em abril, arranque, separe as pontas novas com raiz e replante no mesmo lugar, com composto. O miolo velho vai para a composteira. Assim um pacote de mudas vira canteiro inteiro."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História de Santa Margarida, Saiba História",
+    "https://saibahistoria.blogspot.com/2018/05/historiade-santa-margarida-um-grande.html"
+   ]
   ]
  },
  {
@@ -21588,7 +21982,7 @@
   "prep": "no",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-jardim-maravilha.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "O Jardim Maravilha é um dos maiores loteamentos da cidade, em área muito baixa, perto dos rios de Guaratiba. Morador antigo mede a chuva pela marca na parede. O jardim precisa saber disso antes de qualquer muda.",
    "Terreno que encharca aceita banana, inhame, helicônia e outras que gostam de pé molhado. Rosa e lavanda, só em vaso alto. Montes de terra ajudam a planta, mas não podem empurrar a água para o vizinho."
@@ -21642,6 +22036,10 @@
    [
     "Depois da enchente dá para salvar o jardim?",
     "Parte dele. Lave as folhas, retire a lama do pé e espere antes de adubar."
+   ],
+   [
+    "Biri seca o terreno?",
+    "Não seca. Ele usa bastante água, mas quem resolve encharcamento é a queda do terreno e a vala limpa."
    ]
   ],
   "titulo": "Jardineiro no Jardim Maravilha, Guaratiba, RJ",
@@ -21654,6 +22052,32 @@
    "Campo Grande",
    "Cosmos",
    "Inhoaíba"
+  ],
+  "blocos": [
+   [
+    "Um dique de 3,4 quilômetros",
+    [
+     "A obra contra enchentes prevê um dique ao longo do Rio Cabuçu-Piraquê e reservatórios abertos que vão formar um parque. A primeira fase, entregue em 2025, plantou 150 árvores. Enquanto o resto não fica pronto, planta que gosta de umidade é aliada."
+    ]
+   ],
+   [
+    "Biri, flor de brejo",
+    [
+     "O biri, ou cana-da-índia, tem folha larga e flor vermelha, laranja ou amarela. Vive em beira de vala e em quintal que demora a secar. Enterre o rizoma a dez centímetros, com sol. Em três meses já floresce e segura a margem com a raiz."
+    ]
+   ],
+   [
+    "Limpeza que vale o ano",
+    [
+     "Haste que já floriu não floresce de novo: corte rente e a próxima sobe. No fim do inverno, baixe a touceira toda a um palmo. Se a folha aparecer enrolada, há lagarta dentro. Desenrole, retire com a mão e pronto."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Dique do Jardim Maravilha, Diário do Rio",
+    "https://diariodorio.com/rio-de-janeiro/2026/11/05/pac-jardim-maravilha-tera-dique-contra-enchentes-em-projeto-de-rs-340-milhoes-que-vai-beneficiar-30-mil-moradores.html"
+   ]
   ]
  },
  {
@@ -21662,7 +22086,7 @@
   "prep": "na",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-praia-da-brisa.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Na Praia da Brisa, muitas casas nasceram para o fim de semana e hoje têm morador o ano inteiro. O lote é bom, com coqueiro, varanda e grama rala. A baía é calma, de lama e mangue, bem diferente do mar aberto.",
    "Casa fechada no meio da semana mostra o abandono pelo mato. Um corte por mês e um coqueiro limpo já dizem que alguém cuida dali."
@@ -21721,6 +22145,10 @@
    [
     "Vão até lá para uma visita só?",
     "Pode ser consultado. Serviços de vizinhos no mesmo dia ajudam."
+   ],
+   [
+    "Ele pode ser plantado perto do mangue?",
+    "No seu terreno, sim. Na faixa de mangue, que é protegida, não se planta nem se corta nada por conta própria."
    ]
   ],
   "titulo": "Jardineiro na Praia da Brisa, Guaratiba, RJ",
@@ -21733,6 +22161,32 @@
    "Santa Cruz",
    "Pedra de Guaratiba",
    "Paciência"
+  ],
+  "blocos": [
+   [
+    "Praia feita por gente",
+    [
+     "A Praia da Brisa é artificial, tem 1.700 metros e também é chamada de Praia do Aterro. Foi pensada para eventos e como refúgio para o mangue que cresce ali. Atrás dela, no quintal, cabe uma árvore que gosta de sal: o algodoeiro-da-praia."
+    ]
+   ],
+   [
+    "Algodoeiro-da-praia",
+    [
+     "A flor abre amarela de manhã e cai avermelhada no fim do dia. A copa arredondada faz sombra em poucos anos. Aceita areia, sal e solo úmido. Plante a quatro metros da casa, com tutor, e regue no primeiro verão."
+    ]
+   ],
+   [
+    "Uma copa só, bem formada",
+    [
+     "Sem condução ela vira moita. Escolha um tronco, tire os brotos laterais até um metro e oitenta e deixe a copa abrir em cima. Pode no inverno. O tapete de flores caídas é bonito, mas escorrega em piso liso: varra na entrada da casa."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Praia da Brisa, I Love Rio",
+    "https://www.iloverio.com/rio-de-janeiro-beaches-copacabana-ipanema-leblon-barra-guide/west-zone-praias-sepetiba-bay/rio-de-janeiro-beaches-global-list-zona-oeste-detail-praia-da-brisa-praia-do-aterro.htm"
+   ]
   ]
  },
  {
@@ -21741,7 +22195,7 @@
   "prep": "na",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-vila-mar-de-guaratiba.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "A Vila Mar fica junto da Estrada da Matriz, numa Guaratiba conhecida por produzir plantas ornamentais. Comprar muda perto de casa tem uma vantagem: ela já nasceu no mesmo calor e quase não sente a mudança.",
    "O solo da baixada pode ter sal em alguns pontos. A pista é simples: se nada além de capim fino cresce no canto, o problema é o chão. Troque a terra ou plante acima dele."
@@ -21795,6 +22249,10 @@
    [
     "A muda é incluída no preço?",
     "Você escolhe: comprar por conta própria ou incluir no orçamento."
+   ],
+   [
+    "Alpínia é o mesmo gengibre de comer?",
+    "Não. São da mesma família, mas esta é ornamental. O gengibre de cozinha tem outra aparência e flor discreta."
    ]
   ],
   "titulo": "Jardineiro na Vila Mar de Guaratiba, RJ | Casa",
@@ -21807,6 +22265,32 @@
    "Ilha de Guaratiba",
    "Santa Cruz",
    "Sepetiba"
+  ],
+  "blocos": [
+   [
+    "Terra que já foi dos guarás",
+    [
+     "Guaratiba guarda no nome os guarás, aves vermelhas que viviam na região. A reserva biológica, criada em 20 de novembro de 1974, protege cerca de 1.600 hectares de mangue e recebe aves migratórias. Para lembrar aquele vermelho no jardim, plante alpínia."
+    ]
+   ],
+   [
+    "Alpínia vermelha",
+    [
+     "Parente do gengibre, faz touceira de dois metros, com espigas vermelhas o ano quase todo. Quer meia-sombra ou sol da manhã, terra rica e água. Plante o rizoma raso, com um metro e meio livre em volta. É ótima para esconder muro de fundo."
+    ]
+   ],
+   [
+    "Corte que dura no vaso",
+    [
+     "Corte de manhã, com a haste longa, e mergulhe inteira em água por meia hora. No vaso, dura até duas semanas. Depois da colheita, elimine a haste na base, porque ela não floresce outra vez. A cada três anos, divida a touceira."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Reserva de Guaratiba, Wikipédia em inglês",
+    "https://en.wikipedia.org/wiki/Guaratiba_Biological_Reserve"
+   ]
   ]
  },
  {
@@ -21815,7 +22299,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-nova-sepetiba.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "Nova Sepetiba é um grande conjunto de casas, com avenidas de número no nome e pouca árvore de rua. O sol bate em cheio na parede da frente. Uma sombra bem colocada pode deixar a sala usável à tarde.",
    "A parede que mais esquenta é a que olha para o poente. Uma trepadeira em treliça, afastada um palmo, ou uma árvore pequena na frente dela seguram boa parte do calor."
@@ -21869,6 +22353,10 @@
    [
     "Quanto tempo até a sombra chegar?",
     "Trepadeira pode levar um ano. Árvore, alguns."
+   ],
+   [
+    "O que comeu as folhas da minha berinjela?",
+    "Furinhos redondos costumam ser de besouro pequeno. Cate de manhã cedo, quando ele está lento, e mantenha o mato longe do canteiro."
    ]
   ],
   "titulo": "Jardineiro em Nova Sepetiba, RJ | Casa e quintal",
@@ -21881,6 +22369,32 @@
    "Guaratiba",
    "Paciência",
    "Pedra de Guaratiba"
+  ],
+  "blocos": [
+   [
+    "Horta de 194 canteiros",
+    [
+     "Em 2 de novembro de 2025, Sepetiba ganhou uma horta com 194 canteiros de seis metros quadrados e previsão de seis toneladas por ano. Seis metros cabem em muito quintal daqui. Uma cultura que rende bastante com sol forte é a berinjela."
+    ]
+   ],
+   [
+    "Berinjela em seis metros",
+    [
+     "Cabem oito pés, a oitenta centímetros um do outro. Transplante a muda com quatro folhas, ponha estaca e cubra o chão com palha. Regue no pé, dia sim, dia não. A primeira colheita chega em uns três meses e segue por muito tempo."
+    ]
+   ],
+   [
+    "Colher com brilho",
+    [
+     "O ponto certo é a casca lisa e brilhante. Fosca, já passou, e a semente amarga. Corte com tesoura, porque o cabo tem espinho. Tire as folhas que encostam no chão e deixe três ou quatro galhos principais em cada planta."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Horta de Sepetiba, Diário do Rio",
+    "https://diariodorio.com/com-producao-estimada-em-6-toneladas-ano-de-alimentos-horta-de-sepetiba-e-inaugurada-pela-prefeitura/"
+   ]
   ]
  },
  {
@@ -21889,7 +22403,7 @@
   "prep": "no",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-parque-leopoldina.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "O Parque Leopoldina fica no lado de Bangu que olha para Padre Miguel, com o Morro do Murundu por perto. É região de calor forte. Ao meio-dia, a grama fecha a folha para se defender. Regar nessa hora é jogar água no asfalto.",
    "Horário vale mais que quantidade. Antes das sete, a água entra na terra. Depois das seis da tarde também, mas a folha dorme molhada e o fungo agradece."
@@ -21948,6 +22462,10 @@
    [
     "Atendem Bangu inteiro?",
     "Sim, mediante agenda. Informe rua e referência."
+   ],
+   [
+    "Posso deixar a tela o ano todo?",
+    "Pode, mas no inverno a planta agradece se você abrir. Com menos sol, a horta coberta estica e atrasa."
    ]
   ],
   "titulo": "Jardineiro no Parque Leopoldina, Bangu, RJ",
@@ -21960,6 +22478,32 @@
    "Realengo",
    "Senador Camará",
    "Jacarepaguá"
+  ],
+  "blocos": [
+   [
+    "Terra de tecido",
+    [
+     "A fábrica que fez Bangu crescer foi inaugurada em 8 de março de 1893, e uma rua chegou a se chamar Rua da Chita. No jardim desta região quente, também é um tecido que salva a colheita: a tela de sombreamento, conhecida como sombrite."
+    ]
+   ],
+   [
+    "Qual tela comprar",
+    [
+     "Trinta por cento serve para tomate e pimentão. Cinquenta, para alface, mudas e orquídeas. Oitenta é só para samambaia. A preta é barata, e a vermelha ou a prateada esquentam menos. Compre com um palmo de sobra em cada lado."
+    ]
+   ],
+   [
+    "Montar sem voar",
+    [
+     "Fixe em cabo de aço ou arame esticado, com presilha própria, e nunca com barbante em volta do fio da tela. Deixe a dois metros do chão, para o ar quente sair. Uma leve inclinação evita bolsa de água. Antes de temporal, recolha."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História de Bangu, Diário do Rio",
+    "https://diariodorio.com/histria-de-bangu/"
+   ]
   ]
  },
  {
@@ -22214,7 +22758,7 @@
   "prep": "no",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-vilar-carioca.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "No Vilar Carioca várias ruas têm número em vez de nome: Dez, Sessenta e Cinco, Setenta e Um. A identidade fica por conta do morador. A casa do pé de acerola, a casa das rosas, a do portão com maracujá.",
    "Escolha uma planta para ser a marca da sua. Ela merece o melhor lugar, a melhor terra e cuidado o ano todo. As outras fazem companhia."
@@ -22268,6 +22812,10 @@
    [
     "Como explico meu endereço?",
     "Mande a localização pelo WhatsApp e uma foto da frente."
+   ],
+   [
+    "Romã de semente dá fruta?",
+    "Dá, em uns três ou quatro anos, mas pode sair diferente da planta mãe. Muda de galho produz antes e repete o sabor."
    ]
   ],
   "titulo": "Jardineiro no Vilar Carioca, Inhoaíba, RJ",
@@ -22280,6 +22828,36 @@
    "Campo Grande",
    "Guaratiba",
    "Santa Cruz"
+  ],
+  "blocos": [
+   [
+    "Lotes de oito por quinze",
+    [
+     "O terreno foi loteado em 1964, em lotes de oito metros por quinze. As ruas só foram reconhecidas em 1981. Nessa medida, árvore grande não cabe com folga, mas uma romãzeira cabe, dá fruta e ainda enfeita a frente da casa."
+    ]
+   ],
+   [
+    "Romã de quintal pequeno",
+    [
+     "Fica com dois ou três metros, aceita vaso de sessenta litros e ama sol forte. A flor laranja aparece em ondas ao longo do ano. Depois de enraizada, aguenta seca. O fruto pronto fica com som metálico quando se bate com o dedo."
+    ]
+   ],
+   [
+    "Romã que racha no pé",
+    [
+     "Acontece quando a terra seca muito e depois recebe chuva de uma vez. Mantenha a rega regular do meio do crescimento em diante e cubra o chão com palha. Limpe os brotos que saem da base e abra o centro da planta no inverno."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "A história do Vilar Carioca, Clínica da Família",
+    "http://smsdc-psf-vcarioca.blogspot.com/p/a-historia-do-bairro-vilar-carioca-um.html"
+   ],
+   [
+    "Vilar Carioca, Lugares Zona Oeste",
+    "https://riodecoracaotour.com.br/vilar-carioca-inhoaiba-rj/"
+   ]
   ]
  },
  {
@@ -22408,7 +22986,7 @@
   "prep": "no",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-silvestre.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "O Silvestre é o trecho mais alto e verde de Santa Teresa, por onde passa o trem do Corcovado e corre o começo do Rio Carioca. Há casarões com escada de pedra, tanque e jardim em patamares, às vezes esquecido há anos.",
    "Recuperar jardim antigo começa por descobrir, não por plantar. Embaixo do mato pode haver canteiro de pedra, caminho e uma camélia velha. Limpa-se devagar, de cima para baixo, e só então se decide."
@@ -22467,6 +23045,10 @@
    [
     "É preciso carro alto para chegar?",
     "Nem sempre, mas as ruas são estreitas. Informe onde parar."
+   ],
+   [
+    "Hortênsia faz mal a animal?",
+    "Faz, se comida. Folha e botão são tóxicos para cão e gato. Plante atrás de uma mureta ou escolha outra espécie se o bicho rói planta."
    ]
   ],
   "titulo": "Jardineiro no Silvestre, Santa Teresa, RJ | Casa",
@@ -22479,6 +23061,32 @@
    "Rio Comprido",
    "Humaitá",
    "Alto da Boa Vista"
+  ],
+  "blocos": [
+   [
+    "O bonde voltou",
+    [
+     "Em junho de 2026, depois de mais de vinte anos parado, o Ramal Silvestre voltou a receber os bondes de Santa Teresa. O ar mais fresco daqui de cima permite uma planta que sofre no resto da cidade: a hortênsia, clássica junto de escada de pedra."
+    ]
+   ],
+   [
+    "Hortênsia na meia-encosta",
+    [
+     "Sol da manhã, sombra à tarde, terra rica e sempre úmida. Folha caída às duas horas é defesa contra o calor. Se não levantar à noite, falta água. Plante em grupo de três, a um metro uma da outra, com cobertura de folhas no pé."
+    ]
+   ],
+   [
+    "Azul ou rosa?",
+    [
+     "A cor depende do chão. Terra ácida puxa para o azul, e terra com calcário, para o rosa. A mudança leva meses e não funciona na variedade branca. Pode logo depois da flor, acima do segundo par de folhas. Podar no inverno tira os botões do ano."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Ramal Silvestre, Diário do Rio",
+    "https://diariodorio.com/apos-20-anos-parados-bondes-do-ramal-silvestre-voltam-a-circular-em-santa-teresa/"
+   ]
   ]
  }
 ]
