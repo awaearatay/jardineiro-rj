@@ -186,7 +186,7 @@ F reparos|Portãozinho, treliça e cerca de madeira na frente da casa sentem a u
 Q Podam planta que passa para a calçada?|A parte plantada no seu terreno, sim, mediante avaliação. Árvore da rua é com a Prefeitura.
 Q É difícil estacionar. Isso atrapalha?|Pode atrapalhar a retirada das aparas. Avise onde é possível parar e em que horário.
 Q Qual flor vai bem com sol só depois das dez?|Várias de meia-sombra. Diga quantas horas o canteiro recebe e a cor que você imagina.
-# Humaitá|Humaitá|no|Zona Sul|vasos
+# Humaitá|Humaitá|no|Zona Sul|
 T Jardineiro no Humaitá, RJ | Prédio, casa e varanda
 D Jardineiro no Humaitá para prédio, casa de vila e varanda com sombra do morro: folhagens, poda e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, vilas e varandas do Humaitá.
@@ -207,7 +207,7 @@ F limpeza|Rua no pé do morro recebe folha e galho depois do temporal. Limpeza r
 Q Que planta fica bonita sem sol direto?|Folhagens de interior, em geral. A foto da varanda ao meio-dia mostra a luz e ajuda a escolher.
 Q Minhas plantas têm mosquitinho. O que é?|Costuma aparecer em terra sempre molhada. Deixe secar a superfície entre as regas e tire folhas caídas do vaso.
 Q Vão a apartamento para replantar vasos?|Pode pedir. Conte os vasos, o tamanho do maior e se há tanque ou área que possa sujar.
-# Cosme Velho|Cosme Velho|no|Zona Sul|limpeza
+# Cosme Velho|Cosme Velho|no|Zona Sul|
 T Jardineiro no Cosme Velho, RJ | Casas em ladeira
 D Jardineiro no Cosme Velho para casa em ladeira, quintal com piscina e prédio perto da mata: poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas em ladeira e quintais sombreados do Cosme Velho.
@@ -227,7 +227,7 @@ F plantio|Canteiro de sombra úmida aceita planta de folha larga. Drenagem no fu
 Q Como levam o material em escadaria?|Depende dos degraus. Mande um vídeo curto do acesso para prever tempo e quantidade de sacos.
 Q Horta funciona no Cosme Velho?|Com quatro horas de sol, folhas e temperos têm chance. Escolha o ponto mais aberto do quintal.
 Q Esta página vale também para Laranjeiras?|Laranjeiras tem página própria. São vizinhos, mas com ruas e moradias diferentes.
-# Vila Isabel|Vila Isabel|em|Zona Norte|cerca
+# Vila Isabel|Vila Isabel|em|Zona Norte|
 T Jardineiro em Vila Isabel, RJ | Casa, vila e prédio
 D Jardineiro em Vila Isabel para casa de vila, sobrado, prédio e quintal: poda, vasos, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, vilas e prédios do bairro de Noel.
@@ -248,7 +248,7 @@ F limpeza|Quintal de sobrado junta vaso quebrado e planta seca. Separe o que tem
 Q Recuperam canteiro abandonado?|Pode mandar foto. O primeiro passo é ver o que ainda está vivo, porque roseira velha às vezes rebrota.
 Q Atendem vila com portão fechado?|Sim, mediante consulta. Diga quem abre e onde é possível deixar as ferramentas.
 Q Tempero pega bem em Vila Isabel?|Com sol de manhã e vaso que escoa, sim. Hortelã fica melhor sozinha, porque se espalha.
-# Andaraí|Andaraí|no|Zona Norte|vasos
+# Andaraí|Andaraí|no|Zona Norte|
 T Jardineiro no Andaraí, RJ | Prédio, casa e quintal
 D Jardineiro no Andaraí para prédio com playground, casa e varanda: poda, canteiro, vasos e limpeza de quintal. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, casas e varandas do Andaraí, entre a Tijuca, o Grajaú e Vila Isabel.
@@ -269,7 +269,7 @@ F plantio|Troque a planta tóxica do playground por folhagem segura antes de pen
 Q Como sei se uma planta do prédio é tóxica?|Mande foto da folha e da planta inteira. Na dúvida, isole o canteiro e confirme a espécie antes.
 Q Atendem a parte alta do Andaraí?|Mande a rua e uma foto do acesso para confirmar.
 Q Fazem poda de árvore do condomínio?|Árvore pode precisar de autorização da Prefeitura. Arbusto e cerca viva podem ser avaliados por foto.
-# Méier|Méier|no|Zona Norte|manutencao
+# Méier|Méier|no|Zona Norte|
 T Jardineiro no Méier, RJ | Casa, vila e prédio
 D Jardineiro no Méier para casa com quintal, vila e prédio: poda, vasos, grama e limpeza de jardim. Peça orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do Méier.
@@ -289,7 +289,7 @@ F vasos|Azulejo claro reflete luz e ajuda planta de varanda coberta. Aproveite e
 Q Minha jabuticabeira não dá fruta. É poda?|Pode ser água, idade ou adubo. Poda pesada costuma atrasar. Mande foto e conte há quanto tempo ela está ali.
 Q Cuidam de jardineira de fachada?|Se o acesso for seguro, pelo chão ou por dentro, pode consultar. Trabalho em altura externa é outro serviço.
 Q Atendem Todos os Santos e Cachambi também?|São vizinhos. Mande o endereço para confirmar.
-# Cachambi|Cachambi|no|Zona Norte|grama
+# Cachambi|Cachambi|no|Zona Norte|
 T Jardineiro no Cachambi, RJ | Condomínio e casa
 D Jardineiro no Cachambi para condomínio com área de lazer, casa e varanda: grama, cerca viva e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para condomínios com lazer, casas e varandas do Cachambi.
@@ -310,7 +310,7 @@ F reparos|Deck molhado e seco várias vezes por dia empena. Revise antes da temp
 Q O cloro mata a grama?|Respingo frequente prejudica. Drenar a água para outro ponto e lavar a área com água limpa ajuda.
 Q Atendem em dia de semana, por causa do lazer cheio?|Pode ser combinado conforme a agenda. Informe os dias de menor movimento.
 Q Cuidam também das casas do bairro?|Sim, mediante consulta. O orçamento de casa costuma ser mais simples, com duas ou três fotos.
-# Vila da Penha|Vila da Penha|na|Zona Norte|plantio
+# Vila da Penha|Vila da Penha|na|Zona Norte|
 T Jardineiro na Vila da Penha, RJ | Casa e quintal
 D Jardineiro na Vila da Penha para casa, quintal pequeno, terraço e prédio: vasos, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas com quintal pequeno e terraço na Vila da Penha.
@@ -330,7 +330,7 @@ F limpeza|Terraço com ralo entupido por folha vira goteira na sala. Limpe antes
 Q Horta no terraço dá certo?|Dá, com vaso fundo, tela nas horas mais quentes e rega diária. Comece por cebolinha, manjericão e pimenta.
 Q O peso dos vasos no terraço preocupa?|Preocupa se forem muitos e juntos. Distribua perto das paredes e consulte um profissional de obra na dúvida.
 Q Atendem Vista Alegre e Vila Kosmos?|São bairros vizinhos. Mande a rua para confirmar o atendimento.
-# Moneró|Moneró|no|Zona Norte · Ilha do Governador|grama
+# Moneró|Moneró|no|Zona Norte · Ilha do Governador|
 T Jardineiro no Moneró, Ilha do Governador, RJ
 D Jardineiro no Moneró, na Ilha do Governador, para casa com piscina, jardim de frente e quintal: grama e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas do Moneró, um dos menores bairros da Ilha do Governador.
@@ -349,7 +349,7 @@ F reparos|Dobradiça e parafuso de portão de jardim perto da baía duram menos.
 Q As folhas estão com manchas. É a umidade?|Pode ser fungo, comum em lugar abafado. Mande foto da frente e do verso da folha.
 Q Juntam o serviço com vizinhos do Moneró?|Pode pedir. Como o bairro é pequeno, duas ou três casas no mesmo dia são fáceis de combinar.
 Q Fazem jardim novo em volta da piscina?|Pode pedir avaliação para plantio e grama. A parte de piso e piscina é de outro profissional.
-# Portuguesa|Portuguesa|na|Zona Norte · Ilha do Governador|limpeza
+# Portuguesa|Portuguesa|na|Zona Norte · Ilha do Governador|
 T Jardineiro na Portuguesa, Ilha do Governador, RJ
 D Jardineiro na Portuguesa, na Ilha do Governador, para casa, vila e condomínio: limpeza, grama, poda e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e condomínios da Portuguesa, na Ilha do Governador.

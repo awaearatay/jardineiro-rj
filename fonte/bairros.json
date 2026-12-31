@@ -2881,7 +2881,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-barra-olimpica.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "A Barra Olímpica é bairro de condomínio grande: poucas construções, muita área comum e dezenas de piscinas. Em prédio recente o jardim também é novo. A muda pequena que parecia certa na entrega cresce, e uma passa a cobrir a outra.",
    "O chão é plano e perto da Lagoa de Jacarepaguá, com sol direto entre as torres e corredor de vento. A rega precisa de regulagem por estação, e o gramado sofre onde a obra compactou a terra."
@@ -2950,6 +2950,10 @@
    [
     "Consertam irrigação automática?",
     "Pequenos reparos em irrigação de jardim podem ser avaliados. Mande foto do quadro, do bico e do vazamento."
+   ],
+   [
+    "Dá para trocar plantas do projeto original do condomínio?",
+    "Em geral sim, com aprovação da assembleia ou do conselho. Guarde o projeto antigo, porque ele mostra onde passam canos e cabos."
    ]
   ],
   "titulo": "Jardineiro na Barra Olímpica, RJ | Condomínios",
@@ -2962,6 +2966,36 @@
    "Camorim",
    "Gardênia Azul",
    "Curicica"
+  ],
+  "blocos": [
+   [
+    "Um bairro que nasceu em 2024",
+    [
+     "O decreto que oficializou a Barra Olímpica saiu em maio de 2024, com pedaços da Barra da Tijuca, do Camorim e de Jacarepaguá. É o 166º bairro da cidade. Muita conta, cadastro e entrega ainda usam o nome antigo, então mande a localização junto com o pedido."
+    ]
+   ],
+   [
+    "O parque que virou quintal coletivo",
+    [
+     "O Parque Rita Lee abriu em maio de 2024, com 136 mil metros quadrados e 1.100 árvores. Árvore plantada em série ensina muito: volte na mesma alameda em janeiro e em julho e veja quais firmaram e quais ficaram ralas. As que foram bem ali têm boa chance no jardim do seu condomínio, a poucos metros."
+    ]
+   ],
+   [
+    "Garantia do jardim entregue pela obra",
+    [
+     "Ao receber o prédio, peça à construtora a lista das espécies, o projeto de irrigação e o prazo de garantia das mudas. Faça fotos no primeiro mês. Palmeira que amarela inteira, de baixo para cima, ou gramado que afunda em faixa costumam ser defeito de plantio, e não falta de cuidado do síndico."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Novo bairro, Diário do Rio",
+    "https://diariodorio.com/rio-ganha-novo-bairro-a-barra-olimpica/"
+   ],
+   [
+    "Parque Rita Lee, Nova Brasil",
+    "https://novabrasilfm.com.br/notas-musicais/parque-rita-lee-e-inaugurado-na-barra-da-tijuca-no-rio"
+   ]
   ]
  },
  {
@@ -5297,7 +5331,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-humaita.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "O Humaitá tem um quilômetro quadrado, e 40% dele é mata. Rua sem saída termina na encosta. Isso dá um clima fresco e um problema prático: pouca luz direta em muita janela e varanda.",
    "Em vez de lutar por flor, aposte em folha. Verde-claro, verde-escuro e folha rajada criam contraste sem sol pleno. Se o prédio tem pátio, uma única espécie alta no centro organiza o resto."
@@ -5371,6 +5405,10 @@
    [
     "Vão a apartamento para replantar vasos?",
     "Pode pedir. Conte os vasos, o tamanho do maior e se há tanque ou área que possa sujar."
+   ],
+   [
+    "Dá para plantar na calçada em frente ao prédio?",
+    "A calçada segue regra da Prefeitura. Consulte antes. No canteiro interno a decisão é do condomínio."
    ]
   ],
   "titulo": "Jardineiro no Humaitá, RJ | Prédio, casa e varanda",
@@ -5383,6 +5421,36 @@
    "Alto da Boa Vista",
    "Santa Teresa",
    "Jardim Botânico"
+  ],
+  "blocos": [
+   [
+    "As palmeiras que sobraram da chácara",
+    [
+     "O Largo dos Leões foi aberto em 1826 em terras da chácara de Joaquim Marques Batista Leão. Segundo o historiador Milton Teixeira, as palmeiras de lá vêm desse tempo. Casa some, planta fica. Antes de derrubar uma árvore velha do terreno, descubra a idade dela."
+    ]
+   ],
+   [
+    "Tempero fresco sem depender de sol forte",
+    [
+     "A Cobal do Humaitá, aberta em 1971, vende o maço pronto. Para ter em casa num bairro de tanta sombra, fique com os que aceitam luz fraca: hortelã, salsa, cebolinha e capuchinha. Manjericão e alecrim esticam e perdem cheiro longe da janela. Compre o maço de hortelã, ponha três galhos na água e plante quando sair raiz."
+    ]
+   ],
+   [
+    "Pátio fresco: do piso ao limo",
+    [
+     "Encosta por perto e pouca luz deixam o chão verde e escorregadio. Escova, água e sabão neutro resolvem. Cloro corre para o canteiro e queima raiz. Se o limo volta em uma semana, o caso é goteira ou caimento, não sujeira."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Largo dos Leões, Diário do Rio",
+    "https://diariodorio.com/historia-do-largo-dos-leoes/"
+   ],
+   [
+    "Cobal do Humaitá, Diário do Rio",
+    "https://diariodorio.com/historia-da-cobal-do-humaita/"
+   ]
   ]
  },
  {
@@ -5391,7 +5459,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-cosme-velho.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "O Cosme Velho é pequeno e estreito, espremido no vale do Rio Carioca. Das cerca de mil construções, muitas são casas, e o mapa mostra umas sessenta piscinas. O quintal em geral sobe a encosta, com muro de pedra e árvore antiga.",
    "Vale úmido significa samambaia nascendo sozinha na parede. Algumas são bem-vindas, outras forçam a junta da pedra. A limpeza aqui é escolher o que fica, sem raspar tudo."
@@ -5460,6 +5528,10 @@
    [
     "Esta página vale também para Laranjeiras?",
     "Laranjeiras tem página própria. São vizinhos, mas com ruas e moradias diferentes."
+   ],
+   [
+    "Boldo e capim-limão pegam na sombra?",
+    "O boldo aceita meia-sombra. O capim-limão quer mais sol e fica fraco no fundo do vale. Ponha esse no ponto mais claro do terreno."
    ]
   ],
   "titulo": "Jardineiro no Cosme Velho, RJ | Casas em ladeira",
@@ -5469,6 +5541,36 @@
   "vizinhos": [
    "Santa Teresa",
    "Laranjeiras"
+  ],
+  "blocos": [
+   [
+    "O lugar onde o Rio Carioca aparece",
+    [
+     "O bairro leva o nome do comerciante Cosme Velho Pereira. No Largo do Boticário, o Rio Carioca corre à vista, coisa rara na cidade, já que quase todo o resto passa por baixo da rua. O boticário do nome era Joaquim Luís da Silva Souto, que se mudou para cá por volta de 1831."
+    ]
+   ],
+   [
+    "Uma botica no quintal",
+    [
+     "A ideia combina com o lugar: um canteiro de ervas para chá e cozinha. Em vale úmido vão bem erva-cidreira, hortelã, boldo e capim-limão, desde que a terra escoe. Plante a hortelã em vaso, porque ela invade tudo. Use só planta que você sabe identificar, e pergunte ao médico antes de tomar chá junto com remédio."
+    ]
+   ],
+   [
+    "Casa com material de outra casa",
+    [
+     "Parte das casas do largo foi refeita com peças coloniais salvas de demolição. No jardim dá para seguir a mesma linha: cantaria como degrau, gradil antigo como treliça, telha capa-canal na borda do canteiro. Em ambiente úmido, trate o ferro contra ferrugem antes de plantar em volta."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Largo do Boticário, Wikipedia",
+    "https://en.wikipedia.org/wiki/Largo_do_Botic%C3%A1rio"
+   ],
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -5477,7 +5579,7 @@
   "prep": "em",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-vila-isabel.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "Vila Isabel tem calçada com partitura de samba no Boulevard 28 de Setembro e muita vila de casas atrás do comércio. O quintal costuma ser pequeno, cimentado em parte, com um canteiro que já foi de avó. Recuperar esse canteiro custa pouco e muda a casa.",
    "Quase não há mata no bairro, só no alto do Morro do Pau da Bandeira. Rua larga e prédio baixo deixam o sol entrar, então dá para ter flor, tempero e trepadeira na grade."
@@ -5551,6 +5653,10 @@
    [
     "Tempero pega bem em Vila Isabel?",
     "Com sol de manhã e vaso que escoa, sim. Hortelã fica melhor sozinha, porque se espalha."
+   ],
+   [
+    "Tem lagarta na minha planta. Preciso matar?",
+    "Nem sempre. Muitas viram borboleta. Se são poucas, mude de folha com um galho. Não toque nas peludas, que podem queimar a pele."
    ]
   ],
   "titulo": "Jardineiro em Vila Isabel, RJ | Casa, vila e prédio",
@@ -5563,6 +5669,36 @@
    "Grajaú",
    "Tijuca",
    "São Francisco Xavier"
+  ],
+  "blocos": [
+   [
+    "O primeiro zoológico do Brasil era aqui",
+    [
+     "Em 1872 o Barão de Drummond comprou a antiga Fazenda do Macaco e batizou o loteamento em homenagem à Princesa Isabel. Em janeiro de 1888 abriu no bairro o primeiro jardim zoológico do país, que fechou em 1949. O terreno hoje é o Parque Recanto do Trovador."
+    ]
+   ],
+   [
+    "Bicho no quintal da cidade",
+    [
+     "Sem zoológico, a fauna que sobrou é pequena e trabalha de graça. Lagartixa come mosquito, joaninha come pulgão, sapo dá conta de lesma. Inseticida em spray mata os três. Para pulgão, use água com um pouco de sabão neutro, no fim da tarde, e repita em uma semana."
+    ]
+   ],
+   [
+    "Planta de vila: a que cabe na porta",
+    [
+     "Casa de vila tem um metro de entrada, às vezes menos. Funciona um vaso alto e estreito de cada lado, uma samambaia pendurada acima da cabeça e nada no meio. Combine com os vizinhos um só modelo de vaso. A vila inteira muda de cara gastando pouco."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Zoológico de Vila Isabel, Diário do Rio",
+    "https://diariodorio.com/historia-do-jardim-zoologico-de-vila-isabel-o-primeiro-do-brasil-2/index.html"
+   ],
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -5571,7 +5707,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-andarai.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "O Andaraí se estica do pé do morro até a Rua Maxwell. Embaixo há prédio com playground e canteiro. Subindo, há casa em rua inclinada, com árvore grande no quintal. Vários rios descem por ali, como o Joana e o Andaraí, quase sempre escondidos sob as ruas.",
    "Playground pede planta sem espinho, sem fruto que mancha e sem seiva que irrita. É uma lista curta e vale conferir o que já está plantado antes de acrescentar mais."
@@ -5645,6 +5781,10 @@
    [
     "Fazem poda de árvore do condomínio?",
     "Árvore pode precisar de autorização da Prefeitura. Arbusto e cerca viva podem ser avaliados por foto."
+   ],
+   [
+    "Morcego no quintal é perigoso?",
+    "Ele não ataca, mas pode transmitir raiva se mordido ou manuseado. Se alguém tiver contato, lave com água e sabão e procure um posto de saúde na hora."
    ]
   ],
   "titulo": "Jardineiro no Andaraí, RJ | Prédio, casa e quintal",
@@ -5655,6 +5795,32 @@
    "Tijuca",
    "Grajaú",
    "Vila Isabel"
+  ],
+  "blocos": [
+   [
+    "Rio Grande dos Morcegos",
+    [
+     "É o que o nome significaria, pela expressão indígena \"Andirá-y Açu\". O rio quase não se vê mais, mas os morcegos continuam, e quem tem árvore de fruta no quintal sabe. A maioria come fruta e néctar e ajuda a espalhar semente. Não toque em morcego caído no chão: isole o lugar e ligue para o 1746."
+    ]
+   ],
+   [
+    "Conviver com quem chega à noite",
+    [
+     "Morcego de fruta suja parede e carro. Colha a manga e o sapoti antes de amadurecer no pé, recolha o que cair e evite figueira perto da garagem. Luz forte no quintal a noite toda atrapalha mais as plantas e os vizinhos do que afasta visita."
+    ]
+   ],
+   [
+    "Jardim que cheira depois do pôr do sol",
+    [
+     "Quem chega do trabalho à noite aproveita pouco a flor do dia. Dama-da-noite, jasmim e gardênia soltam perfume no escuro. Ponha a dama-da-noite longe da janela do quarto, porque o cheiro é forte. Gardênia em vaso pede terra ácida e sol da manhã."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -5663,7 +5829,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-meier.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O Méier é denso: quase 40% do chão está coberto por construção, e não há mata no bairro. Por isso um quintal de verdade virou artigo raro. Quem tem sente a diferença de temperatura quando mantém a sombra e a terra viva.",
    "Atrás do movimento da Rua Dias da Cruz há rua calma com casa antiga, varanda de azulejo e jabuticabeira. Nos prédios, o verde fica no playground e na jardineira da frente, muitas vezes esquecida desde a inauguração."
@@ -5732,6 +5898,10 @@
    [
     "Atendem Todos os Santos e Cachambi também?",
     "São vizinhos. Mande o endereço para confirmar."
+   ],
+   [
+    "Cal no tronco protege contra formiga?",
+    "Não resolve. Formiga cortadeira passa por cima. Procure o olheiro e trate ali, ou proteja mudas novas com um cone de plástico em volta do caule."
    ]
   ],
   "titulo": "Jardineiro no Méier, RJ | Casa, vila e prédio",
@@ -5744,6 +5914,36 @@
    "Engenho de Dentro",
    "Cachambi",
    "Engenho Novo"
+  ],
+  "blocos": [
+   [
+    "Um jardim público de 1919",
+    [
+     "O Jardim do Méier foi aberto em 24 de maio de 1919, em terra de antiga chácara. São 13 mil metros quadrados, com coreto, lago e traçado geométrico de gosto francês. Voltou reformado em outubro de 2021. O nome do bairro é a forma abrasileirada de Meyer, família dona das terras."
+    ]
+   ],
+   [
+    "Traçado geométrico num playground",
+    [
+     "O segredo do desenho daquela época é simples: um eixo, dois lados iguais e um ponto no centro. No recuo do prédio, marque uma linha da portaria ao portão, repita o mesmo arbusto dos dois lados e ponha no meio um vaso grande. Fica arrumado mesmo com três espécies."
+    ]
+   ],
+   [
+    "Copa antes de tudo",
+    [
+     "Num bairro sem mata, árvore adulta é patrimônio. Não corte raiz para refazer piso, não pinte o tronco de cal e não amarre luz com arame. O fio aperta a casca e o galho morre anos depois, quando ninguém lembra o motivo."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Jardim do Méier, Diário do Rio",
+    "https://diariodorio.com/jardim-do-meier-traduz-expansao-dos-suburbios-e-se-torna-simbolo-da-memoria-local/"
+   ],
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -5752,7 +5952,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-cachambi.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "No Cachambi, condomínio de várias torres divide a quadra com casa antiga de muro baixo. O mapa aberto mostra mais de trinta piscinas. Em volta delas o gramado é pisado, leva cloro e recebe sombra das torres. É normal que falhe nos mesmos lugares.",
    "Não há mata no bairro, e o calor do asfalto sobe à tarde. O jardim do condomínio acaba sendo o lugar fresco de todo mundo. Sombra bem distribuída vale mais que flor na entrada."
@@ -5826,6 +6026,10 @@
    [
     "Cuidam também das casas do bairro?",
     "Sim, mediante consulta. O orçamento de casa costuma ser mais simples, com duas ou três fotos."
+   ],
+   [
+    "Capim ornamental dá alergia?",
+    "Pode incomodar quem é sensível a pólen, na época do pendão. Corte os pendões assim que surgirem ou escolha folhagem perto das janelas."
    ]
   ],
   "titulo": "Jardineiro no Cachambi, RJ | Condomínio e casa",
@@ -5838,6 +6042,33 @@
    "Méier",
    "Todos os Santos",
    "Jacarezinho"
+  ],
+  "blocos": [
+   [
+    "Feixe de capim",
+    [
+     "Cachambi viria de palavra indígena para laço ou feixe de capim, lembrança dos capinzais que alimentavam os animais da região. O capim foi embora, mas voltou à moda com outro nome: gramínea ornamental."
+    ]
+   ],
+   [
+    "Capim que enfeita",
+    [
+     "Capim-do-texas, barba-de-bode e capim-chorão formam moita macia, balançam com o vento e aceitam sol forte. Plante a uns 60 centímetros um do outro, junto da piscina ou do muro. Uma vez por ano, no fim do inverno, corte tudo a um palmo do chão. Ele rebrota limpo.",
+     "Só não solte perto de terreno baldio. Prefira as variedades que não espalham semente, e pergunte isso no viveiro."
+    ]
+   ],
+   [
+    "Clube, torre e festa: calendário do jardim",
+    [
+     "Área de lazer cheia tem estação. Faça replantio e adubo entre abril e agosto, quando a piscina esvazia. De novembro a março, só manutenção leve e em dia de semana. Marque a adubação de grama dois dias antes de regar bem, com aviso na portaria para ninguém pisar descalço."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -5846,7 +6077,7 @@
   "prep": "na",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-vila-da-penha.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "A Vila da Penha é compacta e bem ocupada: 39% do bairro é telhado. A casa costuma ser boa e o quintal, curto. Muita família levou o verde para o terraço, com vaso, churrasqueira e varal dividindo o espaço.",
    "Sem mata por perto, cada árvore e cada canteiro fazem diferença na rua. Se você tem um pedaço de terra na frente, vale mais uma planta que faça sombra no portão que cinco enfeites."
@@ -5915,6 +6146,10 @@
    [
     "Atendem Vista Alegre e Vila Kosmos?",
     "São bairros vizinhos. Mande a rua para confirmar o atendimento."
+   ],
+   [
+    "Rosa-do-deserto não floresce. Por quê?",
+    "Quase sempre falta sol ou sobra água. Deixe a terra secar por completo, ponha no ponto mais claro e adube no começo da primavera. A seiva é tóxica, então mantenha longe de criança e animal."
    ]
   ],
   "titulo": "Jardineiro na Vila da Penha, RJ | Casa e quintal",
@@ -5927,6 +6162,32 @@
    "Penha Circular",
    "Vila Kosmos",
    "Vicente de Carvalho"
+  ],
+  "blocos": [
+   [
+    "Um bairro traçado entre 1927 e 1930",
+    [
+     "O loteamento foi projetado nesses anos pela Empresa Industrial de Melhoramentos do Brasil. Quase cem anos depois, muita casa já subiu um ou dois andares, e o jardim foi junto com ela, para a laje."
+    ]
+   ],
+   [
+    "Laje quente: chão, sombra e vento",
+    [
+     "Antes da planta, cuide do piso. Um estrado de madeira ou placa de borracha separa o vaso do cimento quente. Sombrite resolve o meio do dia. Contra o vento, tela ou bambu trançado preso na mureta, nunca solto."
+    ]
+   ],
+   [
+    "Quatro que aguentam terraço",
+    [
+     "Primavera em vaso fundo, com treliça. Rosa-do-deserto, que gosta de calor e pouca água. Pimenteira, que decora e vai para a cozinha. E vinca, que floresce o ano inteiro. Todas pedem sol direto. Se seu terraço é coberto, a lista muda para jiboia e zamioculca."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -5935,7 +6196,7 @@
   "prep": "no",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-monero.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "O Moneró tem só meio quilômetro quadrado e perto de mil construções, com casas de bom tamanho e quase trinta piscinas no mapa. É bairro onde vizinho conhece vizinho, e o jardim da frente ainda conta.",
    "A Baía de Guanabara fica ali ao lado. A brisa ajuda no calor, mas traz umidade que mancha folha e enferruja ferragem. Espaço entre as plantas, para o ar passar, evita boa parte dos fungos."
@@ -5999,6 +6260,10 @@
    [
     "Fazem jardim novo em volta da piscina?",
     "Pode pedir avaliação para plantio e grama. A parte de piso e piscina é de outro profissional."
+   ],
+   [
+    "Cerca de pitanga suja a calçada?",
+    "Suja um pouco na época da fruta. Do lado da rua, pode antes de frutificar. Do lado de dentro, deixe carregar."
    ]
   ],
   "titulo": "Jardineiro no Moneró, Ilha do Governador, RJ",
@@ -6009,6 +6274,32 @@
    "Tauá",
    "Portuguesa",
    "Jardim Carioca"
+  ],
+  "blocos": [
+   [
+    "Jardim Ipitangas virou Moneró",
+    [
+     "Até 1956 o lugar se chamava Jardim Ipitangas. As placas do loteamento traziam o nome de Eloy e Helio Moneró, da construtora, e o povo adotou o sobrenome. O nome antigo já dava uma dica de planta."
+    ]
+   ],
+   [
+    "Trazer a pitanga de volta",
+    [
+     "Uma cerca de pitangueiras com um metro entre as mudas fecha em dois a três anos. A folha nova nasce avermelhada, tem cheiro bom quando amassada, e a fruta atrai sabiá. Apare duas vezes por ano. Se quiser colher, deixe um trecho sem poda antes da primavera."
+    ]
+   ],
+   [
+    "Casa ao lado da baía: ferragem e madeira",
+    [
+     "Troque parafuso comum por inox ou galvanizado, passe óleo em dobradiça a cada três meses e levante a madeira do chão com calço. Deck apodrece por baixo, onde ninguém olha. Uma vez por ano, solte uma tábua e confira a estrutura."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -6017,7 +6308,7 @@
   "prep": "na",
   "regiao": "Zona Norte · Ilha do Governador",
   "arquivo": "jardineiro-portuguesa.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "A Portuguesa mistura condomínio com área comum e rua de casas próximas umas das outras. Pelo mapa, são sete praças em pouco mais de um quilômetro quadrado. A sombra que falta no quintal pequeno muitas vezes está na esquina.",
    "Dentro do lote, o corredor lateral é o ponto crítico: estreito, úmido e esquecido. Brita com manta por baixo ou um canteiro de sombra substitui o mato que volta todo mês."
@@ -6086,6 +6377,10 @@
    [
     "Atendem outros bairros da Ilha?",
     "Sim, mediante consulta. Há páginas do Moneró e do Jardim Guanabara, e o WhatsApp é o mesmo."
+   ],
+   [
+    "Quanto tempo esperar para pisar na grama nova?",
+    "Umas três a quatro semanas. Puxe uma ponta da placa de leve. Se ela não solta, já enraizou."
    ]
   ],
   "titulo": "Jardineiro na Portuguesa, Ilha do Governador, RJ",
@@ -6097,6 +6392,32 @@
    "Jardim Guanabara",
    "Moneró",
    "Jardim Carioca"
+  ],
+  "blocos": [
+   [
+    "Do jóquei ao clube",
+    [
+     "Aqui houve um jockey club que não vingou. As instalações passaram para a Associação Atlética Portuguesa, e o clube deu nome ao bairro. Terreno de esporte é plano e aberto, o que facilita a vida de quem quer jardim: a luz chega em quase todo lote."
+    ]
+   ],
+   [
+    "Um jardim português de verdade, em vaso",
+    [
+     "Manjericão de folha miúda, cravo, gerânio e alecrim formam a varanda portuguesa clássica. No calor do Rio, dê sol da manhã ao gerânio e ao cravo e tire da chuva direta. O manjericão miúdo se poda em bola, com tesoura, toda semana. Se florir, corte a flor, senão ele envelhece."
+    ]
+   ],
+   [
+    "Gramado de pelada no quintal",
+    [
+     "Bola e grama só convivem com rodízio. Mude o gol de lugar a cada mês, porque é ali que a terra aparece. Esmeralda aguenta pisoteio moderado; bermudas aguenta mais, mas quer sol pleno e corte frequente. Areie de leve no começo da primavera para nivelar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -6105,7 +6426,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-paciencia.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Paciência cresce em loteamentos. Ao lado de uma rua com quintal de trinta anos aparece um condomínio com terra recém-aterrada. No primeiro, o trabalho é podar e organizar. No segundo, a terra é pobre e precisa de composto antes de qualquer muda.",
    "São mais de vinte praças no mapa do bairro, espalhadas entre as casas. Elas ajudam a ver o que resiste ao sol forte com pouca água, que é a realidade de muito quintal daqui."
@@ -6174,6 +6495,10 @@
    [
     "Atendem o condomínio inteiro ou casa por casa?",
     "As duas formas podem ser orçadas. Para várias casas, junte os pedidos numa mensagem só."
+   ],
+   [
+    "Quanto tempo leva para um jardim ficar pronto?",
+    "Grama fecha em dois ou três meses. Arbusto dá volume em um a dois anos. Árvore de sombra leva de três a cinco. Plantar em etapas ajuda a não errar."
    ]
   ],
   "titulo": "Jardineiro em Paciência, RJ | Quintal e condomínio",
@@ -6184,6 +6509,32 @@
    "Santa Cruz",
    "Cosmos",
    "Campo Grande"
+  ],
+  "blocos": [
+   [
+    "O nome é de engenho, o conselho serve ao jardim",
+    [
+     "Paciência vem do Engenho da Paciência, fazenda de cana de João Francisco da Silva. Para quem acabou de se mudar, o nome é uma boa instrução. Jardim novo tem três fases, e pular a primeira é o erro mais caro."
+    ]
+   ],
+   [
+    "Primeiro ano sem pressa",
+    [
+     "De zero a três meses, só terra e grama: nivele, corrija e cubra o chão. De três a seis, arbustos e a árvore de sombra. De seis meses em diante, flores e vasos. Quem começa pela flor pisa nela quando vai consertar o resto."
+    ]
+   ],
+   [
+    "Cana no quintal, por curiosidade",
+    [
+     "Um pedaço de cana com dois ou três nós, deitado num sulco de um palmo, brota em poucas semanas. Quer sol cheio e fica com mais de dois metros, então vai no fundo do lote, longe do varal. A folha corta: use manga comprida para colher."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -6192,7 +6543,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-cosmos.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Cosmos tem perto de vinte e cinco mil construções, quase todas casas. O quintal serve para tudo: varal, cachorro, carro, churrasco e planta. Um bom arranjo começa por separar esses usos, senão a planta fica no caminho e morre pisada.",
    "O terreno é plano e o sol pega cheio. Uma frutífera no canto certo muda a temperatura da cozinha. Plantada perto demais da parede, vira problema de raiz e de telha."
@@ -6261,6 +6612,10 @@
    [
     "Vocês fazem horta?",
     "Montagem de canteiro para horta pode ser pedida como plantio. A colheita e a rega ficam com você."
+   ],
+   [
+    "Quais plantas são perigosas para cachorro?",
+    "Comigo-ninguém-pode, espirradeira, lírio, cica e azaleia estão entre as mais comuns. Se ele comer, leve ao veterinário com uma folha da planta."
    ]
   ],
   "titulo": "Jardineiro em Cosmos, RJ | Casa e quintal",
@@ -6273,6 +6628,32 @@
    "Campo Grande",
    "Guaratiba",
    "Santa Cruz"
+  ],
+  "blocos": [
+   [
+    "Companhia, estação, bairro",
+    [
+     "A Companhia Imobiliária Cosmos fez o loteamento, a estação de trem abriu em 1928 e o nome pegou. Por coincidência, cosmos também é uma flor, das mais fáceis de cultivar em sol forte."
+    ]
+   ],
+   [
+    "Cosmos em Cosmos",
+    [
+     "É uma margarida leve, amarela, laranja ou rosa, que nasce de semente. Afofe a terra, espalhe, cubra com um dedo de solo e regue fino. Brota em cerca de uma semana e floresce em dois meses. Não adube demais, porque vira folha. Deixe algumas flores secarem no pé e ela se semeia sozinha."
+    ]
+   ],
+   [
+    "Quintal que junta varal, cachorro e canteiro",
+    [
+     "Cerque o canteiro com uma borda de 30 centímetros. O bastante para o cachorro entender o limite e baixo para você passar a perna. Deixe um corredor livre na rota que ele já faz. E nunca use farinha de osso ou torta de mamona se há animal: ele cava, come, e a mamona intoxica."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -6281,7 +6662,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-inhoaiba.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "Em Inhoaíba a construção típica é menor que na vizinhança, e o lote é aproveitado até o fim. O verde fica na frente, num canteiro de um metro, e no fundo, atrás do tanque. São áreas curtas, que se arrumam em pouco tempo quando não são esquecidas.",
    "O bairro tem uma dúzia de praças, do Vilar Carioca ao lado de Campo Grande. Parte dos moradores está em condomínio, com gramado comum e regra de horário. Vale mandar essas regras junto com as fotos."
@@ -6345,6 +6726,10 @@
    [
     "Inhoaíba é atendida junto com Campo Grande?",
     "A região é a mesma. Mande a rua para encaixar no dia certo."
+   ],
+   [
+    "Fazem fonte ou cascata no jardim?",
+    "O serviço cobre plantas e reparos simples do jardim. Bomba e parte elétrica ficam com eletricista. Dá para combinar o plantio em volta."
    ]
   ],
   "titulo": "Jardineiro em Inhoaíba, RJ | Limpeza de quintal",
@@ -6355,6 +6740,32 @@
    "Campo Grande",
    "Cosmos",
    "Guaratiba"
+  ],
+  "blocos": [
+   [
+    "Um parque do tamanho de um bairro",
+    [
+     "O Parque Oeste Ana Gonzaga tem cerca de 234 mil metros quadrados. A primeira fase abriu em setembro de 2024 e a obra foi concluída em outubro de 2026, com uma cascata que reaproveita a própria água. O terreno havia sido doado por Ana Gonzaga em 1930."
+    ]
+   ],
+   [
+    "Água que circula, em escala de quintal",
+    [
+     "A ideia da cascata cabe num canto pequeno. Uma bacia, uma bomba de aquário e pedras fazem o barulho de água com poucos litros. O que evita mosquito é a água em movimento: se a bomba parar, esvazie no mesmo dia. Limpe o filtro toda semana e ligue em tomada protegida, com instalação de eletricista."
+    ]
+   ],
+   [
+    "Um metro de canteiro, quatro estações",
+    [
+     "No canteiro da frente, monte em camadas. Atrás, um arbusto que fica, como ixora. No meio, folhagem. Na borda, uma flor que você troca: tagetes no calor, amor-perfeito no frio. Mexe-se só na borda, e a frente da casa parece sempre nova."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Parque Oeste, Diário do Rio",
+    "https://diariodorio.com/rio-de-janeiro/2026/10/12/parque-oeste-ana-gonzaga-conclui-obras-de-rs-220-milhoes-e-ganha-cascata-quadras-e-area-infantil.html"
+   ]
   ]
  },
  {
@@ -6363,7 +6774,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-senador-camara.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "Um terço de Senador Camará é mata. A parte baixa, junto da Avenida de Santa Cruz, é quente e construída. Seguindo pela Estrada do Taquaral, o bairro vira encosta e chega ao Pico da Pedra Branca, o ponto mais alto da cidade.",
    "Quintal perto da mata tem sombra no fim do dia e visita de passarinho. Também tem raiz e semente chegando pelo muro. Quem mora na parte plana tem o oposto: precisa criar a própria sombra."
@@ -6432,6 +6843,10 @@
    [
     "O solo da encosta é bom para plantar?",
     "Costuma ser raso em alguns pontos. Um buraco de teste mostra se há pedra logo abaixo."
+   ],
+   [
+    "Um pé de café dá para fazer cafezinho?",
+    "Dá para brincar uma vez por ano. Um arbusto rende algo como meio quilo de café torrado, com colheita, secagem e torra feitas em casa."
    ]
   ],
   "titulo": "Jardineiro em Senador Camará, RJ | Casa e quintal",
@@ -6444,6 +6859,32 @@
    "Santíssimo",
    "Jacarepaguá",
    "Jabour"
+  ],
+  "blocos": [
+   [
+    "A fazenda da cana e do café",
+    [
+     "O antigo Engenho da Lapa, hoje Fazenda do Viegas, tem casarão do século XVIII e registros desde 1609. Em 1777 era o segundo engenho mais importante da freguesia. No século XIX passou da cana para o café. É protegido pelo Iphan desde 1938, está bem estragado, e em dezembro de 2026 a Prefeitura abriu concurso para transformá-lo em parque."
+    ]
+   ],
+   [
+    "Um pé de café à sombra",
+    [
+     "Cafeeiro fica bonito em quintal na borda da mata: folha brilhante, flor branca cheirosa e fruta vermelha. Ele gosta de meia-sombra e terra com matéria orgânica. Fica com dois metros, se você podar. No calor da parte baixa do bairro, plante do lado que só pega o sol da manhã."
+    ]
+   ],
+   [
+    "Duas casas, dois jardins",
+    [
+     "Quem mora no alto trabalha para segurar terra e abrir luz. Quem mora embaixo trabalha para fazer sombra e segurar água. Antes de copiar o jardim do primo, veja em qual dos dois casos você está. A mesma muda pode dar certo numa rua e morrer na outra."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Fazenda do Viegas, Diário do Rio",
+    "https://diariodorio.com/cultura/patrimonio/2026/12/02/prefeitura-do-rio-tem-planos-para-transformar-fazenda-do-viegas-em-parque-urbano.html"
+   ]
   ]
  },
  {
@@ -6452,7 +6893,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-santissimo.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Santíssimo ainda tem estrada com cerca, terreno comprido e quintal com galinha. Os nomes ajudam a entender: Estrada do Lameirão, Estrada dos Sete Riachos. Onde a rua leva nome de riacho, vale perguntar por onde a água corre quando chove.",
    "Nem todo terreno precisa virar gramado. Muita gente prefere deixar limpo em volta da casa, com pomar mais atrás. É mais barato de manter e continua bonito."
@@ -6521,6 +6962,10 @@
    [
     "Quanto tempo leva roçar mil metros?",
     "Depende da altura do mato, das pedras e da inclinação. As fotos dão a resposta mais honesta."
+   ],
+   [
+    "Esterco de galinha pode ir direto na planta?",
+    "Não. Fresco, ele queima a raiz e pode levar doença para a verdura. Curtido e bem misturado, é ótimo adubo."
    ]
   ],
   "titulo": "Jardineiro em Santíssimo, RJ | Sítio, casa e terreno",
@@ -6532,6 +6977,32 @@
    "Senador Camará",
    "Senador Vasconcelos",
    "Bangu"
+  ],
+  "blocos": [
+   [
+    "De 1750 até hoje",
+    [
+     "A capela do Engenho do Lameirão recebeu o Santíssimo Sacramento em 1750, e o nome acabou servindo para toda a área entre Bangu e Campo Grande. \"Lameirão\" também conta algo: é terra de lama, de baixada que segura água."
+    ]
+   ],
+   [
+    "Barro que gruda na bota",
+    [
+     "Terra argilosa guarda nutriente, mas fecha quando pisada. Não cave com ela encharcada, porque vira tijolo. Espere esfarelar na mão. Misture composto e palha, nunca areia fina sozinha, que com argila endurece ainda mais. Plante em leiras de 20 centímetros e a raiz respira."
+    ]
+   ],
+   [
+    "Galinha e horta no mesmo quintal",
+    [
+     "Galinha solta come lesma e também come a sua couve. O arranjo que funciona é a tela móvel: ela limpa o canteiro entre um plantio e outro. O esterco fresco queima. Deixe curtir por uns 60 dias, misturado com folha seca, antes de usar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -9767,7 +10238,7 @@
   "prep": "no",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-rio-comprido.html",
-  "arte": "limpeza",
+  "arte": "",
   "intro": [
    "Um terço do Rio Comprido é mata, na subida para o Sumaré. Na parte alta da Rua Santa Alexandrina e da Barão de Petrópolis há casarão com quintal enorme, às vezes com piscina e quase sempre com árvore centenária. Na parte baixa, o elevado faz sombra e o verde fica dentro dos prédios.",
    "Quintal grande abandonado não se resolve com uma faxina. O melhor é abrir caminhos primeiro, ver o que há embaixo do mato e então decidir. É comum achar canteiro, banco e até chafariz."
@@ -9836,6 +10307,10 @@
    [
     "Atendem escola e clínica no bairro?",
     "Pode consultar com fotos, horário e metragem."
+   ],
+   [
+    "Achei cobra na limpeza. E agora?",
+    "Pare, afaste as pessoas e não tente matar. Ligue para o Corpo de Bombeiros, no 193. Só volte ao trabalho depois da retirada."
    ]
   ],
   "titulo": "Jardineiro no Rio Comprido, RJ | Casa e quintal",
@@ -9848,6 +10323,32 @@
    "Estácio",
    "Alto da Boa Vista",
    "Catumbi"
+  ],
+  "blocos": [
+   [
+    "Água que vem do Sumaré",
+    [
+     "O bairro tem nome de rio e fica no caminho da água que desce da floresta. Em quintal de encosta, o que parece mato alto pode esconder nascente, canaleta ou poço. Ande devagar, com bota e um cabo comprido na frente, antes de ligar qualquer máquina."
+    ]
+   ],
+   [
+    "Olho-d'água no terreno",
+    [
+     "Se o chão fica molhado mesmo na seca, pode haver nascente. A área em volta dela é protegida por lei: não aterre, não cimente e não corte a vegetação. Deixe folhagem de sombra, como taioba-brava e helicônia, e consulte a Prefeitura antes de mexer. O resto do quintal agradece a umidade."
+    ]
+   ],
+   [
+    "Limpeza grande, em etapas que cabem no bolso",
+    [
+     "Etapa um: caminho até o fundo e retirada de lixo. Etapa dois: 5 metros em volta da casa, que é o que afasta cobra e rato da porta. Etapa três: árvores, com avaliação. Etapa quatro: plantio. Entre uma e outra pode passar um mês sem perder o que foi feito, se o corte ficar baixo."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {
@@ -9856,7 +10357,7 @@
   "prep": "em",
   "regiao": "Centro e arredores",
   "arquivo": "jardineiro-sao-cristovao.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "São Cristóvão tem o jardim que muita cidade queria ter: a Quinta da Boa Vista, com gramado, lago e alameda de sapucaias. Em volta há sobrado com quintal, prédio novo e empresa com pátio. O bairro mistura história e trabalho na mesma calçada.",
    "Da Quinta dá para tirar uma ideia simples: linha. Árvores iguais em fila criam sombra e direção. No corredor de casa, três vasos iguais fazem o mesmo efeito."
@@ -9925,6 +10426,10 @@
    [
     "Meu sobrado é tombado. Posso mexer no jardim?",
     "Planta em vaso, sim. Mudança em piso, muro ou fachada pode exigir autorização do órgão de patrimônio."
+   ],
+   [
+    "Atendem empresa com exigência de documento e EPI?",
+    "Pode consultar. Envie a lista do que a empresa pede antes da visita, para combinar o que é possível."
    ]
   ],
   "titulo": "Jardineiro em São Cristóvão, RJ | Casa e empresa",
@@ -9937,6 +10442,32 @@
    "Maracanã",
    "Mangueira",
    "Benfica"
+  ],
+  "blocos": [
+   [
+    "O jardim de Glaziou",
+    [
+     "Em 1869 Dom Pedro II encomendou ao francês Auguste Glaziou o desenho dos jardins da Quinta da Boa Vista. São cerca de 155 mil metros quadrados. O nome vem de 1803, quando Elias Antônio Lopes fez no alto a casa com vista para a Baía de Guanabara, doada depois ao príncipe Dom João."
+    ]
+   ],
+   [
+    "Caminho curvo, segredo antigo",
+    [
+     "Glaziou gostava de caminho em curva, que não mostra tudo de uma vez. Num corredor ou quintal comprido, um vaso grande no terço da frente e um arbusto no lado oposto já quebram a reta. O olho demora, e o espaço parece maior. Curva sem motivo, porém, vira tropeço. Ponha sempre uma planta na dobra."
+    ]
+   ],
+   [
+    "Pátio de empresa: verde que não atrapalha caminhão",
+    [
+     "Marque a área de manobra antes do canteiro. Junto dela, só planta baixa e meio-fio alto. Árvore, longe da doca e do letreiro. Cobertura de brita solta não serve onde passa empilhadeira. E deixe por escrito quem liga a rega no feriado."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Quinta da Boa Vista, Diário do Rio",
+    "https://diariodorio.com/historia-da-quinta-da-boa-vista-2/"
+   ]
   ]
  },
  {
@@ -9945,7 +10476,7 @@
   "prep": "na",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-gloria.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "A Glória tem poucas construções, e quase todas grandes: prédio dos anos trinta, casarão, hotel. Janela alta deixa entrar luz até o meio da sala, e isso permite planta grande dentro de casa. Na encosta do Outeiro, há jardim em terraço com vista da baía.",
    "Prédio de época costuma ter jardineira embutida na fachada ou pátio com fonte. São detalhes fáceis de perder numa reforma. Recuperar a terra e plantar de novo devolve parte da elegância."
@@ -10014,6 +10545,10 @@
    [
     "Atendem Catete e Flamengo também?",
     "São vizinhos. Informe o endereço pelo WhatsApp."
+   ],
+   [
+    "Quanto custa manter arbusto podado em forma?",
+    "Depende da quantidade e do acesso. O que pesa é a frequência: forma geométrica pede visita mais seguida que arbusto natural. Mande fotos para um valor."
    ]
   ],
   "titulo": "Jardineiro na Glória, RJ | Prédio, casa e varanda",
@@ -10026,6 +10561,32 @@
    "Catete",
    "Santa Teresa",
    "Lapa"
+  ],
+  "blocos": [
+   [
+    "Um pedaço de Paris desde 1929",
+    [
+     "A Praça Paris foi feita entre 1926 e 1929, com desenho do francês Alfred Agache, para lembrar um jardim parisiense. Parte dela sumiu nas obras do metrô e foi refeita em 1992. As amendoeiras grandes fazem a sombra, e a poda desenhada faz a fama."
+    ]
+   ],
+   [
+    "Poda formal em casa: menos é mais",
+    [
+     "Comece por uma bola ou um cubo, com buxinho, murta ou pingo-de-ouro. Corte pouco, a cada três ou quatro semanas, sempre com tesoura afiada. Deixe a base um pouco mais larga que o topo, porque a luz precisa chegar embaixo. Desenho complicado só com arbusto já fechado, o que leva uns três anos."
+    ]
+   ],
+   [
+    "Folha queimada depois da poda",
+    [
+     "Corte em dia nublado ou no fim da tarde. Sol forte na folha que estava escondida deixa tudo marrom em dois dias. Não é praga. Regue o pé, espere e não corte de novo antes de brotar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Praça Paris, Diário do Rio",
+    "https://diariodorio.com/historia-da-praca-paris/"
+   ]
   ]
  },
  {
@@ -10034,7 +10595,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-flamengo.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "O Flamengo é bairro de edifício: pouco mais de mil construções, com base maior que em quase toda a cidade. Muitos têm recuo ajardinado e pátio de fundos. O morador atravessa a rua e está no Aterro, com paisagismo de Roberto Burle Marx. A régua é alta.",
    "Pátio de fundos em prédio grande é úmido e sombreado. O recuo da frente, na Praia do Flamengo, tem sol e vento. Tratar os dois com a mesma planta é o erro mais comum nos condomínios."
@@ -10103,6 +10664,10 @@
    [
     "Fazem poda sobre a calçada?",
     "Planta do recuo do prédio, sim, com isolamento da passagem. Árvore pública é da Prefeitura."
+   ],
+   [
+    "Palmeira de sala perde folha embaixo. É normal?",
+    "É, se for uma por vez. Corte rente ao caule só quando estiver toda seca. Ponta marrom em muitas folhas costuma ser ar seco ou excesso de sal na água."
    ]
   ],
   "titulo": "Jardineiro no Flamengo, RJ | Prédio e apartamento",
@@ -10114,6 +10679,42 @@
    "Laranjeiras",
    "Botafogo",
    "Glória"
+  ],
+  "blocos": [
+   [
+    "A palmeira que floresce uma vez só",
+    [
+     "No Aterro há palmeiras talipot trazidas por Burle Marx. Elas passam cerca de sessenta anos crescendo, florescem uma única vez e morrem em mais ou menos um ano. Em 2025 várias abriram a flor. Quem viu passou a olhar para cima no caminho da praia."
+    ]
+   ],
+   [
+    "Onze mil árvores do outro lado da pista",
+    [
+     "O parque foi inaugurado em outubro de 1965, com 11.600 árvores de 190 espécies em 1,3 milhão de metros quadrados. Para o condomínio, é um mostruário a céu aberto. Fotografe a planta, a placa se houver, e o quanto ela cresceu. É melhor que catálogo, porque mostra o tamanho adulto."
+    ]
+   ],
+   [
+    "Não leve semente nem muda do parque",
+    [
+     "Semente de talipot vira curiosidade no apartamento, mas a planta chega a trinta metros. Não há vaso que segure. Para sala e recuo, compre palmeira de porte certo: ráfia, chamaedorea ou licuala, todas de luz filtrada."
+    ]
+   ],
+   [
+    "Recuo na Praia do Flamengo",
+    [
+     "Grade, garagem e portaria dividem poucos metros. Deixe livre um triângulo na saída de carros, sem planta acima de 70 centímetros, para o motorista enxergar o pedestre."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Palmeiras talipot, Band",
+    "https://www.band.com.br/agro/noticias/palmeiras-raras-florescem-no-parque-do-flamengo-apos-60-anos-202511281113"
+   ],
+   [
+    "Parque do Flamengo, Diário do Rio",
+    "https://www.diariodorio.com/historia-do-parque-aterro-do-flamengo/"
+   ]
   ]
  },
  {
@@ -10122,7 +10723,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-maracana.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "Fora dos dias de jogo, o Maracanã é bairro residencial, com prédio dos anos setenta, vila e rua arborizada perto da Tijuca. O canteiro da frente costuma ser a única barreira entre a portaria e a multidão. Planta densa, resistente e sem vaso solto é o que funciona.",
    "Nos fundos, os prédios têm pátio com sol até o começo da tarde. É ali que mora o jardim de verdade, com jabuticabeira em vasão, roseira e horta de algum aposentado dedicado."
@@ -10186,6 +10787,10 @@
    [
     "É para cuidar do gramado do estádio?",
     "Não. O serviço é para casas, prédios e empresas do bairro."
+   ],
+   [
+    "Periquito está comendo os brotos. O que faço?",
+    "Tela leve por algumas semanas resolve. Não capture nem prenda. São aves silvestres, protegidas por lei."
    ]
   ],
   "titulo": "Jardineiro no bairro do Maracanã, RJ | Prédio e casa",
@@ -10198,6 +10803,32 @@
    "São Cristóvão",
    "Praça da Bandeira",
    "Mangueira"
+  ],
+  "blocos": [
+   [
+    "Bairro com nome de papagaio",
+    [
+     "Maracanã vem do tupi e é o nome de uma ave verde, parente do papagaio. Maritacas e periquitos ainda cruzam o céu em bando, de manhã e no fim da tarde. Eles descem onde há comida: coquinho de palmeira, amêndoa e flor de paineira."
+    ]
+   ],
+   [
+    "Convidar as aves sem perder o jardim",
+    [
+     "Um prato de fruta vira briga, sujeira e rato. Melhor é planta que alimenta aos poucos. Para beija-flor, camarão-amarelo e russélia. Para sabiá e sanhaço, pitangueira e amoreira. Água limpa numa bacia rasa, trocada todo dia, atrai mais que ração."
+    ]
+   ],
+   [
+    "Dia de jogo: um roteiro para a portaria",
+    [
+     "Na véspera, recolha vaso leve, mangueira e enfeite. Feche a torneira do jardim com registro interno. No dia seguinte, passe um saco pelos canteiros antes de regar, porque caco de vidro e lata somem debaixo da folha. Luva grossa sempre."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ]
   ]
  },
  {

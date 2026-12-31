@@ -220,7 +220,7 @@ F manutencao|Roseira quer poda, adubo e olho nas folhas. Uma visita periódica p
 Q Dá para ter roseira em Vila Valqueire?|Dá, com sol direto, terra que drena e poda. Fuja de canto abafado, onde a folha mancha.
 Q O que plantar na calçada da minha casa?|Árvore de calçada segue regra da Prefeitura. No seu lado do muro a escolha é sua, com atenção à raiz e à tubulação.
 Q Tem orçamento para vários vizinhos da mesma rua?|Pode pedir. Serviço no mesmo dia aproveita o deslocamento, e cada casa recebe o seu detalhe.
-# Barra Olímpica|Barra Olímpica|na|Zona Sudoeste|manutencao
+# Barra Olímpica|Barra Olímpica|na|Zona Sudoeste|
 T Jardineiro na Barra Olímpica, RJ | Condomínios
 D Jardineiro na Barra Olímpica para condomínio novo, varanda e área de lazer: grama, cerca viva, vasos e visitas. WhatsApp (21) 97202-5533.
 C Jardineiro para condomínios, coberturas e varandas da Barra Olímpica.
