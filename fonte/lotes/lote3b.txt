@@ -57,7 +57,7 @@ F manutencao|Jardim sombreado cresce devagar. Visita espaçada, com atenção a 
 Q Lesma comeu minhas folhas. E agora?|Recolha à noite, tire vaso e tábua que servem de abrigo e regue de manhã, nunca no fim do dia.
 Q Café cresce no quintal?|Pode crescer, em meia-sombra e com terra que escoa. Dá flor branca e perfume.
 Q A página do Méier serve para o Lins?|Cada um tem a sua. O contato é o mesmo.
-# Pilares|Pilares|em|Zona Norte|vasos
+# Pilares|Pilares|em|Zona Norte|
 T Jardineiro em Pilares, RJ | Casa, prédio e varanda
 D Jardineiro em Pilares, Zona Norte do Rio, para casa, prédio, varanda e quintal: vasos, poda, limpeza e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e varandas de Pilares.
@@ -77,7 +77,7 @@ F limpeza|Terraço que virou depósito volta a ser jardim em uma manhã, se algu
 Q Planta pode ficar perto do ar-condicionado?|O ar quente do aparelho resseca. Deixe distância e escolha folha firme.
 Q Vocês sugerem a posição dos vasos?|Sim, no próprio serviço. Mande antes uma foto do espaço vazio, se tiver.
 Q Atendem Abolição e Inhaúma?|São vizinhos de Pilares. Envie o endereço para confirmar.
-# Inhaúma|Inhaúma|em|Zona Norte|plantio
+# Inhaúma|Inhaúma|em|Zona Norte|
 T Jardineiro em Inhaúma, RJ | Quintal e canteiro
 D Jardineiro em Inhaúma para casa, quintal, vila e conjunto: plantio, limpeza, poda e vasos. Orçamento pelo WhatsApp (21) 97202-5533.
 C Jardineiro para quintais, vilas e conjuntos de Inhaúma.
@@ -96,7 +96,7 @@ F grama|Se a escolha for grama, reserve o canto de mais sol. O resto pode ser br
 Q Dá para parcelar o serviço em etapas?|O serviço pode ser dividido em visitas, cada uma com seu orçamento. A forma de pagamento é combinada direto.
 Q Horta e cachorro podem conviver?|Com cerca baixa em volta da horta, sim.
 Q O que plantar primeiro?|A sombra. Ela demora mais e protege todo o resto.
-# Penha|Penha|na|Zona Norte|manutencao
+# Penha|Penha|na|Zona Norte|
 T Jardineiro na Penha, RJ | Casa, prédio e quintal
 D Jardineiro na Penha, Zona Norte do Rio, para casa, prédio, terraço e quintal: poda, vasos, limpeza e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e terraços da Penha.
@@ -116,7 +116,7 @@ F vasos|Na mureta, planta rasteira que cai para dentro, nunca vaso solto para fo
 Q Dá para fazer parede verde simples?|Trepadeira em treliça é a versão mais barata. Painel com irrigação é mais delicado e caro de manter.
 Q Que horário evitar no terraço?|Das onze às três. O piso queima planta, mangueira e quem trabalha.
 Q Atendem também a Penha Circular?|Sim, consulte. O bairro tem página própria.
-# Penha Circular|Penha Circular|na|Zona Norte|grama
+# Penha Circular|Penha Circular|na|Zona Norte|
 T Jardineiro na Penha Circular, RJ | Casa e prédio
 D Jardineiro na Penha Circular para casa, prédio, piscina e quintal: grama, poda, vasos e limpeza de jardim. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e prédios da Penha Circular.
@@ -135,7 +135,7 @@ F plantio|Árvore que perde folha no inverno deixa entrar sol no frio e faz somb
 Q Nosso prédio não tem jardineiro. Como começar?|Com uma limpeza e uma poda. Depois decidam se querem visita fixa.
 Q Folha seca do parque chega ao meu quintal. Serve para algo?|Serve de cobertura de canteiro, se estiver sem lixo e sem fungo.
 Q Vocês trabalham com piscina?|Só com o jardim em volta dela.
-# Brás de Pina|Brás de Pina|em|Zona Norte|cerca
+# Brás de Pina|Brás de Pina|em|Zona Norte|
 T Jardineiro em Brás de Pina, RJ | Casa com jardim
 D Jardineiro em Brás de Pina para casa com jardim de frente, quintal e varanda: poda, canteiro, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e jardins de frente em Brás de Pina.
@@ -155,7 +155,7 @@ F vasos|Jardineira de muro precisa de furo e de pedrisco no fundo, ou vira poça
 Q Minha jardineira de concreto trincou. Consertam?|Trinca em alvenaria é serviço de pedreiro. As plantas podem ser retiradas e replantadas depois.
 Q Como cobrir a terra do canteiro?|Com forração viva, casca de pinus ou pedrisco. Cada uma segura a água de um jeito.
 Q Dá para deixar o jardim igual ao que era?|Com foto antiga ajuda muito. O que não existir mais pode ser trocado por parecido.
-# Cordovil|Cordovil|em|Zona Norte|limpeza
+# Cordovil|Cordovil|em|Zona Norte|
 T Jardineiro em Cordovil, RJ | Quintal e terreno
 D Jardineiro em Cordovil, Zona Norte do Rio, para quintal, casa, vila e galpão: limpeza, roçada, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e pátios de Cordovil.
@@ -174,7 +174,7 @@ F plantio|Arbusto rústico ao longo do muro tampa poeira e dispensa cuidado diá
 Q Atendem empresa e galpão?|Pode consultar. Informe regra de entrada, horário e se há exigência de documento.
 Q Capim entre as placas de concreto volta sempre. O que fazer?|Tirar com a raiz e fechar a junta. Enquanto houver terra na fresta, ele volta.
 Q Também fazem casa?|Sim. Quintal, frente de casa e vila, com foto e medida.
-# Olaria|Olaria|em|Zona Norte|vasos
+# Olaria|Olaria|em|Zona Norte|
 T Jardineiro em Olaria, RJ | Casa, vila e quintal
 D Jardineiro em Olaria, Zona Norte do Rio, para casa, vila, terraço e quintal: vasos, poda, plantio e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e terraços de Olaria.
@@ -193,7 +193,7 @@ F limpeza|Vaso quebrado, pratinho com água e folha parada são convite ao mosqu
 Q Como evitar mosquito nos vasos?|Retire o pratinho ou encha de areia, limpe folhas e verifique bromélias toda semana.
 Q Vaso de barro manchou de branco. É mofo?|Em geral são sais da água. Escove a seco; não prejudica a planta.
 Q Levam as plantas que eu não quero?|Pode ser combinado. Antes, ofereça aos vizinhos: sempre há quem queira.
-# Ramos|Ramos|em|Zona Norte|plantio
+# Ramos|Ramos|em|Zona Norte|
 T Jardineiro em Ramos, RJ | Casa, prédio e quintal
 D Jardineiro em Ramos, Zona Norte do Rio, para casa, prédio, quintal e terraço: plantio, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, prédios e quintais de Ramos.
@@ -213,7 +213,7 @@ F reparos|Pérgula precisa de madeira tratada e pé fora da terra molhada.
 Q Quanto tempo leva para ter sombra?|Com trepadeira de crescimento rápido, alguns meses. Com árvore, alguns anos.
 Q Maracujá suja muito?|Solta folha e fruto na época. Em cima de piso, exige varrer.
 Q O vizinho reclama dos galhos. O que faço?|Converse e programe poda regular do seu lado. Fica mais barato que briga.
-# Bonsucesso|Bonsucesso|em|Zona Norte|manutencao
+# Bonsucesso|Bonsucesso|em|Zona Norte|
 T Jardineiro em Bonsucesso, RJ | Prédio e empresa
 D Jardineiro em Bonsucesso para prédio, empresa, clínica e casa: jardim de entrada, vasos, poda e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, empresas e casas de Bonsucesso.
@@ -232,7 +232,7 @@ F limpeza|Fundos de clínica e escola precisam ficar sem mato e sem água parada
 Q Fazem contrato com empresa?|Peça proposta com fotos, horários e frequência desejada. As condições são combinadas por escrito.
 Q Planta de recepção sem janela sobrevive?|Por pouco tempo. Com rodízio ou lâmpada adequada, dura mais.
 Q Atendem fora do horário comercial?|Depende da agenda. Informe a janela disponível.
-# Higienópolis|Higienópolis|em|Zona Norte|grama
+# Higienópolis|Higienópolis|em|Zona Norte|
 T Jardineiro em Higienópolis, Rio de Janeiro | Casa
 D Jardineiro em Higienópolis, bairro da Zona Norte do Rio, para casa com jardim e piscina: grama, poda e canteiro. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas de Higienópolis, na Zona Norte do Rio.
@@ -251,7 +251,7 @@ F reparos|Borda de canteiro solta deixa a terra escapar para a piscina. É conse
 Q É o Higienópolis de São Paulo?|Não. Esta página é do bairro do Rio de Janeiro, vizinho de Bonsucesso e Del Castilho.
 Q Compensa reformar ou refazer o jardim?|Se as plantas principais estão sadias, reformar sai mais em conta. As fotos mostram o caminho.
 Q Limpam palmeira alta?|Depende da altura e do acesso. Acima do alcance seguro, o serviço exige equipe especializada.
-# Jardim América|Jardim América|no|Zona Norte|manutencao
+# Jardim América|Jardim América|no|Zona Norte|
 T Jardineiro no Jardim América, RJ | Casa e quintal
 D Jardineiro no Jardim América, Zona Norte do Rio, para casa, quintal e frente com canteiro: poda, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas do Jardim América, bairro das ruas com nome de músico.
@@ -270,7 +270,7 @@ F grama|Faixa estreita de grama dá mais borda que área. Forração resolve com
 Q Quantas espécies usar na frente?|Duas ou três. Uma alta, uma média e a forração.
 Q Perto da rodovia a planta sofre?|Pega mais poeira. Lave as folhas e prefira espécies de folha lisa.
 Q Existem outros bairros com esse nome?|Sim, em outras cidades. Aqui falamos do Jardim América do Rio, vizinho de Irajá e Vigário Geral.
-# Vila Kosmos|Vila Kosmos|na|Zona Norte|plantio
+# Vila Kosmos|Vila Kosmos|na|Zona Norte|
 T Jardineiro na Vila Kosmos, RJ | Casa com jardim
 D Jardineiro na Vila Kosmos, Zona Norte do Rio, para casa com jardim, quintal e varanda: plantio, poda, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas com jardim na Vila Kosmos.
@@ -290,7 +290,7 @@ F cerca|Rua em curva expõe mais o jardim. Arbusto na curva protege a janela dos
 Q O que é tutor de planta?|É a estaca que segura a muda reta até a raiz firmar. Precisa de amarração folgada.
 Q Posso visitar o parque para escolher plantas?|Para observar, sim. Confirme o acesso antes. Colher muda ou semente lá não é permitido.
 Q Alecrim vai bem na Vila Kosmos?|Com sol e terra que escoa, vai. O erro comum é regar demais.
-# Vicente de Carvalho|Vicente de Carvalho|em|Zona Norte|vasos
+# Vicente de Carvalho|Vicente de Carvalho|em|Zona Norte|
 T Jardineiro em Vicente de Carvalho, RJ | Casa
 D Jardineiro em Vicente de Carvalho para casa, condomínio, varanda e quintal: vasos, poda, limpeza e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, condomínios e varandas de Vicente de Carvalho.
@@ -309,7 +309,7 @@ F limpeza|Quintal estreito: comece pelo fundo e saia em direção ao portão, se
 Q Posso furar a parede da varanda?|Veja a regra do prédio. Suporte de chão evita furo e muda junto com você.
 Q Rede de proteção atrapalha a planta?|Só se a planta se enrolar nela. Mantenha um palmo de distância.
 Q Fazem visita em apartamento pequeno?|Pode consultar, com fotos e número de vasos.
-# Colégio|Colégio|em|Zona Norte|limpeza
+# Colégio|Colégio|em|Zona Norte|
 T Jardineiro em Colégio, bairro do Rio | Quintal e casa
 D Jardineiro no bairro de Colégio, Zona Norte do Rio, para quintal, casa e vila: limpeza, poda, plantio e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para quem mora no bairro de Colégio, ao lado de Irajá e Rocha Miranda.
@@ -328,7 +328,7 @@ F cerca|Galho do pé de fruta sobre o varal pinga e suja. Poda leve depois da co
 Q Fazem jardim de escola?|Também pode ser consultado. Aqui, porém, falamos do bairro de Colégio.
 Q Quando podar pé de fruta?|Em geral, depois da colheita, sem exagero. Cada fruta tem sua época.
 Q Quem separa o que vai fora?|Você. A equipe retira só o que for indicado como resto de jardim.
-# Tauá|Tauá|no|Zona Norte · Ilha do Governador|cerca
+# Tauá|Tauá|no|Zona Norte · Ilha do Governador|
 T Jardineiro no Tauá, Ilha do Governador, RJ
 D Jardineiro no Tauá, na Ilha do Governador, para casa, vila e quintal em ladeira: poda, limpeza, grama e vasos. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Tauá, no meio da Ilha do Governador.
@@ -347,7 +347,7 @@ F vasos|Escada larga aceita vaso no canto de cada degrau, desde que não estreit
 Q Minha planta caiu para o terreno de baixo. Quem corta?|O ideal é combinar com o vizinho e fazer a poda por cima e por baixo no mesmo dia.
 Q Touceira precisa ser dividida?|De tempos em tempos, quando o centro fica ralo. Dá mudas para o quintal inteiro.
 Q Tem atendimento em toda a Ilha?|Consulte pelo WhatsApp com o bairro e a rua.
-# Jardim Carioca|Jardim Carioca|no|Zona Norte · Ilha do Governador|plantio
+# Jardim Carioca|Jardim Carioca|no|Zona Norte · Ilha do Governador|
 T Jardineiro no Jardim Carioca, Ilha, RJ
 D Jardineiro no Jardim Carioca, na Ilha do Governador, para casa, prédio e quintal: plantio, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e prédios do Jardim Carioca, na Ilha do Governador.
@@ -366,7 +366,7 @@ F reparos|Medidor e torneira precisam continuar acessíveis. Treliça com porta 
 Q Posso colocar terra em cima da laje da garagem?|Só com impermeabilização e avaliação do peso por um profissional. Vaso é a saída simples.
 Q É o mesmo que Jardim Guanabara?|Não. São vizinhos na Ilha, cada um com sua página.
 Q Atendem prédio baixo sem elevador?|Sim, mediante consulta. Informe o andar e o tamanho dos vasos.
-# Freguesia (Ilha)|Freguesia da Ilha|na|Zona Norte · Ilha do Governador|grama
+# Freguesia (Ilha)|Freguesia da Ilha|na|Zona Norte · Ilha do Governador|
 T Jardineiro na Freguesia, Ilha do Governador, RJ
 D Jardineiro na Freguesia da Ilha do Governador para casa perto da praia, quintal e terreno: grama, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas na ponta da Ilha do Governador, perto da Praia da Guanabara.
@@ -385,7 +385,7 @@ F reparos|Portão, cerca e banco de madeira na beira da baía pedem revisão a c
 Q Esta é a Freguesia de Jacarepaguá?|Não. Aqui é a da Ilha do Governador. A de Jacarepaguá tem outra página no site.
 Q Posso plantar na faixa de areia?|Não. É área pública. O serviço é no terreno da casa.
 Q O serviço chega até a ponta da Ilha?|Mande a rua para confirmar a data. A distância entra no planejamento.
-# Centro|Centro|no|Centro e arredores|vasos
+# Centro|Centro|no|Centro e arredores|
 T Jardineiro no Centro do Rio | Prédio e escritório
 D Jardineiro no Centro do Rio de Janeiro para prédio, escritório, loja e terraço: vasos, jardim interno e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios, escritórios, lojas e apartamentos do Centro do Rio.
@@ -504,7 +504,7 @@ F manutencao|Programe a visita para depois da rodada, e não para a véspera.
 Q Dá para trabalhar em dia de jogo?|Não é recomendado, pelo trânsito e pelo movimento. Escolha outro dia.
 Q Jabuticabeira em vaso dá fruta?|Pode dar, com vaso grande, muita água e paciência.
 Q É para cuidar do gramado do estádio?|Não. O serviço é para casas, prédios e empresas do bairro.
-# Vista Alegre|Vista Alegre|em|Zona Norte|manutencao
+# Vista Alegre|Vista Alegre|em|Zona Norte|
 T Jardineiro em Vista Alegre, RJ | Casa e varanda
 D Jardineiro em Vista Alegre, Zona Norte do Rio, para casa com jardim, varanda e prédio: poda, vasos, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e varandas de Vista Alegre, na Zona Norte.
