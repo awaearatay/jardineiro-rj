@@ -1,0 +1,292 @@
+[
+ {
+  "id": "condominios",
+  "arquivo": "jardineiro-para-condominio.html",
+  "nome": "Condomínios",
+  "h1": "Jardineiro para condomínio",
+  "arte": "jardineiro-tijuca",
+  "titulo": "Jardineiro para condomínio no Rio de Janeiro, RJ",
+  "descricao": "Jardinagem para condomínio no Rio de Janeiro: canteiros, gramado, cerca viva e portaria. Mande fotos pelo WhatsApp (21) 97202-5533.",
+  "chamada": "Canteiro, gramado, cerca viva e portaria em ordem, com visita combinada com a administração.",
+  "tags": "jardineiro para condomínio, jardinagem para condomínio, jardinagem condomínio, manutenção de jardim de condomínio, manutenção de áreas verdes, jardineiro para condomínio na Barra da Tijuca",
+  "botao": "Pedir orçamento para o condomínio",
+  "msg": "Olá! Vim pelo site e quero um orçamento de jardinagem para condomínio.",
+  "blocos": [
+   [
+    "O que entra na manutenção do condomínio",
+    [
+     "Corte de grama, poda de cerca viva e arbustos, limpeza de canteiros, troca de mudas, adubação e cuidado com os vasos da portaria. O síndico escolhe o que entra e com que frequência.",
+     "Área comum tem gente passando. Por isso o serviço é dividido por setor, com o caminho livre e os restos ensacados no ponto que o condomínio indicar."
+    ]
+   ],
+   [
+    "Preço de jardinagem para condomínio",
+    [
+     "O valor depende do tamanho das áreas, da frequência das visitas, do acesso e do volume de restos. Para comparar propostas, peça que cada uma diga o que está incluído: material, mudas, retirada e reposição.",
+     "Uma planta simples ou uma lista das áreas, com fotos, já permite começar a conversa."
+    ]
+   ],
+   [
+    "Serviço avulso ou visita fixa",
+    [
+     "O avulso resolve um canteiro abandonado ou a grama alta antes de uma assembleia. A visita fixa evita chegar a esse ponto. Dá para começar por uma limpeza geral e depois manter."
+    ]
+   ]
+  ],
+  "lugares_titulo": "Condomínios e regiões do Rio",
+  "lugares": [
+   [
+    "Barra da Tijuca",
+    "Península, Novo Leblon, Nova Ipanema, Mandala, Santa Mônica Jardins, Pedra de Itaúna, Alphaville, Quintas do Rio, Vivendas do Bosque, Interlagos de Itaúna, Riserva Uno, Malibu e Alfa Barra. Perto da lagoa e do mar, o vento pesa na escolha das plantas.",
+    "Barra da Tijuca"
+   ],
+   [
+    "Barra Olímpica",
+    "Rio 2, Cidade Jardim, Ilha Pura, Barra Central Park, Minha Praia e Aquagreen. Em varanda alta, vaso pesado e planta compacta duram mais.",
+    "Barra Olímpica"
+   ],
+   [
+    "Freguesia",
+    "Green Place, Belle Epoque, Vivance e Campestre. Árvore grande perto do gramado pede atenção à sombra e às folhas.",
+    "Freguesia"
+   ],
+   [
+    "Botafogo",
+    "Morada do Sol, Piazza Verde e Parque Maria Cândida Pareto. Canteiro entre prédios pode ter pouca luz: confira as horas de sol antes de plantar.",
+    "Botafogo"
+   ],
+   [
+    "Cachambi",
+    "Norte Village. Em área comum com muito movimento, borda firme protege o canteiro.",
+    "Cachambi"
+   ],
+   [
+    "Engenho de Dentro",
+    "Arena Park. Gramado pisado precisa de descanso e reposição.",
+    "Engenho de Dentro"
+   ],
+   [
+    "Campo Grande",
+    "Golden Village, Golden Garden, Bosque do Tingui, Parque Dourado, Jóia do Campo e Morada do Campo Verde. No calor da Zona Oeste, a rega cedo faz diferença.",
+    "Campo Grande"
+   ]
+  ],
+  "faq": [
+   [
+    "O que mandar para o orçamento do condomínio?",
+    "Bairro, fotos de cada área, medida aproximada, frequência desejada e os horários em que se pode trabalhar."
+   ],
+   [
+    "O síndico pode pedir só um serviço, sem contrato?",
+    "Pode. O serviço avulso é combinado do mesmo jeito, com fotos e data."
+   ],
+   [
+    "Quem poda árvore grande do condomínio?",
+    "Árvore pode exigir autorização da Prefeitura e profissional habilitado. Aqui o trabalho é com jardim, arbustos e cerca viva."
+   ]
+  ]
+ },
+ {
+  "id": "empresas",
+  "arquivo": "jardinagem-para-empresas.html",
+  "nome": "Empresas",
+  "h1": "Jardinagem para empresas",
+  "arte": "manutencao",
+  "titulo": "Jardinagem para empresas no Rio de Janeiro, RJ",
+  "descricao": "Jardinagem para empresas no Rio de Janeiro: entrada, pátio, estacionamento e vasos. Mande fotos e peça orçamento: WhatsApp (21) 97202-5533.",
+  "chamada": "A entrada bem cuidada é a primeira impressão de quem chega. Grama, canteiros e vasos em horário combinado.",
+  "tags": "jardinagem para empresas, jardinagem empresarial, empresa de jardinagem RJ, manutenção de jardins e áreas verdes, jardineiro para empresa no Rio de Janeiro",
+  "botao": "Pedir orçamento para a empresa",
+  "msg": "Olá! Vim pelo site e quero um orçamento de jardinagem para empresa.",
+  "blocos": [
+   [
+    "Jardim de empresa: onde o cuidado aparece",
+    [
+     "Na fachada, no canteiro do estacionamento e no vaso da recepção. São áreas pequenas, vistas todos os dias. Uma planta seca na porta chama mais atenção que dez bonitas nos fundos.",
+     "O serviço cobre corte de grama, poda, limpeza, plantio, vasos e pequenos reparos de jardim."
+    ]
+   ],
+   [
+    "Horário e acesso",
+    [
+     "Roçadeira e soprador fazem barulho. O trabalho pode ser marcado antes da abertura ou em horário de pouco movimento, conforme a agenda e a regra do prédio.",
+     "Informe se há cadastro na portaria, local de carga e ponto de água."
+    ]
+   ],
+   [
+    "Quanto custa",
+    [
+     "O preço muda com a metragem, a frequência, o acesso e as mudas. Fotos da frente, do pátio e dos vasos ajudam a definir a proposta."
+    ]
+   ]
+  ],
+  "lugares_titulo": "Centros empresariais e polos do Rio",
+  "lugares": [
+   [
+    "Barra da Tijuca",
+    "Centro Empresarial Barra Shopping, Centro Empresarial Mário Henrique Simonsen, Città Office, O2 Corporate, Downtown, Américas Corporate e Barra Business Center. Sol e vento forte pedem planta resistente na fachada.",
+    "Barra da Tijuca"
+   ],
+   [
+    "Barra Olímpica",
+    "Universe Empresarial, One World Offices, Dimension Offices, The City Business District e Polo Rio Cine Vídeo. Área aberta ao redor traz poeira e semente de mato.",
+    "Barra Olímpica"
+   ],
+   [
+    "Recreio",
+    "Absolutto Business Towers e Americas Venue. Solo arenoso perde água depressa.",
+    "Recreio dos Bandeirantes"
+   ],
+   [
+    "Centro",
+    "Ventura Corporate Towers e Passeio Corporate. Entre prédios, observe o sol em três horários antes de escolher a muda.",
+    "Centro"
+   ],
+   [
+    "Santo Cristo",
+    "Aqwa Corporate, na região portuária. A brisa da baía pede folha mais firme.",
+    "Santo Cristo"
+   ],
+   [
+    "Cidade Universitária",
+    "Parque Tecnológico da UFRJ, na Ilha do Fundão. Gramado grande rende mais com corte programado.",
+    "Cidade Universitária"
+   ],
+   [
+    "Cidade Nova",
+    "Rio Cidade Nova Centro Empresarial. Calçada larga e muito concreto esquentam o vaso: rega cedo ajuda.",
+    "Cidade Nova"
+   ],
+   [
+    "Caju",
+    "Port Corporate, perto do porto. Poeira na folha pede limpeza junto com a rega.",
+    "Caju"
+   ]
+  ],
+  "faq": [
+   [
+    "Atendem empresa pequena, com poucos vasos?",
+    "Sim, mediante consulta. Mande foto dos vasos e do lugar onde ficam."
+   ],
+   [
+    "Podem fazer visita toda semana?",
+    "A frequência é combinada conforme o tamanho da área e a agenda."
+   ],
+   [
+    "Como manter plantas em escritório sem janela?",
+    "Sem luz, a planta não se mantém. O caminho é fazer rodízio com plantas de um lugar claro ou usar iluminação própria."
+   ]
+  ]
+ },
+ {
+  "id": "cemiterios",
+  "arquivo": "jardineiro-de-cemiterio.html",
+  "nome": "Cemitérios",
+  "h1": "Jardineiro de cemitério",
+  "arte": "grama",
+  "titulo": "Jardineiro de cemitério no Rio de Janeiro, RJ",
+  "descricao": "Jardineiro de cemitério no Rio de Janeiro: grama, plantas e limpeza do verde no jazigo da família. Fale pelo WhatsApp (21) 97202-5533.",
+  "chamada": "Cuidado discreto com a grama e as plantas do jazigo da sua família.",
+  "tags": "jardineiro de cemitério, limpeza de jazigo, manutenção de jazigo, grama para jazigo, jardinagem em cemitério no Rio de Janeiro",
+  "botao": "Falar sobre o jazigo",
+  "msg": "Olá! Vim pelo site e quero cuidar do jardim de um jazigo.",
+  "blocos": [
+   [
+    "O que é feito no jazigo",
+    [
+     "Corte e reposição de grama, retirada de mato e folhas, plantio e troca de flores em canteiro ou vaso. O serviço é da parte verde. Obra, pedra e gravação são de outros profissionais.",
+     "Quem mora longe ou não consegue ir com frequência pode combinar o serviço por foto, com a localização do jazigo."
+    ]
+   ],
+   [
+    "Plantas que pedem pouco",
+    [
+     "Num lugar visitado de vez em quando, a planta precisa viver com pouca rega. Prefira espécie baixa, resistente ao sol e sem raiz forte, para não mexer na pedra. Evite vaso com prato, que junta água e mosquito."
+    ]
+   ],
+   [
+    "Regras do cemitério",
+    [
+     "Cada cemitério tem horário e regras para prestador de serviço e para plantio. O responsável pelo jazigo confirma com a administração antes da visita. A tarifa de manutenção cobrada pelo cemitério é outra coisa e não faz parte deste serviço."
+    ]
+   ]
+  ],
+  "lugares_titulo": "Cemitérios do Rio de Janeiro",
+  "lugares": [
+   [
+    "Botafogo",
+    "Cemitério de São João Batista.",
+    "Botafogo"
+   ],
+   [
+    "Caju",
+    "Cemitério São Francisco Xavier, Memorial do Carmo, Ordem da Penitência e Comunal Israelita.",
+    "Caju"
+   ],
+   [
+    "Catumbi",
+    "Cemitério São Francisco de Paula.",
+    "Catumbi"
+   ],
+   [
+    "Gamboa",
+    "Cemitério dos Ingleses.",
+    "Gamboa"
+   ],
+   [
+    "Inhaúma",
+    "Cemitério de Inhaúma e Cemitério Israelita.",
+    "Inhaúma"
+   ],
+   [
+    "Irajá",
+    "Cemitério de Irajá.",
+    "Irajá"
+   ],
+   [
+    "Jardim Sulacap",
+    "Cemitério Jardim da Saudade.",
+    "Jardim Sulacap"
+   ],
+   [
+    "Pechincha",
+    "Cemitério de Jacarepaguá.",
+    "Pechincha"
+   ],
+   [
+    "Ilha do Governador",
+    "Cemitério da Cacuia.",
+    "Cacuia"
+   ],
+   [
+    "Campo Grande",
+    "Cemitério de Campo Grande.",
+    "Campo Grande"
+   ],
+   [
+    "Santa Cruz",
+    "Cemitério de Santa Cruz e Jardim da Saudade.",
+    "Santa Cruz"
+   ],
+   [
+    "Guaratiba",
+    "Cemitério de Guaratiba.",
+    "Guaratiba"
+   ]
+  ],
+  "faq": [
+   [
+    "O que preciso informar?",
+    "Nome do cemitério, quadra e número do jazigo, uma foto recente e o que você quer cuidar."
+   ],
+   [
+    "Fazem o serviço antes de Finados?",
+    "Sim, conforme a agenda. Combine com antecedência."
+   ],
+   [
+    "Lavam a pedra ou o mármore?",
+    "O serviço é da parte verde. Limpeza de pedra e reforma são de um profissional da área."
+   ]
+  ]
+ }
+]
