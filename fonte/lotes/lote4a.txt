@@ -15,7 +15,7 @@ F limpeza|Corredor de vila junta folha e pó no mesmo canto. Dez minutos por sem
 Q Dá para ter jardim sem nenhum metro de terra?|Dá. Vaso, jardineira e treliça cobrem uma laje pequena com poucas espécies.
 Q Quantos litros deve ter um vaso de laje?|Quanto mais, melhor para a planta e mais pesado para a laje. Comece por vasos médios e observe.
 Q Atendem vila com acesso só a pé?|Sim, mediante foto da entrada e distância até a rua.
-# Encantado|Encantado|no|Zona Norte|plantio
+# Encantado|Encantado|no|Zona Norte|
 T Jardineiro no Encantado, RJ | Casa e quintal
 D Jardineiro no Encantado, Zona Norte do Rio, para casa, vila, quintal e varanda: plantio, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Encantado.
@@ -32,7 +32,7 @@ F manutencao|Folha perto de via movimentada escurece de fuligem. Lave na visita.
 Q Cerca viva reduz barulho?|Reduz pouco. Ela melhora a sensação e filtra poeira, mas quem barra som é muro.
 Q Quanto cresce por ano?|Depende da espécie, da rega e do adubo. Peça uma que feche sem subir demais.
 Q Atendem dos dois lados da Linha Amarela?|Sim, mediante consulta com o nome da rua.
-# Gamboa|Gamboa|na|Centro e arredores|vasos
+# Gamboa|Gamboa|na|Centro e arredores|
 T Jardineiro na Gamboa, RJ | Sobrado e terraço
 D Jardineiro na Gamboa, na região portuária do Rio, para sobrado, terraço, ateliê e pátio: vasos, plantio e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para sobrados, pátios e terraços da Gamboa.
@@ -81,7 +81,7 @@ Q Quanto tempo a muda aguenta fora da terra?|No saquinho, alguns dias à sombra 
 X CADEG, Time Out|https://www.timeout.com/pt/rio-de-janeiro/compras/cadeg
 X História do Pedregulho, Diário do Rio|https://diariodorio.com/historia-do-pedregulho-conjunto-residencial-prefeito-mendes-de-moraes/
 X Conjunto do Pedregulho, Wikipedia|https://en.wikipedia.org/wiki/Pedregulho_Housing_Complex
-# Turiaçu|Turiaçu|em|Zona Norte|grama
+# Turiaçu|Turiaçu|em|Zona Norte|
 T Jardineiro em Turiaçu, RJ | Casa e quintal
 D Jardineiro em Turiaçu, junto do Parque Madureira, para casa, quintal e vila: grama, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Turiaçu, vizinhas do Parque Madureira.
@@ -98,7 +98,7 @@ F reparos|Mangueira esticada pelo caminho é tropeço certo. Um ponto de água n
 Q Posso usar as mesmas plantas do parque?|Pode usar as espécies, compradas em viveiro. O sol da sua casa pode ser diferente.
 Q Quanto custa preparar um canteiro?|Depende da terra a retirar e da que entra. Mande a medida e uma foto do solo aberto.
 Q Turiaçu fica perto de Madureira?|Sim, são vizinhos. Há página própria para cada um.
-# Ilha de Guaratiba|Ilha de Guaratiba|na|Zona Oeste|plantio
+# Ilha de Guaratiba|Ilha de Guaratiba|na|Zona Oeste|
 T Jardineiro na Ilha de Guaratiba, RJ | Sítio
 D Jardineiro na Ilha de Guaratiba para sítio, chácara e casa com terreno: plantio, pomar, grama e limpeza. Orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para sítios e chácaras da Ilha de Guaratiba.
@@ -149,7 +149,7 @@ Q De quanto em quanto tempo podar a murta da frente?|No calor, a cada mês ou do
 Q Vocês podem trabalhar cedo por causa do trânsito?|Pode ser combinado. Informe também onde dá para encostar o carro.
 X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 X História e ruas do Campinho, QuintoAndar|https://www.quintoandar.com.br/regioes-atendidas/campinho-rio-de-janeiro-rj-brasil-9d3zty3vk6
-# Deodoro|Deodoro|em|Zona Oeste|limpeza
+# Deodoro|Deodoro|em|Zona Oeste|
 T Jardineiro em Deodoro, RJ | Casa e conjunto
 D Jardineiro em Deodoro, Zona Oeste do Rio, para casa, conjunto e terreno: limpeza, grama, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, conjuntos e terrenos de Deodoro.
@@ -166,7 +166,7 @@ F plantio|Do lado de dentro do muro, arbusto fechado faz sombra no chão e atras
 Q Fazem limpeza fora do meu muro?|Área pública, militar ou de terceiros, não. Só no seu terreno.
 Q O que é aceiro?|Uma faixa sem vegetação que separa a casa do mato. Também ajuda contra fogo.
 Q Queimar o mato é mais rápido?|Não faça isso. É perigoso e proibido. Corte e retirada são o caminho certo.
-# Estácio|Estácio|no|Centro e arredores|vasos
+# Estácio|Estácio|no|Centro e arredores|
 T Jardineiro no Estácio, RJ | Casa, vila e prédio
 D Jardineiro no Estácio, no Rio, para casa, vila, prédio e escola: vasos, canteiro, poda e limpeza de quintal. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do Estácio.
@@ -183,7 +183,7 @@ F manutencao|Escola: o melhor período é nas férias, com o pátio vazio.
 Q Podem trabalhar em escola?|Pode consultar, com autorização da direção e horário sem alunos.
 Q Pátio de vila aguenta uma árvore?|Se houver terra e distância dos canos, uma pequena. Senão, vaso grande com planta alta.
 Q Como não estragar o piso com vasos?|Use pés ou estrado e tire a água parada embaixo.
-# Del Castilho|Del Castilho|em|Zona Norte|manutencao
+# Del Castilho|Del Castilho|em|Zona Norte|
 T Jardineiro em Del Castilho, RJ | Condomínio
 D Jardineiro em Del Castilho para condomínio, prédio, casa e varanda: manutenção, vasos, grama e poda. Orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para condomínios, prédios e casas de Del Castilho.
@@ -231,7 +231,7 @@ Q Quanto pesa um vaso de sessenta litros?|Com terra molhada, facilmente passa de
 Q Primavera cheia de folha e sem flor, por quê?|Costuma ser pouca luz, muita água ou adubo demais. Ajuste um de cada vez.
 X História do Morro da Mangueira, Diário do Rio|https://diariodorio.com/historia-do-morro-da-mangueira/
 X Quinta da Boa Vista, Riotur|https://riotur.rio/que_fazer/quinta-da-boa-vista/
-# Maria da Graça|Maria da Graça|em|Zona Norte|cerca
+# Maria da Graça|Maria da Graça|em|Zona Norte|
 T Jardineiro em Maria da Graça, RJ | Casa com jardim
 D Jardineiro em Maria da Graça, Zona Norte do Rio, para casa com jardim, quintal e varanda: poda, grama e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas de Maria da Graça.
@@ -248,7 +248,7 @@ F reparos|Mureta verde e gradil de jardim soltos merecem conserto antes do plant
 Q Dá para combinar com os vizinhos da rua?|Sim. Várias frentes no mesmo dia rendem mais e deixam a rua parecida.
 Q Que árvore cabe no recuo?|De porte pequeno, longe da rede e do cano. Mande a largura.
 Q O Bairro dos Ingleses fica perto?|Fica ao lado e tem página própria aqui no site.
-# Gardênia Azul|Gardênia Azul|na|Zona Sudoeste|plantio
+# Gardênia Azul|Gardênia Azul|na|Zona Sudoeste|
 T Jardineiro na Gardênia Azul, RJ | Casa e varanda
 D Jardineiro na Gardênia Azul, em Jacarepaguá, para casa, prédio, varanda e quintal: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e prédios da Gardênia Azul.
@@ -265,7 +265,7 @@ F limpeza|Área baixa: limpe a canaleta do quintal antes da estação de chuva.
 Q Por que as folhas da gardênia amarelam?|Quase sempre água demais ou solo pobre em ferro. Foto da folha ajuda a separar.
 Q Existe gardênia azul de verdade?|Não de cor natural. As azuis vendidas costumam ser tingidas.
 Q Atendem prédio na Gardênia?|Sim, mediante consulta, para canteiro, vasos e área comum.
-# Parque Colúmbia|Parque Colúmbia|no|Zona Norte|limpeza
+# Parque Colúmbia|Parque Colúmbia|no|Zona Norte|
 T Jardineiro no Parque Colúmbia, RJ | Quintal
 D Jardineiro no Parque Colúmbia, junto da Pavuna e da Dutra, para quintal, casa e pátio: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, quintais e pátios do Parque Colúmbia.
@@ -282,7 +282,7 @@ F vasos|Tudo que for frágil fica acima da linha que a água já alcançou.
 Q Atendem transportadora e galpão?|Pode consultar com horário de menor circulação e regra de segurança.
 Q Qual planta aguenta alagamento curto?|Algumas espécies de beira de rio aguentam. A escolha depende de quanto tempo a água fica.
 Q Limpam a margem do rio?|Não. É área pública e protegida.
-# Todos os Santos|Todos os Santos|em|Zona Norte|manutencao
+# Todos os Santos|Todos os Santos|em|Zona Norte|
 T Jardineiro em Todos os Santos, RJ | Prédio e casa
 D Jardineiro em Todos os Santos, ao lado do Méier, para prédio, casa com piscina e varanda: poda, vasos e grama. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios e casas de Todos os Santos.
@@ -299,7 +299,7 @@ F grama|Rampa com grama precisa de corte com cuidado e calçado firme. Forraçã
 Q Como saber se minha árvore está doente?|Fungo no tronco, galho seco no topo e inclinação nova são sinais. Procure um engenheiro agrônomo ou florestal.
 Q Podem podar a árvore?|Não sem a autorização devida. O jardim em volta dela, sim, pode ser cuidado.
 Q Dá para plantar sobre as raízes?|Forração rasa, em pequenas mudas, sem revolver a terra.
-# Bancários|Bancários|nos|Zona Norte · Ilha do Governador|vasos
+# Bancários|Bancários|nos|Zona Norte · Ilha do Governador|
 T Jardineiro nos Bancários, Ilha do Governador, RJ
 D Jardineiro no bairro dos Bancários, na Ilha do Governador, para casa, prédio e quintal: vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e prédios do bairro dos Bancários, na Ilha.
@@ -316,7 +316,7 @@ F limpeza|Beira de canal junta lixo e mosquito. No seu terreno, mantenha o mato 
 Q Como organizar o canteiro coletivo?|Com um combinado simples: quem rega, o que pode plantar e quando podar.
 Q Prédio sem dinheiro para contrato fixo. Tem saída?|Uma visita por estação já ajuda, se alguém regar entre uma e outra.
 Q É longe do Tauá?|São vizinhos. O contato é o mesmo.
-# Rocha|Rocha|no|Zona Norte|cerca
+# Rocha|Rocha|no|Zona Norte|
 T Jardineiro no Rocha, bairro do Rio | Casa e vila
 D Jardineiro no bairro do Rocha, Zona Norte do Rio, para casa antiga, vila e quintal: poda, limpeza, vasos e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas antigas e vilas do Rocha.
@@ -333,7 +333,7 @@ F reparos|Portão de madeira e banco de jardim antigos merecem lixa e verniz ant
 Q Planta encostada na parede causa umidade?|Pode causar, se tapar a ventilação e molhar a parede na rega. Afaste um pouco.
 Q Quintal comprido e escuro serve para quê?|Folhagem, banco e um caminho iluminado durante o dia. Grama ali não vai.
 Q Dividem o serviço em partes?|Sim. Mande fotos de cada trecho e diga qual é a prioridade.
-# Riachuelo|Riachuelo|no|Zona Norte|plantio
+# Riachuelo|Riachuelo|no|Zona Norte|
 T Jardineiro no Riachuelo, bairro do Rio | Casa
 D Jardineiro no bairro do Riachuelo, Zona Norte do Rio, para casa, vila e prédio: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e prédios do Riachuelo.
@@ -350,7 +350,7 @@ F manutencao|Em vila, uma visita mensal cuida da porta de todos por um valor div
 Q Que planta perfuma a entrada?|Jasmim é a mais lembrada. Precisa de apoio e poda para não tomar o corredor.
 Q Corredor com um metro de largura aceita planta?|Aceita na parede ou em jardineira estreita, deixando passagem livre.
 Q É a Rua Riachuelo do Centro?|Não. Aqui é o bairro do Riachuelo, na Zona Norte.
-# Vidigal|Vidigal|no|Zona Sul|vasos
+# Vidigal|Vidigal|no|Zona Sul|
 T Jardineiro no Vidigal, RJ | Laje, pousada e casa
 D Jardineiro no Vidigal para laje com vista, pousada, bar e casa: vasos, plantas para vento, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para lajes, casas e pousadas do Vidigal.
@@ -367,7 +367,7 @@ F manutencao|Pousada e bar: visita antes do fim de semana, com troca rápida do 
 Q Atendem bar e hospedagem?|Pode consultar com o horário de menor movimento.
 Q Como a terra sobe até a laje?|Em sacos pequenos, com ajuda local combinada. O acesso entra no orçamento.
 Q Palmeira em laje dá certo?|Em vento forte, é difícil. Prefira porte baixo.
-# Jacaré|Jacaré|no|Zona Norte|limpeza
+# Jacaré|Jacaré|no|Zona Norte|
 T Jardineiro no Jacaré, bairro do Rio | Casa e pátio
 D Jardineiro no bairro do Jacaré, Zona Norte do Rio, para casa, galpão, escola e prédio: limpeza, poda e canteiro. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, galpões e prédios do bairro do Jacaré.
@@ -384,7 +384,7 @@ F manutencao|Escola e empresa: visita com horário fechado e área isolada.
 Q Trepadeira em parede de galpão é permitida?|Precisa da autorização do dono da parede. Treliça afastada evita dano.
 Q Quintal ao lado de fábrica: posso plantar comida?|Em vaso ou canteiro elevado com terra nova é mais seguro.
 Q Atendem serviço em altura?|Só no alcance seguro a partir do chão ou de escada adequada.
-# Paquetá|Paquetá|em|Centro e arredores|manutencao
+# Paquetá|Paquetá|em|Centro e arredores|
 T Jardineiro em Paquetá, RJ | Casa de ilha e quintal
 D Jardineiro em Paquetá para casa, chácara e pousada da ilha: poda, plantio, grama e limpeza, com data combinada. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais da Ilha de Paquetá, com visita combinada com antecedência.
@@ -404,7 +404,7 @@ F limpeza|Combine onde fica a composteira. Levar sacos de volta na barca não fa
 Q Vocês vão até Paquetá?|Pode consultar. Depende da agenda, da barca e do tamanho do serviço.
 Q Vale juntar com vizinhos?|Vale muito. Dois ou três quintais no mesmo dia diluem o deslocamento.
 Q Posso podar a amendoeira da praia?|Não. Árvore pública é com a Prefeitura.
-# Cacuia|Cacuia|na|Zona Norte · Ilha do Governador|grama
+# Cacuia|Cacuia|na|Zona Norte · Ilha do Governador|
 T Jardineiro na Cacuia, Ilha do Governador, RJ
 D Jardineiro na Cacuia, na Ilha do Governador, para casa, vila e terreno perto da mata: grama, limpeza e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais da Cacuia, na Ilha do Governador.
@@ -452,7 +452,7 @@ Q Trepadeira levanta poeira e bicho para dentro de casa?|Com poda e distância d
 Q Morar perto da linha do trem atrapalha o plantio?|A vibração não costuma ser problema para vaso bem apoiado. Poeira e calor da parede pesam mais.
 X Sampaio e outros bairros, Diário do Rio|https://diariodorio.com/bairros-esquecidos-da-cidade-do-rio-parte-2/
 X Sampaio, Wikipedia|https://en.wikipedia.org/wiki/Sampaio,_Rio_de_Janeiro
-# Vasco da Gama|Vasco da Gama|no|Centro e arredores|manutencao
+# Vasco da Gama|Vasco da Gama|no|Centro e arredores|
 T Jardineiro no bairro Vasco da Gama, RJ | Casa
 D Jardineiro no bairro Vasco da Gama, em volta de São Januário, para casa, vila e galpão: poda, vasos e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas, vilas e galpões do bairro Vasco da Gama.
@@ -469,7 +469,7 @@ F limpeza|Material empilhado no quintal segura folha e água. Levante do chão.
 Q É serviço para o clube?|Não há vínculo com o clube. Esta página é para casas e empresas do bairro.
 Q Dia de jogo atrapalha?|Sim. Melhor marcar fora da programação do estádio.
 Q Atendem oficina e pequena empresa?|Sim, mediante consulta com fotos do pátio.
-# Água Santa|Água Santa|na|Zona Norte|limpeza
+# Água Santa|Água Santa|na|Zona Norte|
 T Jardineiro na Água Santa, RJ | Casa perto da mata
 D Jardineiro na Água Santa, ao pé da serra na Zona Norte do Rio, para casa e quintal: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas da Água Santa, ao pé da serra.
