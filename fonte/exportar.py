@@ -4,7 +4,7 @@ import json, pathlib, subprocess, tempfile
 from PIL import Image
 from artes import AQUI, ARTES, arte
 EST = AQUI/"estatico"; (EST/"artes").mkdir(exist_ok=True); FONE = json.loads((AQUI/"negocio.json").read_text("utf-8"))["telefone"]
-servicos = [s["id"] for s in json.loads((AQUI/"negocio.json").read_text("utf-8"))["servicos"]]
+servicos = [s["id"] for s in json.loads((AQUI/"negocio.json").read_text("utf-8"))["servicos"]] + ["hospitais"]
 for nome in ARTES:
     if not (EST/"fotos"/f"{nome}.webp").exists(): continue
     corpo = arte(nome, "" if nome in servicos else FONE, nome in servicos and servicos.index(nome) % 2, True, pronta=False)
