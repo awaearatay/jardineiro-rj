@@ -116,5 +116,109 @@
   "destaque": "do seu jardim.",
   "alt": "Jardineiro de bigode fotografa o quintal com o celular"
  },
- "hospitais": {"frase": "Hospital com jardim", "destaque": "bem cuidado.", "alt": "Jardineira de cabelo grisalho planta flores na entrada de um hospital"}
+ "hospitais": {
+  "frase": "Hospital com jardim",
+  "destaque": "bem cuidado.",
+  "alt": "Jardineira de cabelo grisalho planta flores na entrada de um hospital"
+ },
+ "jardineiro-jacarezinho": {
+  "frase": "Laje pequena,",
+  "destaque": "horta cheia.",
+  "alt": "Jardineira de cabelo afro planta cebolinha em uma horta vertical de canos na laje"
+ },
+ "jardineiro-honorio-gurgel": {
+  "frase": "Portão com flor,",
+  "destaque": "rua mais bonita.",
+  "alt": "Jardineiro de bigode guia uma trepadeira florida no arco do portão"
+ },
+ "jardineiro-coelho-neto": {
+  "frase": "Quintal cheiroso",
+  "destaque": "perto do varal.",
+  "alt": "Jardineira de trança poda alecrim e lavanda ao lado do varal"
+ },
+ "jardineiro-campinho": {
+  "frase": "Folha limpa,",
+  "destaque": "casa mais verde.",
+  "alt": "Jardineiro de dreadlocks lava as folhas de um arbusto na frente da casa"
+ },
+ "jardineiro-cavalcanti": {
+  "frase": "Muda bem plantada",
+  "destaque": "no alto.",
+  "alt": "Jardineiro grisalho ajeita a terra em volta de uma muda, com vista para os telhados"
+ },
+ "jardineiro-jardim-bangu": {
+  "frase": "Sombra e água",
+  "destaque": "para os pássaros.",
+  "alt": "Jardineira de cabelo branco enche um bebedouro de aves junto de uma pitangueira"
+ },
+ "jardineiro-mangueira": {
+  "frase": "Primavera rosa",
+  "destaque": "na laje.",
+  "alt": "Jardineiro de cabelo cacheado planta uma primavera em vaso de barro na laje"
+ },
+ "jardineiro-mariopolis": {
+  "frase": "Mato baixo,",
+  "destaque": "divisa segura.",
+  "alt": "Jardineira com equipamento de proteção roça o capim junto ao muro"
+ },
+ "jardineiro-rocinha": {
+  "frase": "Planta no alto,",
+  "destaque": "passagem livre.",
+  "alt": "Jardineiro pendura uma samambaia na parede de um beco colorido"
+ },
+ "jardineiro-benfica": {
+  "frase": "Muda boa",
+  "destaque": "se escolhe de perto.",
+  "alt": "Jardineira escolhe mudas floridas em um mercado de plantas"
+ },
+ "jardineiro-costa-barros": {
+  "frase": "Canteiro firme",
+  "destaque": "na ladeira.",
+  "alt": "Jardineiro de chapéu encaixa pedras na borda de um canteiro inclinado"
+ },
+ "jardineiro-barros-filho": {
+  "frase": "Divisa verde,",
+  "destaque": "terreno limpo.",
+  "alt": "Jardineira planta uma fila de arbustos junto ao muro de um galpão"
+ },
+ "jardineiro-acari": {
+  "frase": "Vaso no alto,",
+  "destaque": "longe da água.",
+  "alt": "Jardineiro de chapéu de pano arruma vasos de ervas em uma prateleira na escada"
+ },
+ "jardineiro-sampaio": {
+  "frase": "Corredor estreito,",
+  "destaque": "planta em pé.",
+  "alt": "Jardineira ruiva amarra um maracujazeiro na treliça do corredor"
+ },
+ "jardineiro-tomas-coelho": {
+  "frase": "Pouco tempo,",
+  "destaque": "vaso bonito.",
+  "alt": "Jardineiro de óculos espalha casca de pinus em um vaso grande"
+ },
+ "jardineiro-ilha-pura": {
+  "frase": "Varanda alta",
+  "destaque": "com verde e vista.",
+  "alt": "Jardineira prepara um vaso baixo na varanda, com lagoa e montanhas ao fundo"
+ },
+ "jardineiro-catete": {
+  "frase": "Pátio de sobrado",
+  "destaque": "cheio de folhas.",
+  "alt": "Jardineiro de cabelo branco borrifa água em uma costela-de-adão no pátio"
+ },
+ "jardineiro-tubiacanga": {
+  "frase": "Quintal de areia,",
+  "destaque": "coqueiro no pé.",
+  "alt": "Jardineiro planta um coqueiro-anão no quintal de areia, com barcos ao fundo"
+ },
+ "jardineiro-vila-militar": {
+  "frase": "Gramado com",
+  "destaque": "borda perfeita.",
+  "alt": "Jardineira de tranças acerta a borda do gramado junto à calçada"
+ },
+ "jardineiro-aldeia-campista": {
+  "frase": "Mais flores na janela",
+  "destaque": "da sua vila.",
+  "alt": "Jardineira de cabelo grisalho planta flores em uma jardineira de janela"
+ }
 }

@@ -16,7 +16,7 @@ F cerca|Pé de fruta ganha poda de limpeza: galho seco, cruzado e doente.
 Q Vocês desmontam galinheiro ou cobertura velha?|Estrutura leve de jardim pode ser avaliada por foto. Telhado e alvenaria, não.
 Q Esterco de galinha serve de adubo?|Só bem curtido. Fresco, queima a raiz.
 Q Fazem visita em dia útil?|Sim, e outros dias dependem da agenda.
-# Aldeia Campista|Aldeia Campista|na|Zona Norte|vasos
+# Aldeia Campista|Aldeia Campista|na|Zona Norte|
 T Jardineiro na Aldeia Campista, RJ | Vila e prédio
 D Jardineiro na Aldeia Campista, entre Andaraí, Tijuca e Vila Isabel, para vila, casa e prédio: vasos, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para vilas, casas e prédios da Aldeia Campista.
@@ -34,6 +34,21 @@ F plantio|Canteiro do portão comum: planta resistente e rega combinada.
 Q A Aldeia Campista é qual bairro no endereço?|Em geral Andaraí, Tijuca ou Vila Isabel. Mande a rua e o número.
 Q Podem orçar a vila inteira?|Podem. Conte as casas, a área comum e onde há torneira.
 Q E se um vizinho não quiser participar?|O serviço fica só nas partes de quem autorizou.
+B Fábrica, vila operária e crônica
+t O bairro começou no fim do século XIX, com a fábrica de tecidos Confiança, fundada em 1885, e as casas dos seus trabalhadores. Foi para lá que Nelson Rodrigues veio morar em 1916, com quatro anos, na Rua Alegre. As lembranças dessa vizinhança aparecem em boa parte do que ele escreveu.
+t Hoje a área se divide entre Vila Isabel, Andaraí, Tijuca e Maracanã. O Rio Joana ainda corre ali, entre as pistas da Rua Maxwell.
+B Jardineira de janela que não dá problema
+t Escolha a peça com furo e bandeja, de vinte centímetros de fundo no mínimo. Prenda em suporte de ferro fixado na parede, pelo lado de dentro da vila e nunca sobre passagem de carro. Faça camadas: argila expandida, manta e terra leve.
+t Sol da manhã combina com gerânio e vinca. Sol forte da tarde pede onze-horas e cravo-de-defunto anão. Na sombra, begônia. Plante três mudas por jardineira de meio metro. Parece pouco no primeiro dia e fica cheio em dois meses.
+B Combinado entre vizinhos, por escrito
+t Uma folha resolve: quem paga, quem rega em cada semana, que planta não pode entrar por causa de criança ou animal, e o que acontece quando alguém viaja. Deixe junto da torneira. Vila que combina antes gasta menos e briga menos.
+B Parede antiga e umidade
+t Muita casa daquela época foi feita com tijolo maciço e reboco de cal, que absorve água. Canteiro encostado nela, regado todo dia, vira mancha na sala. Deixe um palmo de folga com brita, ou use vaso. Hera e unha-de-gato agarram no reboco e saem arrancando pedaço: prefira trepadeira em treliça solta.
+Q Que flor fica bonita o ano todo na janela?|Vinca e begônia florescem por muitos meses. Troque as mudas cansadas uma vez por ano. A vinca é tóxica se for comida.
+Q Vila com casa preservada pode pôr jardineira?|Pode haver regra sobre a fachada. Consulte o órgão de patrimônio antes de furar.
+X Nelson Rodrigues e a Aldeia Campista, PUC-Rio|https://www.maxwell.vrac.puc-rio.br/30150/30150_4.PDF
+X Aldeia Campista, Wikipedia|https://en.wikipedia.org/wiki/Aldeia_Campista
+X Origem dos bairros, Diário do Rio|https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/
 # Bairro de Fátima|Bairro de Fátima|no|Centro e arredores|vasos
 T Jardineiro no Bairro de Fátima, Centro do RJ
 D Jardineiro no Bairro de Fátima, no Centro do Rio, para apartamento, prédio e sobrado: vasos, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
@@ -228,7 +243,7 @@ F reparos|Painel de madeira para pendurar vaso: fixação conforme a regra do pr
 Q Fica em São Paulo?|Não. É a Cidade Jardim da Barra Olímpica, no Rio de Janeiro.
 Q Fazem a varanda completa em um dia?|Muitas vezes sim, quando medidas, plantas e vasos são definidos antes.
 Q Posso furar a parede da varanda?|Consulte o manual do imóvel. Há paredes que não podem ser furadas.
-# Ilha Pura|Ilha Pura|na|Zona Sudoeste|vasos
+# Ilha Pura|Ilha Pura|na|Zona Sudoeste|
 T Jardineiro na Ilha Pura, RJ | Varanda e cobertura
 D Jardineiro na Ilha Pura, na Barra Olímpica, RJ, para varanda gourmet, cobertura e apartamento: vasos e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para varandas, coberturas e apartamentos da Ilha Pura.
@@ -245,6 +260,20 @@ F plantio|Andar alto: muda mais jovem se adapta melhor ao vento que planta adult
 Q Vaso perto do guarda-corpo é perigoso?|É. Deixe no piso, afastado, e nunca apoiado no parapeito.
 Q Quantos quilos a varanda suporta?|Essa informação está no manual do imóvel. Some terra molhada, vaso e planta.
 Q Cuidam enquanto eu viajo?|Sim, com visitas marcadas e autorização na portaria.
+B Um parque com assinatura
+t O bairro foi construído para ser a Vila dos Atletas em 2016. No centro ficou um parque de pouco mais de 72 mil metros quadrados, com lagos e paisagismo do escritório Burle Marx. Ele recebe eventos gratuitos, como o festival de música e a programação do Dia das Crianças. Fora dessas datas, confirme o acesso.
+t Para a sua varanda, o parque é um mostruário. Repare nos grupos grandes de uma mesma planta, que é um traço conhecido de Burle Marx. Cinco vasos iguais juntos têm mais presença que cinco espécies diferentes espalhadas.
+B Peso, vento e guarda-corpo
+t Três números antes de comprar vaso: a carga que a varanda suporta, que está no manual do proprietário, a altura do guarda-corpo e a distância até o ralo. Vaso perto do guarda-corpo também vira degrau para criança. Deixe os maiores junto à parede do apartamento.
+t Prefira vaso baixo e largo, que não tomba. Em vento forte, planta alta em vaso leve age como vela de barco. Nada de peça solta em mureta, nem por uma tarde.
+B Varanda envidraçada muda a planta
+t Com o vidro fechado, a temperatura sobe e o ar para. Suculenta e pata-de-elefante aguentam. Samambaia resseca. Abra uma folha do vidro todos os dias e afaste as plantas uns vinte centímetros dele. Se a varanda pega sol da tarde, uma cortina rolô clara evita folha queimada.
+B Regra do condomínio primeiro
+t Antes de instalar gancho, treliça ou irrigação, leia a convenção. Alguns condomínios limitam furo no teto, cor de vaso visto da rua e horário de serviço. Mande as regras junto com as fotos, e o orçamento já sai dentro delas.
+Q Dá para ter árvore pequena na varanda?|Jabuticabeira em vaso é possível se a carga permitir e houver sol. Exige rega quase diária.
+Q A água da rega pode descer pela fachada?|Não deve. Use prato, regue por partes e mantenha o ralo limpo.
+X Revista Ilha Pura, edição 2|https://ilhapura.com.br/assets/docs/revistas/revista-edicao2.pdf
+X Programação do Parque Ilha Pura, Sopa Cultural|https://sopacultural.com/parque-ilha-pura-na-barra-olimpica-entra-no-clima-do-dia-das-criancas-com-programacao-infantil-gratuita/
 # Centro Metropolitano|Centro Metropolitano|no|Zona Sudoeste|manutencao
 T Jardineiro no Centro Metropolitano, Barra, RJ
 D Jardineiro no Centro Metropolitano, na Barra Olímpica, RJ, para prédio comercial, sala e condomínio: vasos e poda. WhatsApp (21) 97202-5533.
@@ -525,7 +554,7 @@ F vasos|Vaso escuro no sol cozinha a raiz. Prefira claro ou use capa.
 Q Quantas vezes por semana regar no verão?|Observe a grama: se a pegada fica marcada, está com sede.
 Q Corte à tarde não faz barulho demais?|Combine o horário conforme a regra do lugar e os vizinhos.
 Q Atendem Bangu inteiro?|Sim, mediante agenda. Informe rua e referência.
-# Jardim Bangu|Jardim Bangu|no|Zona Oeste|cerca
+# Jardim Bangu|Jardim Bangu|no|Zona Oeste|
 T Jardineiro no Jardim Bangu, RJ | Casa e quintal
 D Jardineiro no Jardim Bangu, perto da Avenida Brasil, RJ, para casa, quintal e terreno: poda, limpeza e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais do Jardim Bangu.
@@ -542,7 +571,22 @@ F limpeza|Bebedouro de ave precisa de troca diária, por causa do mosquito.
 Q Qual a época dos ninhos?|Muitas aves fazem ninho na primavera e no verão. Confira antes de cada poda.
 Q Passarinho estraga a horta?|Pode bicar folha nova. Tela leve por algumas semanas resolve.
 Q Atendem perto da Avenida Brasil?|Sim, mediante consulta com o endereço.
-# Mariópolis|Mariópolis|em|Zona Norte|limpeza
+B O calor daqui tem explicação
+t A região de Bangu fica num vale entre dois maciços, o do Gericinó ao norte e o da Pedra Branca ao sul. Um estudo sobre o clima do bairro cita 43,1 °C registrados em Bangu em 14 de janeiro de 1984. Aponta também o que piora a sensação: 55% dos quintais totalmente cimentados e 41% das coberturas em laje de concreto.
+t Na mesma pesquisa, 74% dos moradores entrevistados disseram sentir falta de espaço verde. O quintal é o pedaço desse problema que está na sua mão.
+B Sombra primeiro, flor depois
+t Plante a árvore a oeste da casa, do lado do sol da tarde. É essa parede que esquenta o quarto à noite. Uma análise do WRI Brasil calcula que arborizar melhora o conforto térmico em algo entre 2 °C e 8 °C, conforme o lugar.
+t Se não cabe árvore, uma trepadeira em treliça afastada um palmo da parede já faz sombra e deixa o ar correr. Se o piso é todo de cimento, abrir uma faixa de terra junto ao muro ajuda a chuva a entrar.
+B Regar no Jardim Bangu em janeiro
+t Regue antes das oito da manhã ou depois que o sol baixar. Molhe a terra, não a folha. Vaso preto no sol cozinha a raiz: pinte de claro ou ponha dentro de outro vaso. Grama pode ficar mais alta no verão, porque a própria folha sombreia o solo.
+t Sinal de sede é folha murcha de manhã cedo. Murchar ao meio-dia e voltar à noite é defesa da planta contra o calor, e mais água nem sempre é a resposta.
+B Água para as aves, sem mosquito
+t Bacia rasa, à sombra, longe de onde o gato se esconde. Esfregue as bordas ao trocar a água, porque é ali que o ovo do mosquito gruda. Se vai viajar, vire a bacia.
+Q Que árvore dá sombra em quintal pequeno?|Pitangueira e resedá são de porte contido. Antes de escolher, meça a distância até o muro, a fossa e a fiação.
+Q Pode trabalhar no quintal em dia de muito calor?|O melhor é começar cedo e parar nas horas mais quentes. Isso vale para as pessoas e para as mudas.
+X Conforto térmico em Bangu, Unicamp|https://ocs.ige.unicamp.br/ojs/sbgfa/article/view/2388/2280
+X Arborização e calor, Brasil de Fato|https://www.brasildefato.com.br/2026/12/26/arborizacao-ajuda-a-reduzir-calor-extremo-nas-cidades-em-ate-8c/
+# Mariópolis|Mariópolis|em|Zona Norte|
 T Jardineiro em Mariópolis, RJ | Casa e quintal
 D Jardineiro em Mariópolis, entre Anchieta e o Gericinó, RJ, para casa, quintal e terreno: limpeza, plantio e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Mariópolis, na região de Anchieta.
@@ -560,6 +604,20 @@ F grama|Capim que chega pelo vento sai fácil quando pequeno. Uma volta por sema
 Q O que fazer se pegar fogo no mato?|Ligue 193. Não tente apagar sozinho.
 Q Podem limpar atrás do meu muro?|Só se a área for sua ou houver autorização.
 Q Mariópolis aparece no GPS?|Em geral como Anchieta ou Parque Anchieta. Mande a localização.
+B A nascente do rio está logo ali
+t O Rio Pavuna nasce na área militar do Gericinó, na divisa entre Anchieta, Realengo e Nilópolis, e passa ao lado de Mariópolis ainda no começo do caminho. O que cai no quintal daqui, de óleo a veneno de mato, viaja para muita gente rio abaixo.
+t Por isso, junto da água a limpeza deve ser manual ou com roçadeira, sem herbicida, e a vegetação da margem fica. Ela segura o barranco, e margem de rio é área protegida por lei.
+B O parque ao lado, reconhecido em lei
+t O Parque Natural Municipal do Gericinó pertence a Nilópolis e fica dentro da área de proteção Gericinó-Mendanha. Em julho de 2025, uma lei estadual o declarou patrimônio cultural e paisagístico do Rio de Janeiro. Veja horário e entrada com o parque antes de ir, porque a área vizinha é campo de instrução do Exército e não é passeio.
+B Como fazer a faixa limpa junto ao muro
+t Roce em duas passadas: uma alta, para enxergar pedra, arame e bicho, e outra baixa. Junte o capim seco e tire dali no mesmo dia, porque monte seco é o que pega fogo. Não queime: fumaça e faísca vão com o vento, e queimar mato é infração ambiental.
+t Entre maio e setembro, quando chove menos, a volta deve ser mensal. No verão o capim cresce mais, mas a terra molhada diminui o risco de fogo.
+B Roçadeira não é brinquedo
+t Pedra lançada pela lâmina atravessa a rua. Quem opera precisa de óculos, protetor de ouvido, perneira e botina. Quem não está trabalhando fica a pelo menos quinze metros, e cachorro fica preso. Se o terreno tem muito entulho escondido, a primeira etapa é com enxada e mão.
+Q Encontrei uma cobra no quintal. E agora?|Afaste as pessoas e os animais, não tente matar nem pegar, e ligue para os Bombeiros no 193.
+Q Por que não passar veneno e acabar logo com o mato?|Porque ele pode chegar ao rio, aos animais e à horta. Corte, cobertura do solo e plantio resolvem sem isso.
+X Curiosidades de Anchieta, Diário do Rio|https://diariodorio.com/curiosidades-sobre-anchieta/index.html
+X Lei do Parque do Gericinó, Diário do Rio|https://diariodorio.com/parque-do-gericino-e-declarado-patrimonio-cultural-e-paisagistico-de-natureza-imaterial-do-estado-do-rio/
 # Vilar Carioca|Vilar Carioca|no|Zona Oeste|plantio
 T Jardineiro no Vilar Carioca, Inhoaíba, RJ
 D Jardineiro no Vilar Carioca, entre Inhoaíba e Campo Grande, RJ, para casa e quintal: plantio, limpeza, grama e vasos. WhatsApp (21) 97202-5533.
@@ -577,7 +635,7 @@ F vasos|Rosa em vaso fundo, com seis horas de sol e sem molhar a flor.
 Q Por que meu maracujá não dá fruto?|Pode faltar sol ou polinização. A mamangava ajuda, e dá para polinizar com a mão.
 Q Rosa aguenta o calor da Zona Oeste?|Aguenta, com rega cedo e espécie de jardim. A flor dura menos no verão.
 Q Como explico meu endereço?|Mande a localização pelo WhatsApp e uma foto da frente.
-# Tubiacanga|Tubiacanga|em|Zona Norte · Ilha do Governador|vasos
+# Tubiacanga|Tubiacanga|em|Zona Norte · Ilha do Governador|
 T Jardineiro em Tubiacanga, Ilha do Governador
 D Jardineiro em Tubiacanga, na Ilha do Governador, RJ, para casa, quintal e frente de praia: vasos, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Tubiacanga.
@@ -594,6 +652,20 @@ F plantio|Quintal de areia escura: coqueiro anão, pimenta e boldo pegam com fac
 Q Vão até Tubiacanga?|Mediante consulta. O serviço completo em um dia compensa mais a viagem.
 Q Alga de praia serve de adubo?|Só bem lavada e misturada, e nunca de local poluído. Na dúvida, não use.
 Q O vento derruba os vasos. Que fazer?|Vaso baixo e largo, em grupo, encostado na parede.
+B Uma vila que mudou de praia
+t Tubiacanga não nasceu onde está. Os antigos moradores viviam junto à Praia de São Bento, perto do começo da Estrada do Galeão, e foram para a ponta da Ilha com a expansão do aeroporto, no fim dos anos 1940. Hoje a vizinha é a cabeceira da pista mais nova, e há até ponto conhecido entre quem fotografa avião.
+B Planta que aguenta sal e vento
+t Quem está de frente para a baía recebe maresia. Coqueiro-anão, clúsia, pitangueira e abacaxi-roxo suportam bem. Hortênsia e azaleia, não. Nas primeiras semanas, proteja a muda com uma tela do lado do vento e lave as folhas com água doce depois de ventania.
+t O coqueiro parece fácil e engana. Mesmo o anão ocupa uns cinco metros de copa. Longe de telhado, fio e lugar de descanso, por causa do coco que cai.
+B Quintal de areia tem solução
+t Areia pura não guarda água nem adubo. Abra a cova maior que o normal, misture composto e forre o fundo com folhas ou casca de coco. Regue pouco e mais vezes. Para horta, é mais simples usar caixa elevada, com terra trazida de fora.
+t Não busque terra nem areia na beira da baía. Além de salgada, ela pode estar contaminada.
+B Mangue não é mato
+t Há trecho de mangue na praia de Tubiacanga. Raiz para fora, lama e cheiro forte são normais, é assim que ele funciona, e é ali que muito peixe e caranguejo começa a vida. Manguezal é protegido por lei: não se corta, não se aterra e não se limpa como quintal. O que se pode fazer é não deixar o lixo e a poda chegarem lá.
+Q Coqueiro em vaso dá certo?|Só por um tempo, como planta ornamental. Para crescer e dar coco, precisa ir para o chão.
+Q O barulho ou o vento dos aviões atrapalha o jardim?|O que mais pesa ali é o vento da baía com sal. A escolha das espécies resolve a maior parte.
+X Tubiacanga, I Love Rio|https://iloverio.com/rio-de-janeiro-neighborhoods-copacabana-ipanema-leblon-bairros-guide/unofficial-neighborhoods/rio-de-janeiro-neighborhoods-tubiacanga-unofficial-sub-bairro.htm
+X Tubiacanga, Wikipédia|https://pt.wikipedia.org/wiki/Tubiacanga
 # Silvestre|Silvestre|no|Centro e arredores|cerca
 T Jardineiro no Silvestre, Santa Teresa, RJ | Casa
 D Jardineiro no Silvestre, no alto de Santa Teresa, RJ, para casarão, jardim de encosta e pátio: poda, vasos e limpeza. WhatsApp (21) 97202-5533.
