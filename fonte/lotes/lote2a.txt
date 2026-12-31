@@ -18,7 +18,7 @@ F reparos|Deck de piscina, cerca de madeira e ponto de irrigação sofrem com so
 Q Atendem sítio e condomínio em Vargem Pequena?|Pode consultar os dois. No condomínio, avise a regra de entrada e o horário de barulho. No sítio, mande a localização e o tamanho da área.
 Q O que plantar em volta da piscina?|Prefira planta que solta pouca folha e não tem espinho. Deixe uma distância da borda para a raiz e para a limpeza.
 Q Meu terreno encharca. Dá para ter gramado?|Depende de quanto tempo a água fica. Às vezes basta corrigir o nível e fazer uma vala rasa. Mande foto logo depois da chuva.
-# Camorim|Camorim|no|Zona Sudoeste|limpeza
+# Camorim|Camorim|no|Zona Sudoeste|
 T Jardineiro no Camorim, RJ | Casas perto da mata
 D Jardineiro no Camorim para casas junto da mata e condomínios: limpeza de quintal, poda e plantio de sombra. Orçamento no WhatsApp (21) 97202-5533.
 C Jardineiro para quem mora no Camorim, entre a Estrada dos Bandeirantes e a floresta.
@@ -99,7 +99,7 @@ F grama|Debaixo de árvore grande a grama falha. Vale parar o gramado na linha d
 Q Atendem vila de casas na Taquara?|Pode consultar. Se várias casas quiserem no mesmo dia, mande as fotos juntas para um orçamento só.
 Q Quem recolhe as folhas da minha mangueira?|A limpeza do quintal pode incluir juntar e ensacar. Diga o volume aproximado e se há lugar para deixar até a coleta.
 Q Quantas visitas um condomínio pequeno precisa?|Depende da área de grama e da estação. No calor cresce mais. Com fotos dá para propor um intervalo e ajustar depois.
-# Pechincha|Pechincha|no|Zona Sudoeste|plantio
+# Pechincha|Pechincha|no|Zona Sudoeste|
 T Jardineiro no Pechincha, RJ | Quintal e prédio
 D Jardineiro no Pechincha, em Jacarepaguá, para prédio com jardim, casa e varanda: plantio, vasos e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios baixos, casas e varandas do Pechincha.
@@ -119,7 +119,7 @@ F cerca|Arbusto encostado na grade precisa de poda leve e frequente para não av
 Q O jardim do prédio está todo misturado. Precisa arrancar tudo?|Raramente. Dá para manter o que está saudável, repetir as melhores e tirar o que está doente ou fora do lugar.
 Q Qual o melhor mês para plantar no Pechincha?|Com rega garantida, dá para plantar em boa parte do ano. Dias menos quentes ajudam a muda a pegar.
 Q Preciso falar com o síndico antes?|Sim, para área comum. O pedido já com aprovação e foto do local agiliza o orçamento.
-# Tanque|Tanque|no|Zona Sudoeste|limpeza
+# Tanque|Tanque|no|Zona Sudoeste|
 T Jardineiro no Tanque, Jacarepaguá, RJ | Poda e limpeza
 D Jardineiro no Tanque, em Jacarepaguá, para quintal em ladeira, casa e terreno: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e terrenos do Tanque, na passagem entre duas serras.
@@ -139,7 +139,7 @@ F reparos|Degrau de madeira solto e cerca caída viram risco em quintal inclinad
 Q Limpam terreno fechado há anos?|Pode pedir avaliação. Envie foto de vários ângulos e diga se há entulho, buraco ou poço, porque isso muda o preparo.
 Q O mato volta quanto tempo depois?|Depende da chuva e do que fica no lugar. Terra nua fecha de novo depressa. Forração ou grama reduz o retorno.
 Q Usam veneno para matar mato?|O serviço combinado é de corte, retirada e plantio. Produto químico não faz parte da oferta.
-# Anil|Anil|no|Zona Sudoeste|cerca
+# Anil|Anil|no|Zona Sudoeste|
 T Jardineiro no Anil, Jacarepaguá, RJ | Casa e condomínio
 D Jardineiro no Anil, em Jacarepaguá, para casa e condomínio: cerca viva, grama e jardim de entrada. Mande fotos no WhatsApp (21) 97202-5533.
 C Jardineiro para as casas e condomínios do Anil, aos pés da Pedra da Panela.
@@ -159,7 +159,7 @@ F vasos|Um par de vasos iguais na porta resolve a entrada sem canteiro. Escolha 
 Q Cachorro estraga a grama. Tem solução?|Reservar um caminho de pedra onde ele já passa e regar logo após o xixi ajuda. Trechos gastos podem receber placa nova.
 Q Podam cerca viva de condomínio no Anil?|Pode consultar. Diga metros, altura e se a poda é dos dois lados.
 Q Minha terra vive molhada. O que faço?|Mostre onde junta água. Dá para subir o canteiro ou trocar por espécies que gostam de umidade.
-# Curicica|Curicica|em|Zona Sudoeste|vasos
+# Curicica|Curicica|em|Zona Sudoeste|
 T Jardineiro em Curicica, RJ | Quintal, laje e prédio
 D Jardineiro em Curicica, Jacarepaguá, para quintal pequeno, laje, casa de festa e prédio: vasos, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para quintal, laje e área de piscina em Curicica.
@@ -179,7 +179,7 @@ F reparos|Tábua solta em volta da piscina machuca. Conte quantas são e fotogra
 Q Dá para ter planta em volta de piso todo cimentado?|Dá, com vaso, jardineira ou um corte de piso feito por profissional de obra. O plantio entra depois.
 Q Posso marcar limpeza antes de uma festa?|Pode, conforme a agenda. Peça com alguns dias de folga para sobrar tempo de ajustar.
 Q Trepadeira estraga o muro?|Algumas se agarram e soltam a pintura. Com fio ou treliça, a planta sobe sem encostar.
-# Praça Seca|Praça Seca|na|Zona Sudoeste|manutencao
+# Praça Seca|Praça Seca|na|Zona Sudoeste|
 T Jardineiro na Praça Seca, RJ | Casa, vila e prédio
 D Jardineiro na Praça Seca, no Rio, para casa, vila e prédio com canteiro: poda, limpeza e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas, vilas e prédios da Praça Seca.
@@ -199,7 +199,7 @@ F plantio|No fundo do quintal, uma frutífera de porte pequeno cabe onde a mangu
 Q Galho encostado no fio: vocês cortam?|Não. Planta em contato com a rede elétrica é caso da companhia de luz. Não tente podar.
 Q Meu quintal só tem um corredor. Vale a pena plantar?|Vale. Faixa de trinta centímetros já recebe forração ou trepadeira. Mande a medida e o horário do sol.
 Q Fazem só a poda, sem manutenção?|Pode pedir serviço avulso. Diga quantas plantas são e a altura de cada uma.
-# Vila Valqueire|Vila Valqueire|em|Zona Sudoeste|plantio
+# Vila Valqueire|Vila Valqueire|em|Zona Sudoeste|
 T Jardineiro em Vila Valqueire, RJ | Jardim de casa
 D Jardineiro em Vila Valqueire para jardim de frente, quintal e piscina: canteiro florido, grama e cerca viva. WhatsApp (21) 97202-5533.
 C Jardineiro para o bairro das ruas com nome de flor: canteiro, grama e poda em Vila Valqueire.
@@ -261,7 +261,7 @@ F plantio|Pomar novo precisa de distância entre as mudas. O espaço que hoje so
 Q Moro na Freguesia ou na Taquara. Uso esta página?|Há páginas próprias para esses bairros, com ruas e praças de lá. O WhatsApp é o mesmo.
 Q Vão até rua de terra?|Mande a localização e uma foto do acesso. Em dia de chuva a data pode precisar mudar.
 Q Fazem roçada de terreno grande?|Pode pedir avaliação com metragem, inclinação e altura do mato. Área protegida e árvore seguem regra própria.
-# Jardim Sulacap|Jardim Sulacap|no|Zona Oeste|grama
+# Jardim Sulacap|Jardim Sulacap|no|Zona Oeste|
 T Jardineiro no Jardim Sulacap, RJ | Casas com jardim
 D Jardineiro no Jardim Sulacap para casa com jardim de frente, quintal e piscina: grama, poda e canteiro. WhatsApp (21) 97202-5533.
 C Jardineiro para as casas do Jardim Sulacap, com gramado na frente e serra ao fundo.
@@ -302,7 +302,7 @@ F reparos|Cerca de divisa em terreno grande cai aos poucos. Conte os mourões to
 Q O deslocamento até Guaratiba muda o orçamento?|Pode mudar, porque o bairro é muito extenso. Mande a localização e tente juntar serviços no mesmo dia.
 Q Meu terreno faz fundo com o mangue. Posso limpar até a beira?|Não. Mangue é área protegida. O serviço fica na parte já ocupada do lote.
 Q Fazem visita mensal em sítio?|Pode consultar. Diga a área gramada, quantas frutíferas há e se alguém recebe a equipe.
-# Pedra de Guaratiba|Pedra de Guaratiba|em|Zona Oeste|plantio
+# Pedra de Guaratiba|Pedra de Guaratiba|em|Zona Oeste|
 T Jardineiro em Pedra de Guaratiba, RJ | Beira da baía
 D Jardineiro em Pedra de Guaratiba para casa de veraneio, quintal e jardim perto da baía: plantio, grama e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais na beira da Baía de Sepetiba.
@@ -322,7 +322,7 @@ F grama|Em solo arenoso a grama seca rápido. Menos área gramada e mais forraç
 Q Cuidam do jardim quando estou fora?|Pode combinar visitas com fotos do antes e do depois pelo WhatsApp. É preciso alguém para dar acesso.
 Q Que planta dá sombra rápida sem estragar o muro?|Pergolado com trepadeira costuma cobrir antes que uma árvore cresça, e a raiz é mais fácil de controlar.
 Q Posso usar areia da praia no jardim?|Não. Tem sal e a retirada é irregular. Use areia lavada comprada em loja, misturada com composto.
-# Barra de Guaratiba|Barra de Guaratiba|em|Zona Oeste|plantio
+# Barra de Guaratiba|Barra de Guaratiba|em|Zona Oeste|
 T Jardineiro em Barra de Guaratiba, RJ | Jardim tropical
 D Jardineiro em Barra de Guaratiba para casa de praia, terreno em encosta e jardim tropical: plantio, poda e limpeza. WhatsApp (21) 97202-5533.
 C Jardineiro para quem vive no bairro do Sítio Roberto Burle Marx e quer um jardim tropical de verdade.
@@ -342,7 +342,7 @@ F limpeza|Folha de palmeira seca pesa e corta. Combine antes o corte e a retirad
 Q Quero um jardim no estilo do Burle Marx. Por onde começo?|Por poucas espécies, em manchas grandes, e pelo sol de cada canto. Mande foto do espaço e de um jardim de que você gosta.
 Q Posso trazer muda da mata para o quintal?|Não. Retirar planta de área protegida é proibido. Compre em viveiro, onde a muda já vem adaptada ao vaso.
 Q Plantas tropicais dão muito trabalho?|Depois de firmes, pedem retirada de folha velha e divisão das touceiras. O começo, com rega, é a fase que mais exige.
-# Santa Cruz|Santa Cruz|em|Zona Oeste|limpeza
+# Santa Cruz|Santa Cruz|em|Zona Oeste|
 T Jardineiro em Santa Cruz, RJ | Casa, quintal e terreno
 D Jardineiro em Santa Cruz, no Rio de Janeiro, para quintal, terreno e condomínio: limpeza, grama e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para quintais, terrenos e condomínios de Santa Cruz, no extremo oeste do Rio.
@@ -362,7 +362,7 @@ F plantio|Horta de quintal começa com um canteiro só, perto da torneira, que v
 Q É Santa Cruz do Rio mesmo?|Sim, o bairro da Zona Oeste do Rio de Janeiro, perto de Paciência e Sepetiba.
 Q Limpam terreno para venda?|Pode pedir. Envie foto da frente e do fundo, a metragem e se existe muro ou portão.
 Q Podam pé de fruta?|Poda leve de frutífera de quintal pode ser avaliada por foto. Árvore grande ou remoção depende de autorização.
-# Sepetiba|Sepetiba|em|Zona Oeste|limpeza
+# Sepetiba|Sepetiba|em|Zona Oeste|
 T Jardineiro em Sepetiba, RJ | Quintal e casa de praia
 D Jardineiro em Sepetiba para quintal, casa perto da praia e terreno: limpeza, plantio e reparo de cerca. WhatsApp (21) 97202-5533.
 C Jardineiro para casas e quintais de Sepetiba, na beira da baía.
@@ -382,7 +382,7 @@ F limpeza|Junte o que é para guardar em um canto. O restante sai mais rápido e
 Q Que árvore pequena serve para sombra no quintal?|Depende da distância da casa e do cano. Mande as medidas. Escolha pela copa adulta e não pela muda.
 Q Vocês trocam o alambrado inteiro?|Pode pedir avaliação do trecho no jardim. Informe metros, altura e se os mourões ainda estão firmes.
 Q A terra do meu quintal parece areia. Precisa trocar?|Não toda. Misturar composto só onde vai plantar e cobrir o solo já ajuda muito.
-# Bangu|Bangu|em|Zona Oeste|manutencao
+# Bangu|Bangu|em|Zona Oeste|
 T Jardineiro em Bangu, RJ | Quintal, grama e sombra
 D Jardineiro em Bangu para quintal, casa e condomínio: grama, plantas de sombra, poda e limpeza no calor do bairro. WhatsApp (21) 97202-5533.
 C Jardineiro em Bangu para deixar o quintal verde e mais fresco, mesmo no verão.
@@ -403,7 +403,7 @@ F vasos|Vaso preto no piso quente cozinha a raiz. Suporte com pé e vaso claro j
 Q Qual planta aguenta o calor de Bangu?|Espécie de sol pleno e folha firme, com raiz já formada. Evite muda delicada no alto do verão.
 Q Grama sintética é melhor aqui?|Ela esquenta bastante no sol. Se a ideia é refrescar, planta viva ou forração cumpre melhor a função.
 Q Atendem Bangu inteiro?|O bairro é grande. Mande o nome da rua ou um ponto de referência para confirmar o dia.
-# Realengo|Realengo|em|Zona Oeste|grama
+# Realengo|Realengo|em|Zona Oeste|
 T Jardineiro em Realengo, RJ | Casa, vila e quintal
 D Jardineiro em Realengo para quintal, vila de casas e condomínio: corte de grama, poda e limpeza de terreno. WhatsApp (21) 97202-5533.
 C Jardineiro para quintais, vilas e condomínios de Realengo.
