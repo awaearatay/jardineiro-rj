@@ -1,0 +1,371 @@
+# Alto da Boa Vista|Alto da Boa Vista|no|Zona Norte|plantio
+T Jardineiro no Alto da Boa Vista, RJ | Casa na mata
+D Jardineiro no Alto da Boa Vista para casa cercada de floresta: plantas de sombra, limpeza de folhas e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para casas dentro da floresta, no Alto da Boa Vista.
+S Morar dentro da floresta
+P Nove em cada dez metros do Alto da Boa Vista são mata. As casas ficam em clareiras, com ar mais fresco e úmido que o do resto da cidade. Gramado inglês não é a vocação do lugar. Samambaia, antúrio e folhagem grande se sentem em casa.
+P A tarefa constante é a folha. Ela cai em qualquer mês, entope calha e deixa piso liso. Manter uma faixa limpa em volta da casa, com a folha recolhida virando adubo em outro canto, resolve dois problemas de uma vez.
+G Floresta e trilhas
+- Parque Nacional da Tijuca: a floresta que cerca o bairro, com trilhas e cachoeiras.
+- Pico da Tijuca: o ponto mais alto do parque.
+- Recanto Mayrink: área com capela antiga em meio às árvores.
+- Açude da Solidão: espelho d'água cercado de verde.
+G Praças e estradas
+- Praça Afonso Viseu: em frente à entrada do parque.
+- Largo da Cascatinha: perto de uma das quedas d'água mais visitadas.
+- Estrada da Vista Chinesa: caminho entre árvores até o mirante.
+F plantio|Copie a mata: planta alta no fundo, média no meio e forração na frente, todas de sombra.
+F limpeza|Calha, ralo e escada primeiro. Depois o jardim. Em casa úmida a ordem importa.
+F manutencao|Musgo no piso volta sempre. A visita regular mantém a passagem segura.
+Q Posso ter grama no Alto da Boa Vista?|Só onde há clareira com sol. Nos outros pontos a forração de sombra dá um tapete verde com menos frustração.
+Q Árvore da floresta ameaça meu telhado. Quem resolve?|É caso para o órgão ambiental e a Prefeitura, com autorização. Não faça corte por conta própria.
+Q O que fazer com tanta folha?|Parte vira cobertura de canteiro, parte vai para a compostagem. O excesso é ensacado conforme o combinado.
+# São Conrado|São Conrado|em|Zona Sul|manutencao
+T Jardineiro em São Conrado, RJ | Condomínio e casa
+D Jardineiro em São Conrado para condomínio, casa e cobertura perto do mar: grama, cerca viva e plantas resistentes. WhatsApp (21) 97202-5533.
+C Jardineiro para condomínios com jardim grande e casas de encosta em São Conrado.
+S Entre a Pedra da Gávea e a praia
+P São Conrado mistura torre com jardim aberto e casa subindo a encosta na Estrada da Canoa. Mais da metade do bairro é mata. A sombra da montanha chega cedo em alguns pontos, enquanto a orla fica no sol e no vento.
+P Condomínio grande tem jardim de várias idades. Palmeira antiga, canteiro refeito no ano passado, gramado que ninguém pisa. Um levantamento simples por área mostra o que podar, o que repor e o que deixar quieto.
+G Praia e montanha
+- Praia do Pepino: a ponta conhecida pelo pouso de voo livre.
+- Pedra da Gávea: o paredão que domina a vista.
+- Alto do Voo Livre: o ponto de decolagem na Pedra Bonita.
+G Praças e estradas
+- Praça São Conrado: praça do bairro para uma volta curta.
+- Estrada da Canoa: sobe pela mata até casas e mirantes.
+F manutencao|Divida o condomínio em entrada, lazer e fundos. A entrada pede capricho toda visita; os fundos, não.
+F vasos|Cobertura de frente para o mar exige vaso pesado e planta que aceite sal.
+F cerca|Cerca viva na divisa com a rua cresce dos dois lados. Combine quem libera a calçada na hora do corte.
+Q Fazem manutenção de jardim de condomínio em São Conrado?|Pode pedir proposta. Mande fotos das áreas, a metragem do gramado e quantas visitas por mês o prédio imagina.
+Q Palmeira precisa de poda?|Retira-se folha seca. Tirar folha verde demais enfraquece a planta. Altura e acesso definem se o serviço é possível.
+Q A maresia chega até a encosta?|Chega menos, mas chega em dia de ressaca e vento. Repare nas folhas do lado do mar para comparar.
+# Jardim Botânico|Jardim Botânico|no|Zona Sul|manutencao
+T Jardineiro no Jardim Botânico, bairro do Rio | RJ
+D Jardineiro para casas, vilas e prédios do bairro Jardim Botânico, no Rio: plantas de sombra, poda, vasos e piscina. WhatsApp (21) 97202-5533.
+C Jardineiro para quem mora no bairro do Jardim Botânico, em casa, vila ou prédio com pátio.
+S Quintal de casa no bairro das palmeiras
+P Poucos bairros têm um professor de jardinagem tão perto. Quem mora no Jardim Botânico pode ver, a pé, como se comporta uma planta adulta antes de comprar a muda. É o melhor jeito de evitar a palmeira que cresce demais para o quintal.
+P O bairro tem casas e vilas entre a Rua Pacheco Leão e a Rua Lopes Quintas, com muita piscina no mapa: são cerca de 180. Piscina e sombra de mata juntas querem dizer folha na água. Escolher arbusto de folha perene perto da borda diminui o trabalho.
+G Jardins e parques
+- Jardim Sensorial: canteiros para tocar e cheirar, dentro do Jardim Botânico.
+- Jardim Japonês: recanto calmo do mesmo parque.
+- Parque Henrique Lage: o Parque Lage, com casarão e mata.
+G Praças e ruas
+- Praça Pio XI: praça residencial, boa para fim de tarde.
+- Praça dos Jacarandás: nome de árvore em bairro de árvore.
+- Rua Pacheco Leão: beira o muro do parque.
+F manutencao|Piscina, pátio e canteiro no mesmo dia: a sequência evita sujar o que já foi limpo.
+F plantio|Antes de comprar, veja a planta adulta. Altura e largura finais decidem o lugar.
+F vasos|Pátio de vila com pouca luz fica bem com três ou quatro folhagens grandes, sem miudeza.
+Q Este site é do parque Jardim Botânico?|Não. O Jardineiro RJ é um serviço particular para casas e prédios e não tem vínculo com o parque.
+Q Orquídea na árvore do quintal precisa de cuidado?|Pouco: luz filtrada, umidade e amarração que não aperte. Evite cobrir as raízes com terra.
+Q Como tirar menos folha da piscina?|Troque ou afaste as plantas que soltam folha miúda e mantenha a copa fora da linha da água com poda leve.
+# Leblon|Leblon|no|Zona Sul|vasos
+T Jardineiro no Leblon, RJ | Varanda, prédio e casa
+D Jardineiro no Leblon para varanda, cobertura, jardim de prédio e casa: vasos, plantas para maresia e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para varandas, coberturas e jardins de prédio no Leblon.
+S Varanda com vento, portaria com sombra
+P No Leblon, dois apartamentos no mesmo prédio podem pedir plantas opostas. O de frente para o mar tem vento, sal e sol. O de fundos, luz indireta e ar parado. A escolha começa por abrir a cortina e contar as horas de sol.
+P Nas ruas internas, o canteiro da portaria fica quase sempre na sombra da marquise e das árvores. Folhagem escura e forração resolvem melhor que flor trocada todo mês. No Jardim Pernambuco e no Alto Leblon, ainda há casa com jardim e piscina.
+G Verde e mar
+- Parque Natural Municipal do Penhasco Dois Irmãos: mirantes e mata no alto do bairro.
+- Praia do Leblon: a orla, com o Dois Irmãos ao fundo.
+G Praças
+- Praça Antero de Quental: uma das mais movimentadas do bairro.
+- Praça Atahualpa: junto da orla e do canal.
+- Praça Cazuza: homenagem ao cantor.
+- Avenida Visconde de Albuquerque: canal no meio e árvores nas margens.
+F vasos|Conjunto de vasos com rega por gotejamento simples ajuda quem viaja muito. O reservatório precisa de conferência.
+F manutencao|Em portaria, planta feia por uma semana já incomoda. Uma visita quinzenal troca antes que apareça.
+F plantio|Canteiro de prédio na sombra: repita duas folhagens e uma forração. Menos variedade, mais elegância.
+Q Atendem apartamento só com varanda?|Pode consultar. Mande foto da varanda inteira, o andar e quais horas recebe sol.
+Q O prédio permite vaso no parapeito?|Vaso no parapeito é risco de queda. Prefira suporte interno e confira a convenção do condomínio.
+Q Que planta escolher de frente para o mar?|As de folha grossa e porte baixo sofrem menos com o vento. Comece com poucas e observe um mês.
+# Ipanema|Ipanema|em|Zona Sul|vasos
+T Jardineiro em Ipanema, RJ | Varanda e cobertura
+D Jardineiro em Ipanema para varanda, cobertura e canteiro de prédio: vasos, replantio e plantas para vento e sal. WhatsApp (21) 97202-5533.
+C Jardineiro para varandas pequenas, coberturas e entradas de prédio em Ipanema.
+S Pouco espaço, muita luz
+P Em Ipanema quase não existe quintal. Existe varanda estreita, cobertura, área interna e o canteiro da entrada. É jardinagem de precisão: medir o vaso, o peso e o caminho do elevador antes de comprar qualquer coisa.
+P Cobertura entre a Lagoa e o mar recebe vento de dois lados. Um biombo de planta ou treliça bem fixada cria o canto protegido onde o resto pode crescer. Sem isso, a terra seca em um dia.
+G Parques e mar
+- Parque Garota de Ipanema: área verde ao lado do Arpoador.
+- Jardim de Alah: o canal ajardinado na divisa com o Leblon.
+- Ponta do Arpoador: pedra para ver o pôr do sol.
+G Praças
+- Praça Nossa Senhora da Paz: árvores antigas e lago no meio do bairro.
+- Praça General Osório: sombra e chafariz, com feira de artesanato aos domingos.
+F vasos|Terra de vaso cansa. Trocar a camada de cima e soltar a raiz dá vida nova sem comprar outra planta.
+F reparos|Treliça, suporte e deck de cobertura afrouxam com vento. Vale conferir junto com a poda.
+F manutencao|Quem fica fora por semanas pode combinar visita para rega, limpeza de folha e foto pelo WhatsApp.
+Q Quanto peso a varanda aguenta?|Só um engenheiro ou o condomínio pode dizer. Informe o que já existe ali e prefira vasos leves com substrato leve.
+Q Por que minhas plantas de cobertura morrem no verão?|Vento, piso quente e vaso pequeno, juntos. Vaso maior, cobertura na terra e um quebra-vento mudam o quadro.
+Q Vocês compram as plantas?|Pode ser combinado. Defina antes quem compra, a lista de mudas e o valor.
+# Copacabana|Copacabana|em|Zona Sul|vasos
+T Jardineiro em Copacabana, RJ | Prédio e apartamento
+D Jardineiro em Copacabana para jardim de prédio, varanda, área interna e cobertura: vasos, poda e plantio. WhatsApp (21) 97202-5533.
+C Jardineiro para prédios e apartamentos de Copacabana, da portaria à cobertura.
+S Verde entre prédios altos
+P Copacabana tem prédio alto encostado em prédio alto. A luz entra por frestas, e o pátio de fundos pode receber só uma hora de sol. Com folhagem certa ele deixa de ser um poço cinza e vira o melhor canto do edifício.
+P Na Avenida Atlântica a história é outra: sol, sal e vento direto. Portaria com vaso na calçada interna precisa de planta forte e de alguém que lave a folha de vez em quando, principalmente depois de ressaca.
+G Verde escondido
+- Parque Estadual da Chacrinha: mata pequena entre os prédios, no fim da rua.
+- Morro dos Cabritos: encosta verde do lado da Lagoa.
+- Praia de Copacabana: a orla e o calçadão.
+G Praças
+- Praça Serzedelo Correa: ponto de encontro no centro do bairro.
+- Praça Edmundo Bittencourt: no Bairro Peixoto, com cara de praça de interior.
+- Praça do Lido: perto da praia.
+F vasos|Pátio sem sol pede três folhagens grandes, não trinta pequenas. Fica mais fácil regar e limpar.
+F plantio|Jardineira de prédio antigo às vezes tem terra velha e raiz morta. Troca de terra vem antes da muda.
+F manutencao|Prédio com zelador funciona bem em dupla: ele rega, a visita poda, aduba e corrige.
+Q Cuidam de jardim interno de prédio?|Pode pedir proposta. Envie foto do pátio de dia, a medida e se há ponto de água.
+Q Tenho só uma janela. Dá para ter planta?|Dá, com espécie de luz indireta e vaso apoiado do lado de dentro.
+Q Qual horário é melhor para trabalhar no prédio?|O que o condomínio permitir. Informe a regra de barulho e se o material sobe pelo elevador de serviço.
+# Lagoa|Lagoa|na|Zona Sul|manutencao
+T Jardineiro na Lagoa, RJ | Prédio, varanda e casa
+D Jardineiro na Lagoa Rodrigo de Freitas para jardim de prédio, varanda grande e casa: poda, vasos e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para prédios com jardim e varandas com vista na Lagoa.
+S Varanda com vista e prédio com jardim
+P Os prédios da Lagoa têm base larga e, muitas vezes, jardim em volta. É esse o verde que o morador vê ao chegar. Já a varanda com vista recebe brisa constante, e a planta alta tampa justamente o que se quer olhar. Por aqui a regra é planta baixa na frente e volume nas laterais.
+P Do lado da Fonte da Saudade e do Sacopã, ruas sobem para a mata. Há mais sombra, mais umidade e casa com quintal inclinado. O jardim muda em poucos quarteirões.
+G Parques
+- Parque Natural Municipal da Catacumba: trilha, esculturas e mirante.
+- Parque Natural Municipal José Guilherme Merquior: recanto de mata menos conhecido.
+- Parque dos Patins: gramado e lazer na beira da água.
+G Volta da Lagoa
+- Praça Almirante Custódio de Melo: parada verde no caminho.
+- Ciclovia da Lagoa Rodrigo de Freitas: a volta completa, a pé ou de bicicleta.
+- Rua Fonte da Saudade: rua residencial encostada no morro.
+F manutencao|Jardim de prédio à vista de todos pede capricho nas bordas e nas folhas secas, mais do que planta nova.
+F vasos|Na varanda com vista, use vasos baixos no centro e altos nos cantos.
+F cerca|Arbusto do térreo podado na altura do peitoril protege a janela sem tirar a luz.
+Q Podam as plantas da beira da Lagoa?|Não. Área pública é da Prefeitura. O serviço é para prédio, casa e varanda.
+Q Minha varanda venta muito. Planta alta tomba?|Tomba se o vaso for leve. Peso no fundo, base larga e poda da copa reduzem o risco.
+Q O jardim do prédio fica sobre a garagem. Muda algo?|Muda: a terra é rasa e a água precisa de saída. Raiz forte ali pode causar infiltração.
+# Botafogo|Botafogo|em|Zona Sul|plantio
+T Jardineiro em Botafogo, RJ | Vila, casa e prédio
+D Jardineiro em Botafogo para vila, casa antiga, prédio e varanda: plantio, vasos, poda e limpeza. Mande fotos no WhatsApp (21) 97202-5533.
+C Jardineiro para vilas, casas antigas e prédios de Botafogo.
+S Vila, casarão e prédio na mesma rua
+P Botafogo guarda vilas e casarões entre os prédios. Numa mesma quadra da Rua São Clemente ou da Voluntários da Pátria há pátio de escola, jardim de empresa e quintal que ninguém vê da rua. Cada um tem um horário para o serviço e um jeito de entrar com o material.
+P Nas ruas perto do Santa Marta e do Morro da Saudade, a sombra do morro encurta o dia. Nas quadras junto da enseada, a luz é forte e há brisa. O bairro inteiro cabe numa caminhada, mas não numa lista única de plantas.
+G Parques e morros
+- Parque Yitzhak Rabin: gramado e mirante no Morro do Pasmado.
+- Espaço Pablo Neruda: canto ajardinado na orla da enseada.
+G Praças
+- Praça Mauro Duarte: praça de vizinhança, com nome de sambista.
+- Praça Nelson Mandela: junto do metrô.
+- Largo Beth Carvalho: outra homenagem ao samba.
+- Rua Real Grandeza: ligação em direção a Copacabana.
+F plantio|Quintal de vila com piso antigo pode ganhar canteiro encostado no muro, sem quebrar tudo.
+F limpeza|Casa vazia para reforma ou aluguel precisa de quintal limpo antes da visita. Mande a foto do acesso.
+F vasos|Área de serviço com luz de manhã é boa para tempero. Comece com dois ou três vasos.
+Q Atendem jardim de empresa em Botafogo?|Pode consultar. Informe o horário permitido, a área e se precisa de nota ou cadastro.
+Q Dá para plantar em quintal de vila com sombra?|Dá. Folhagem, antúrio e samambaia costumam ir bem, se a terra escoar.
+Q Quanto tempo antes devo marcar?|Mande a data que você precisa. A agenda varia, e serviço grande pede mais folga.
+# Urca|Urca|na|Zona Sul|cerca
+T Jardineiro na Urca, RJ | Casas e jardins de frente
+D Jardineiro na Urca para casa com jardim de frente, prédio baixo e varanda: poda de arbusto, vasos e plantio. WhatsApp (21) 97202-5533.
+C Jardineiro para as casas e prédios baixos da Urca, entre a baía e o Pão de Açúcar.
+S Jardim pequeno, muito visto
+P A Urca tem menos de mil construções, quase todas baixas, com jardim estreito entre a grade e a porta. Quem passeia pela mureta repara. Um arbusto na altura certa e a borda limpa fazem mais efeito que canteiro cheio.
+P A pedra devolve calor e tampa parte do sol, e a baía traz sal em dia de vento. Em algumas ruas o sol só chega depois das dez. Repare no seu lado antes de decidir entre flor e folhagem.
+G Mata e mar
+- Monumento Natural dos Morros do Pão de Açúcar e da Urca: a rocha e a mata que abraçam o bairro.
+- Pista Cláudio Coutinho: caminho plano entre o mar e a encosta, a partir da Praia Vermelha.
+- Praia da Urca: prainha dentro do bairro.
+G Praças e ruas
+- Praça General Tibúrcio: diante da Praia Vermelha.
+- Praça Raul Guedes: praça miúda entre as casas.
+- Avenida João Luís Alves: a rua da mureta.
+F cerca|Arbusto de frente na Urca não precisa ser alto. Precisa ser denso e reto para não invadir a calçada.
+F vasos|Na escada de entrada, vaso repetido em cada degrau cria ritmo. Confira se sobra passagem.
+F reparos|Portãozinho, treliça e cerca de madeira na frente da casa sentem a umidade da baía.
+Q Podam planta que passa para a calçada?|A parte plantada no seu terreno, sim, mediante avaliação. Árvore da rua é com a Prefeitura.
+Q É difícil estacionar. Isso atrapalha?|Pode atrapalhar a retirada das aparas. Avise onde é possível parar e em que horário.
+Q Qual flor vai bem com sol só depois das dez?|Várias de meia-sombra. Diga quantas horas o canteiro recebe e a cor que você imagina.
+# Humaitá|Humaitá|no|Zona Sul|vasos
+T Jardineiro no Humaitá, RJ | Prédio, casa e varanda
+D Jardineiro no Humaitá para prédio, casa de vila e varanda com sombra do morro: folhagens, poda e vasos. WhatsApp (21) 97202-5533.
+C Jardineiro para prédios, vilas e varandas do Humaitá.
+S Bairro pequeno, encostado no Corcovado
+P O Humaitá tem um quilômetro quadrado, e 40% dele é mata. Rua sem saída termina na encosta. Isso dá um clima fresco e um problema prático: pouca luz direta em muita janela e varanda.
+P Em vez de lutar por flor, aposte em folha. Verde-claro, verde-escuro e folha rajada criam contraste sem sol pleno. Se o prédio tem pátio, uma única espécie alta no centro organiza o resto.
+G Verde
+- Parque Municipal do Morro do Martelo: área verde do bairro.
+- Parque Nacional da Tijuca: chega até as costas das últimas ruas.
+G Largos e ruas
+- Largo dos Leões: largo com árvores e bancos, no meio do bairro.
+- Praça Sebastião Salgado: leva o nome do fotógrafo que replantou uma floresta.
+- Rua Viúva Lacerda: residencial, subindo em direção ao morro.
+- Rua Icatu: ladeira curta e verde.
+F vasos|Folhagem na sombra apodrece mais por excesso de água que por falta. Dedo na terra antes de regar.
+F plantio|Pátio de prédio com luz de cima aceita palmeira de sombra. Confira a altura do primeiro andar.
+F limpeza|Rua no pé do morro recebe folha e galho depois do temporal. Limpeza rápida evita ralo entupido.
+Q Que planta fica bonita sem sol direto?|Folhagens de interior, em geral. A foto da varanda ao meio-dia mostra a luz e ajuda a escolher.
+Q Minhas plantas têm mosquitinho. O que é?|Costuma aparecer em terra sempre molhada. Deixe secar a superfície entre as regas e tire folhas caídas do vaso.
+Q Vão a apartamento para replantar vasos?|Pode pedir. Conte os vasos, o tamanho do maior e se há tanque ou área que possa sujar.
+# Cosme Velho|Cosme Velho|no|Zona Sul|limpeza
+T Jardineiro no Cosme Velho, RJ | Casas em ladeira
+D Jardineiro no Cosme Velho para casa em ladeira, quintal com piscina e prédio perto da mata: poda e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas em ladeira e quintais sombreados do Cosme Velho.
+S Casa em ladeira, ao pé do Corcovado
+P O Cosme Velho é pequeno e estreito, espremido no vale do Rio Carioca. Das cerca de mil construções, muitas são casas, e o mapa mostra umas sessenta piscinas. O quintal em geral sobe a encosta, com muro de pedra e árvore antiga.
+P Vale úmido significa samambaia nascendo sozinha na parede. Algumas são bem-vindas, outras forçam a junta da pedra. A limpeza aqui é escolher o que fica, sem raspar tudo.
+G Recantos
+- Largo do Boticário: casas coloridas ao lado do rio e da mata.
+- Horta Comunitária do Cosme Velho: prova de que o bairro também planta comida.
+G Praças e ladeiras
+- Praça São Judas Tadeu: em frente à subida do trem do Corcovado.
+- Ladeira do Ascurra: caminho antigo de subida, cercado de verde.
+- Ladeira dos Guararapes: outra subida em direção à mata.
+F limpeza|Em muro de pedra, tire a planta que abre fresta e deixe a que só cobre. Precisa de olho, não de pressa.
+F cerca|Arbusto em quintal inclinado é podado de baixo, com pé firme. Informe a altura do barranco.
+F plantio|Canteiro de sombra úmida aceita planta de folha larga. Drenagem no fundo evita encharcar.
+Q Como levam o material em escadaria?|Depende dos degraus. Mande um vídeo curto do acesso para prever tempo e quantidade de sacos.
+Q Horta funciona no Cosme Velho?|Com quatro horas de sol, folhas e temperos têm chance. Escolha o ponto mais aberto do quintal.
+Q Esta página vale também para Laranjeiras?|Laranjeiras tem página própria. São vizinhos, mas com ruas e moradias diferentes.
+# Vila Isabel|Vila Isabel|em|Zona Norte|cerca
+T Jardineiro em Vila Isabel, RJ | Casa, vila e prédio
+D Jardineiro em Vila Isabel para casa de vila, sobrado, prédio e quintal: poda, vasos, plantio e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para sobrados, vilas e prédios do bairro de Noel.
+S Vila, sobrado e samba na calçada
+P Vila Isabel tem calçada com partitura de samba no Boulevard 28 de Setembro e muita vila de casas atrás do comércio. O quintal costuma ser pequeno, cimentado em parte, com um canteiro que já foi de avó. Recuperar esse canteiro custa pouco e muda a casa.
+P Quase não há mata no bairro, só no alto do Morro do Pau da Bandeira. Rua larga e prédio baixo deixam o sol entrar, então dá para ter flor, tempero e trepadeira na grade.
+G Parque e praças
+- Parque Recanto do Trovador: o antigo jardim zoológico do bairro virou área de passeio.
+- Praça Barão de Drummond: lembra o fundador do bairro.
+- Praça Tobias Barreto: praça de vizinhança.
+G Ruas
+- Boulevard 28 de Setembro: calçadas musicais e árvores.
+- Rua Torres Homem: residencial, com casas e sobrados.
+- Rua Visconde de Santa Isabel: em direção ao Grajaú.
+F cerca|Trepadeira de grade cresce para fora. Poda leve a cada estação mantém a calçada livre.
+F plantio|Canteiro antigo tem terra dura e raiz velha. Solte, misture composto e só então plante.
+F limpeza|Quintal de sobrado junta vaso quebrado e planta seca. Separe o que tem valor de família.
+Q Recuperam canteiro abandonado?|Pode mandar foto. O primeiro passo é ver o que ainda está vivo, porque roseira velha às vezes rebrota.
+Q Atendem vila com portão fechado?|Sim, mediante consulta. Diga quem abre e onde é possível deixar as ferramentas.
+Q Tempero pega bem em Vila Isabel?|Com sol de manhã e vaso que escoa, sim. Hortelã fica melhor sozinha, porque se espalha.
+# Andaraí|Andaraí|no|Zona Norte|vasos
+T Jardineiro no Andaraí, RJ | Prédio, casa e quintal
+D Jardineiro no Andaraí para prédio com playground, casa e varanda: poda, canteiro, vasos e limpeza de quintal. WhatsApp (21) 97202-5533.
+C Jardineiro para prédios, casas e varandas do Andaraí, entre a Tijuca, o Grajaú e Vila Isabel.
+S Prédio de um lado, morro verde do outro
+P O Andaraí se estica do pé do morro até a Rua Maxwell. Embaixo há prédio com playground e canteiro. Subindo, há casa em rua inclinada, com árvore grande no quintal. Vários rios descem por ali, como o Joana e o Andaraí, quase sempre escondidos sob as ruas.
+P Playground pede planta sem espinho, sem fruto que mancha e sem seiva que irrita. É uma lista curta e vale conferir o que já está plantado antes de acrescentar mais.
+G Verde
+- Floresta da Tijuca: a mata começa no alto do bairro.
+- Morro de Santo Antônio: elevação verde perto das casas.
+G Praças e ruas
+- Praça Professor Darcy Pereira: praça para descansar entre um compromisso e outro.
+- Praça Sachet: outro respiro no mapa do bairro.
+- Rua Ferreira Pontes: sobe em direção à serra.
+- Rua Paula Brito: residencial.
+F vasos|Varanda com tela de proteção aceita trepadeira leve. Planta pesada força a tela e deve ficar no chão.
+F manutencao|Em prédio com criança, poda baixa e chão livre de galho são parte da segurança.
+F plantio|Troque a planta tóxica do playground por folhagem segura antes de pensar em flor.
+Q Como sei se uma planta do prédio é tóxica?|Mande foto da folha e da planta inteira. Na dúvida, isole o canteiro e confirme a espécie antes.
+Q Atendem a parte alta do Andaraí?|Mande a rua e uma foto do acesso para confirmar.
+Q Fazem poda de árvore do condomínio?|Árvore pode precisar de autorização da Prefeitura. Arbusto e cerca viva podem ser avaliados por foto.
+# Méier|Méier|no|Zona Norte|manutencao
+T Jardineiro no Méier, RJ | Casa, vila e prédio
+D Jardineiro no Méier para casa com quintal, vila e prédio: poda, vasos, grama e limpeza de jardim. Peça orçamento no WhatsApp (21) 97202-5533.
+C Jardineiro para casas, vilas e prédios do Méier.
+S Verde no meio do comércio
+P O Méier é denso: quase 40% do chão está coberto por construção, e não há mata no bairro. Por isso um quintal de verdade virou artigo raro. Quem tem sente a diferença de temperatura quando mantém a sombra e a terra viva.
+P Atrás do movimento da Rua Dias da Cruz há rua calma com casa antiga, varanda de azulejo e jabuticabeira. Nos prédios, o verde fica no playground e na jardineira da frente, muitas vezes esquecida desde a inauguração.
+G Praças e jardins
+- Jardim do Méier: a área verde histórica do bairro.
+- Praça Agripino Griecco: praça com nome de escritor.
+- Praça Doutor Aloísio Freitas: praça de bairro para uma pausa.
+G Ruas
+- Rua Aristides Caire: residencial e comercial ao mesmo tempo.
+- Rua Magalhães Couto: rua para reparar nas casas e nos prédios.
+F manutencao|Jardineira de prédio esquecida volta com terra nova, duas espécies fortes e alguém escalado para regar.
+F limpeza|Fruta no chão atrai mosca. Na época da jabuticaba ou da manga, limpe mais vezes.
+F vasos|Azulejo claro reflete luz e ajuda planta de varanda coberta. Aproveite essa parede.
+Q Minha jabuticabeira não dá fruta. É poda?|Pode ser água, idade ou adubo. Poda pesada costuma atrasar. Mande foto e conte há quanto tempo ela está ali.
+Q Cuidam de jardineira de fachada?|Se o acesso for seguro, pelo chão ou por dentro, pode consultar. Trabalho em altura externa é outro serviço.
+Q Atendem Todos os Santos e Cachambi também?|São vizinhos. Mande o endereço para confirmar.
+# Cachambi|Cachambi|no|Zona Norte|grama
+T Jardineiro no Cachambi, RJ | Condomínio e casa
+D Jardineiro no Cachambi para condomínio com área de lazer, casa e varanda: grama, cerca viva e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para condomínios com lazer, casas e varandas do Cachambi.
+S Condomínio com lazer ao lado de casa antiga
+P No Cachambi, condomínio de várias torres divide a quadra com casa antiga de muro baixo. O mapa aberto mostra mais de trinta piscinas. Em volta delas o gramado é pisado, leva cloro e recebe sombra das torres. É normal que falhe nos mesmos lugares.
+P Não há mata no bairro, e o calor do asfalto sobe à tarde. O jardim do condomínio acaba sendo o lugar fresco de todo mundo. Sombra bem distribuída vale mais que flor na entrada.
+G Praças
+- Praça Avaí: praça de bairro, boa para caminhar com cachorro.
+- Praça Orlando Silva: homenagem ao cantor.
+- Praça Monteiro Lobato: nome de escritor para um lugar de criança.
+G Ruas
+- Rua Cachambi: a rua que leva o nome do bairro.
+- Rua Miguel Ângelo: ligação com Maria da Graça.
+- Rua Honório: trechos residenciais.
+F grama|Em volta da piscina, troque a faixa mais pisada por piso ou pedra. O resto da grama se recupera.
+F cerca|Cerca viva entre torre e rua filtra poeira e ruído, se for densa desde o chão.
+F reparos|Deck molhado e seco várias vezes por dia empena. Revise antes da temporada de calor.
+Q O cloro mata a grama?|Respingo frequente prejudica. Drenar a água para outro ponto e lavar a área com água limpa ajuda.
+Q Atendem em dia de semana, por causa do lazer cheio?|Pode ser combinado conforme a agenda. Informe os dias de menor movimento.
+Q Cuidam também das casas do bairro?|Sim, mediante consulta. O orçamento de casa costuma ser mais simples, com duas ou três fotos.
+# Vila da Penha|Vila da Penha|na|Zona Norte|plantio
+T Jardineiro na Vila da Penha, RJ | Casa e quintal
+D Jardineiro na Vila da Penha para casa, quintal pequeno, terraço e prédio: vasos, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas com quintal pequeno e terraço na Vila da Penha.
+S Casa boa, quintal pequeno, terraço grande
+P A Vila da Penha é compacta e bem ocupada: 39% do bairro é telhado. A casa costuma ser boa e o quintal, curto. Muita família levou o verde para o terraço, com vaso, churrasqueira e varal dividindo o espaço.
+P Sem mata por perto, cada árvore e cada canteiro fazem diferença na rua. Se você tem um pedaço de terra na frente, vale mais uma planta que faça sombra no portão que cinco enfeites.
+G Pontos do bairro
+- Largo do Bicão: o ponto mais conhecido da Vila da Penha.
+- Praça Paulo Setubal: praça para brincar e caminhar.
+G Ruas
+- Rua da Inspiração: um nome que combina com jardim.
+- Avenida Oliveira Belo: uma das vias que cruzam o bairro.
+- Rua Ápia: uma das ruas de casas.
+F plantio|Na faixa de terra da frente, uma planta de porte médio e forração embaixo. Pronto, está resolvido.
+F vasos|Terraço com sol o dia todo pede vaso de pelo menos trinta centímetros. Menor que isso cozinha.
+F limpeza|Terraço com ralo entupido por folha vira goteira na sala. Limpe antes da chuva de verão.
+Q Horta no terraço dá certo?|Dá, com vaso fundo, tela nas horas mais quentes e rega diária. Comece por cebolinha, manjericão e pimenta.
+Q O peso dos vasos no terraço preocupa?|Preocupa se forem muitos e juntos. Distribua perto das paredes e consulte um profissional de obra na dúvida.
+Q Atendem Vista Alegre e Vila Kosmos?|São bairros vizinhos. Mande a rua para confirmar o atendimento.
+# Moneró|Moneró|no|Zona Norte · Ilha do Governador|grama
+T Jardineiro no Moneró, Ilha do Governador, RJ
+D Jardineiro no Moneró, na Ilha do Governador, para casa com piscina, jardim de frente e quintal: grama e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para as casas do Moneró, um dos menores bairros da Ilha do Governador.
+S Meio quilômetro quadrado de casas
+P O Moneró tem só meio quilômetro quadrado e perto de mil construções, com casas de bom tamanho e quase trinta piscinas no mapa. É bairro onde vizinho conhece vizinho, e o jardim da frente ainda conta.
+P A Baía de Guanabara fica ali ao lado. A brisa ajuda no calor, mas traz umidade que mancha folha e enferruja ferragem. Espaço entre as plantas, para o ar passar, evita boa parte dos fungos.
+G Beira da baía
+- Praia da Rosa: o trecho de orla do bairro.
+- Corredor Esportivo: faixa de lazer para caminhar e pedalar.
+G Praças e ruas
+- Praça Papai Noel: talvez o nome mais simpático da Ilha.
+- Avenida do Magistério: residencial, boa para um passeio curto.
+F grama|Grama pequena de frente fica melhor com corte leve e frequente que com um corte pesado por mês.
+F cerca|Cerca viva abafada junto do muro cria mancha preta. Poda interna abre caminho para o ar.
+F reparos|Dobradiça e parafuso de portão de jardim perto da baía duram menos. Peça inox quando trocar.
+Q As folhas estão com manchas. É a umidade?|Pode ser fungo, comum em lugar abafado. Mande foto da frente e do verso da folha.
+Q Juntam o serviço com vizinhos do Moneró?|Pode pedir. Como o bairro é pequeno, duas ou três casas no mesmo dia são fáceis de combinar.
+Q Fazem jardim novo em volta da piscina?|Pode pedir avaliação para plantio e grama. A parte de piso e piscina é de outro profissional.
+# Portuguesa|Portuguesa|na|Zona Norte · Ilha do Governador|limpeza
+T Jardineiro na Portuguesa, Ilha do Governador, RJ
+D Jardineiro na Portuguesa, na Ilha do Governador, para casa, vila e condomínio: limpeza, grama, poda e vasos. WhatsApp (21) 97202-5533.
+C Jardineiro para casas e condomínios da Portuguesa, na Ilha do Governador.
+S Casa, condomínio e praça a cada poucas quadras
+P A Portuguesa mistura condomínio com área comum e rua de casas próximas umas das outras. Pelo mapa, são sete praças em pouco mais de um quilômetro quadrado. A sombra que falta no quintal pequeno muitas vezes está na esquina.
+P Dentro do lote, o corredor lateral é o ponto crítico: estreito, úmido e esquecido. Brita com manta por baixo ou um canteiro de sombra substitui o mato que volta todo mês.
+G Praças
+- Praça João Noce: praça de encontro dos moradores.
+- Praça Elis Regina: homenagem à cantora.
+- Praça Rubens Berta: outra parada com nome conhecido.
+G Orla e caminhada
+- Corredor Esportivo: espaço para se exercitar ao ar livre.
+- Canal da Portuguesa: a água que marca o limite do bairro.
+F limpeza|Corredor lateral limpo e coberto com brita para de dar mato e de juntar mosquito.
+F manutencao|Condomínio de casas pode dividir a visita entre área comum e jardins particulares, com valores separados.
+F vasos|Na frente estreita, um vaso alto de cada lado do portão resolve sem ocupar a garagem.
+Q Colocam brita e manta no corredor?|Pode pedir junto com a limpeza. Informe comprimento, largura e por onde o material entra.
+Q É perto do aeroporto. Isso interfere no jardim?|Não diretamente. O que pesa é sol, vento da baía e o espaço livre em cada casa.
+Q Atendem outros bairros da Ilha?|Sim, mediante consulta. Há páginas do Moneró e do Jardim Guanabara, e o WhatsApp é o mesmo.

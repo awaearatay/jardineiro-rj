@@ -1,0 +1,44 @@
+Recreio dos Bandeirantes
+grama|Em chão de areia, a grama pede camada de terra boa por baixo. Sem isso, seca em poucos dias de sol.
+cerca|Na quadra da praia, a cerca viva serve de quebra-vento. Poda só depois de ver como está o lado do mar.
+reparos|Deck e pergolado perto do mar pedem revisão de parafuso e verniz antes do verão.
+Barra da Tijuca
+manutencao|Condomínio com várias áreas funciona melhor com roteiro fixo por visita e foto do que foi feito.
+vasos|Cobertura com vento pede vaso pesado, planta baixa e irrigação testada.
+cerca|Cerca viva comprida precisa de linha guia para não ondular. Informe metros e altura.
+Freguesia
+limpeza|Quintal com árvore antiga junta folha até na calha. Combine a retirada junto com a poda leve.
+plantio|Sob a copa, troque a grama falhada por canteiro de sombra.
+manutencao|Condomínio de casas pode somar jardins no mesmo dia e dividir o deslocamento.
+Vargem Grande
+grama|Haras e sítio separam gramado de casa e roçada de pasto. São preços e máquinas diferentes.
+plantio|No pomar, abra espaço entre as mudas pensando na copa adulta.
+reparos|Porteira, mourão e cerca de madeira entram na lista antes da chuva de verão.
+Campo Grande
+grama|No calor, o quintal cresce em ritmo de semana. Corte leve e frequente cansa menos a grama.
+limpeza|Terreno fechado pede foto da frente e do fundo para calcular o volume de mato.
+vasos|Varanda de casa com telha quente precisa de planta que aguente calor seco.
+Grajaú
+cerca|Arbusto antigo de frente de casa volta a fechar com poda em etapas.
+plantio|Jardim sombreado pela árvore da rua fica melhor com folhagem que com flor.
+manutencao|Folha de rua arborizada entra pelo portão. Visita regular mantém ralo e canteiro livres.
+Tijuca
+vasos|Portaria com pouca luz fica bem com duas folhagens grandes e terra renovada.
+manutencao|Prédio com zelador combina rega diária dele com poda e adubo na visita.
+limpeza|Casa de vila tem acesso estreito. Meça o portão para prever sacos e carrinho.
+Jardim Guanabara
+grama|Gramado grande de frente pede borda reta e corte regular para valorizar a casa.
+cerca|Cerca viva perto da baía precisa de ar entre os galhos para não manchar.
+reparos|Cerca e deck expostos à brisa da baía merecem revisão anual.
+Gávea
+plantio|Encosta sombreada aceita forração que segura a terra e folhagem de mata.
+vasos|Varanda de fundos na Gávea recebe luz indireta. Escolha folha em vez de flor.
+limpeza|Depois de temporal, a folha da encosta entope canaleta. Limpe antes da próxima chuva.
+Laranjeiras
+vasos|Apartamento no vale tem poucas horas de sol. Comece por folhagem e observe.
+manutencao|Jardim de prédio com muitos moradores precisa de dia fixo e lista do que será feito.
+plantio|Canteiro estreito rende com duas espécies repetidas e forração embaixo.
+Santa Teresa
+limpeza|Quintal em ladeira é limpo de cima para baixo, com sacos menores para descer a escada.
+reparos|Degrau, cerca e guarda-corpo de jardim em terreno inclinado são questão de segurança.
+vasos|Terraço com vista tem vento. Prenda a treliça antes de plantar a trepadeira.

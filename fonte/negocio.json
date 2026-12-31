@@ -1,0 +1,119 @@
+{
+ "publicar": false,
+ "dominio": "https://jardineirorj.com.br",
+ "whatsapp": "5521972025533",
+ "telefone": "(21) 97202-5533",
+ "servicos": [
+  {
+   "id": "cerca",
+   "nome": "Poda de cerca viva e arbustos",
+   "texto": "Corte de contenção e acabamento reto ou arredondado, com recolhimento das aparas."
+  },
+  {
+   "id": "grama",
+   "nome": "Corte de grama",
+   "texto": "Gramado aparado na altura certa, com acabamento nas bordas, muros e canteiros."
+  },
+  {
+   "id": "plantio",
+   "nome": "Plantio e canteiros",
+   "texto": "Preparo da terra e plantio de mudas escolhidas conforme o sol e o espaço que você tem."
+  },
+  {
+   "id": "limpeza",
+   "nome": "Limpeza de jardim e quintal",
+   "texto": "Retirada de mato, folhas e galhos secos para recuperar uma área parada."
+  },
+  {
+   "id": "manutencao",
+   "nome": "Manutenção de jardim",
+   "texto": "Visitas combinadas para manter grama, podas, adubação e rega em dia."
+  },
+  {
+   "id": "vasos",
+   "nome": "Vasos e varandas",
+   "texto": "Troca de terra, replantio e escolha de plantas para apartamento e área pequena."
+  },
+  {
+   "id": "reparos",
+   "nome": "Reparos no jardim",
+   "texto": "Pequenos e grandes reparos na área verde, como cerca, deck e irrigação. Mande a foto do que precisa para combinar o serviço e o prazo."
+  }
+ ],
+ "faq": [
+  [
+   "Quanto custa um jardineiro no Rio de Janeiro?",
+   "O valor depende do tamanho da área, do estado do jardim, do tipo de serviço, do acesso e do volume de restos para retirar. Com fotos e a medida aproximada, o orçamento sai mais preciso."
+  ],
+  [
+   "O que devo mandar para pedir um orçamento?",
+   "Uma foto da área toda, outra de perto do problema, a medida aproximada, o bairro e o que você quer resolver. Diga também se há escada, portaria ou horário para barulho."
+  ],
+  [
+   "Vale mais um serviço avulso ou manutenção?",
+   "O serviço avulso resolve uma poda ou uma limpeza pontual. A manutenção é indicada quando a grama e a cerca viva voltam a crescer e você quer o jardim sempre em ordem."
+  ],
+  [
+   "Preciso de autorização para podar uma árvore no meu terreno?",
+   "Pode precisar. A Prefeitura do Rio tem um serviço próprio de autorização de poda ou remoção de árvore em área particular. Consulte a regra atual no portal carioca.rio antes de mexer em qualquer árvore."
+  ]
+ ],
+ "lugares_titulo": "Parques e jardins para passear no Rio",
+ "lugares": [
+  {
+   "titulo": "Matas e parques",
+   "itens": [
+    {
+     "nome": "Parque Nacional da Tijuca",
+     "texto": "Mata Atlântica com trilhas, cachoeiras e mirantes, no Alto da Boa Vista.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Parque Estadual da Pedra Branca",
+     "texto": "floresta que alcança Jacarepaguá, Bangu, Campo Grande, Recreio e Guaratiba.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Bosque da Barra",
+     "texto": "restinga, lagos e caminhos leves, na Barra da Tijuca.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Parque da Catacumba",
+     "texto": "mata nativa replantada, com esculturas e vista para a Lagoa.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    }
+   ]
+  },
+  {
+   "titulo": "Jardins para se inspirar",
+   "itens": [
+    {
+     "nome": "Jardim Botânico",
+     "texto": "orquídeas, bromélias, lagos e jardim sensorial. Ótimo para conhecer plantas de sombra.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Parque Lage",
+     "texto": "jardins em volta de um casarão, ao lado da mata.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Quinta da Boa Vista",
+     "texto": "gramados e jardins históricos com lago, em São Cristóvão.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Aterro do Flamengo",
+     "texto": "paisagismo de Roberto Burle Marx e cerca de 17 mil árvores.",
+     "fonte": "https://www.quintoandar.com.br/guias/parques-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Sítio Roberto Burle Marx",
+     "texto": "jardins e coleção de plantas tropicais, em Barra de Guaratiba.",
+     "fonte": "https://www.gov.br/iphan/pt-br/assuntos/noticias/sitio-roberto-burle-marx-recebe-titulo-de-patrimonio-mundial-da-unesco/Folheto_SRBM_270721_paisagemcultural.pdf"
+    }
+   ]
+  }
+ ]
+}

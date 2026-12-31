@@ -1,0 +1,119 @@
+{
+ "inicio": {
+  "frase": "Um jardim bem cuidado",
+  "destaque": "faz a diferença.",
+  "alt": "Jardineiro de uniforme verde e luvas apara uma cerca viva com tesoura de poda em um jardim tropical",
+  "foco": "50% 0",
+  "tam": "7.2cqw"
+ },
+ "cerca": {
+  "frase": "Cerca viva reta e",
+  "destaque": "bem fechada.",
+  "alt": "Jardineira ajoelhada apara uma cerca viva"
+ },
+ "grama": {
+  "frase": "Grama aparada na",
+  "destaque": "altura certa.",
+  "alt": "Jardineiro de boné empurra o cortador no gramado"
+ },
+ "plantio": {
+  "frase": "Canteiro novo,",
+  "destaque": "cheio de vida.",
+  "alt": "Jardineiro de chapéu de palha planta uma muda"
+ },
+ "limpeza": {
+  "frase": "Quintal limpo",
+  "destaque": "outra vez.",
+  "alt": "Jardineira junta folhas secas com o rastelo"
+ },
+ "manutencao": {
+  "frase": "Jardim em dia",
+  "destaque": "o ano todo.",
+  "alt": "Jardineiro de óculos rega um canteiro florido"
+ },
+ "vasos": {
+  "frase": "Varanda verde em",
+  "destaque": "pouco espaço.",
+  "alt": "Jardineira de cabelo grisalho carrega um vaso na varanda"
+ },
+ "reparos": {
+  "frase": "Cerca e deck",
+  "destaque": "firmes de novo.",
+  "alt": "Jardineiro conserta uma cerca de madeira"
+ },
+ "jardineiro-recreio-dos-bandeirantes": {
+  "frase": "Verde que nasce",
+  "destaque": "na areia.",
+  "alt": "Jardineira de lenço planta uma muda perto da praia"
+ },
+ "jardineiro-barra-da-tijuca": {
+  "frase": "Condomínio com jardim",
+  "destaque": "bem cuidado.",
+  "alt": "Jardineiro apara o topo de uma cerca viva alta em condomínio"
+ },
+ "jardineiro-freguesia": {
+  "frase": "Folha no chão?",
+  "destaque": "Vamos limpar.",
+  "alt": "Jardineiro grisalho junta folhas no quintal de uma casa"
+ },
+ "jardineiro-vargem-grande": {
+  "frase": "Terreno grande,",
+  "destaque": "mato baixo.",
+  "alt": "Jardineiro empurra carrinho com mudas em um sítio"
+ },
+ "jardineiro-campo-grande": {
+  "frase": "Quintal pronto para",
+  "destaque": "aproveitar.",
+  "alt": "Jardineira de tranças corta a grama do quintal"
+ },
+ "jardineiro-grajau": {
+  "frase": "A frente da casa",
+  "destaque": "mais bonita.",
+  "alt": "Jardineira de óculos poda um arbusto na frente da casa"
+ },
+ "jardineiro-tijuca": {
+  "frase": "Portaria com",
+  "destaque": "mais verde.",
+  "alt": "Jardineiro planta no canteiro da entrada de um prédio"
+ },
+ "jardineiro-jardim-guanabara": {
+  "frase": "Gramado bonito",
+  "destaque": "na Ilha.",
+  "alt": "Jardineiro rega o gramado de frente para a baía"
+ },
+ "jardineiro-gavea": {
+  "frase": "Jardim cuidado",
+  "destaque": "junto da mata.",
+  "alt": "Jardineira abre uma cova com a pá em terreno inclinado"
+ },
+ "jardineiro-laranjeiras": {
+  "frase": "Mais plantas",
+  "destaque": "no seu prédio.",
+  "alt": "Jardineiro carrega um vaso grande no pátio de um prédio"
+ },
+ "jardineiro-santa-teresa": {
+  "frase": "Quintal em ladeira,",
+  "destaque": "bem plantado.",
+  "alt": "Jardineira rega plantas junto a um muro de pedra"
+ },
+ "blog-calendario-do-jardim-rio": {
+  "frase": "Cada estação pede",
+  "destaque": "um cuidado.",
+  "alt": "Jardineira de chapéu bege observa o jardim com uma prancheta"
+ },
+ "blog-plantas-para-varanda": {
+  "frase": "A planta certa para",
+  "destaque": "a sua varanda.",
+  "alt": "Jardineiro jovem coloca terra em um vaso na varanda"
+ },
+ "blog-altura-certa-da-grama": {
+  "frase": "Não corte a grama",
+  "destaque": "rente demais.",
+  "alt": "Jardineira de cabelo curto apara a borda do gramado"
+ },
+ "blog-fotos-para-orcamento-de-jardim": {
+  "frase": "Mande as fotos",
+  "destaque": "do seu jardim.",
+  "alt": "Jardineiro de bigode fotografa o quintal com o celular"
+ }
+}
