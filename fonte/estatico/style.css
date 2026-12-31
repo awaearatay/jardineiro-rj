@@ -18,8 +18,8 @@ header{display:flex;align-items:center;gap:24px;padding:18px 5%;background:#fff;
 .brand small{display:block;margin-top:6px;font-size:10px;letter-spacing:.15em;font-weight:400}
 header nav{margin-left:auto;display:flex;gap:10px}
 header nav a{padding:11px 22px;border:2px solid #cfe5de;border-radius:999px;background:#e6f2ee;color:var(--ink);font-size:18px;font-weight:800;line-height:1.1;transition:background .15s,color .15s}
-header nav a:hover,header nav .cheio{background:#1f6f66;border-color:#1f6f66;color:#fff}
-header nav .cheio:hover{background:#16524c}
+header nav a:hover,header nav .ativo{background:#1f6f66;border-color:#1f6f66;color:#fff}
+header nav .ativo:hover{background:#16524c}
 .caminho{display:flex;flex-wrap:wrap;gap:12px;padding:18px 5%;font-size:13px}
 .caminho a,aside a,.local-links a{color:#276c64;text-decoration:underline;text-underline-offset:4px}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;background:var(--cream)}
