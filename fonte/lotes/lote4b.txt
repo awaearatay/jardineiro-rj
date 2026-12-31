@@ -1,0 +1,580 @@
+# Jabour|Jabour|no|Zona Oeste|cerca
+T Jardineiro no Jabour, RJ | Casa com jardim
+D Jardineiro no Jabour, em Senador Camará, para casa com jardim de frente, quintal e varanda: poda, grama e canteiro. WhatsApp (21) 97202-5533.
+C Jardineiro para as casas do Jabour, ao lado de Senador Camará e Bangu.
+S Loteamento de casas, uma ao lado da outra
+P O Jabour é um miolo de casas em um terço de quilômetro quadrado. A construção média passa dos cem metros quadrados, maior que na vizinhança, e a frente da casa costuma ter recuo. É bairro em que o jardim pode ter desenho, mesmo pequeno.
+P Como as casas são parecidas em tamanho, a diferença está no cuidado. Portão limpo, arbusto na medida e um canteiro que não invade a calçada já mudam a impressão de quem chega.
+G Praças e largo
+- Pracinha do Jabour: o ponto de encontro do bairro.
+- Pracinha do Mangueirão: nome de árvore grande.
+- Largo do Ludgero: referência para se localizar.
+F cerca|Arbusto junto do portão deve deixar livre a caixa de luz e o interfone.
+F grama|Recuo com sol da tarde: grama resistente e corte sem raspar.
+F plantio|Um canteiro em curva quebra a rigidez da frente reta.
+Q Dá para mudar a frente sem obra?|Dá, com poda, troca de terra, poucas mudas e uma borda nova.
+Q O calor queima a grama da frente. O que fazer?|Regar cedo, cortar mais alto e, se for muito, trocar parte por forração.
+Q O Jabour é bairro ou parte de Senador Camará?|Muita gente usa os dois nomes. Informe a rua e está resolvido.
+# Praça da Bandeira|Praça da Bandeira|na|Zona Norte|limpeza
+T Jardineiro na Praça da Bandeira, RJ | Casa e prédio
+D Jardineiro na Praça da Bandeira, entre a Tijuca e o Centro, para prédio, sobrado, bar e quintal: vasos e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para prédios, sobrados e restaurantes da Praça da Bandeira.
+S Sobrado com pátio e mesa na calçada
+P A Praça da Bandeira é passagem entre a Tijuca e o Centro, e também virou ponto de bares e restaurantes em ruas pequenas. Sobrado com pátio é o cenário típico. Planta ali precisa aguentar cadeira arrastando, fumaça da cozinha e luz de noite.
+P A região é baixa e ficou famosa por alagamentos. Vaso no térreo deve ser alto e pesado, e nada pode tapar o ralo. Terra solta na calçada, nem pensar.
+G Praças e rua
+- Praça da Bandeira: a praça que batiza o bairro.
+- Praça Alagoas: outro ponto do mapa.
+- Rua Ceará: rua conhecida pelos motociclistas e bares.
+F limpeza|Ralo do pátio aberto e conferido toda semana no verão.
+F vasos|Restaurante: vasos altos e estreitos entre as mesas, sem espinho.
+F manutencao|Visita antes da abertura, com troca das plantas cansadas.
+Q Fumaça da cozinha prejudica as plantas?|Gordura e calor prejudicam. Afaste do exaustor e lave as folhas.
+Q Atendem restaurante toda semana?|Pode ser combinado. Informe dias, horário e número de vasos.
+Q Que planta aguenta ambiente noturno?|Folhagem de sombra, desde que receba luz de dia ou entre em rodízio.
+# Saúde|Saúde|na|Centro e arredores|plantio
+T Jardineiro no bairro da Saúde, RJ | Sobrado
+D Jardineiro no bairro da Saúde, na região portuária do Rio, para sobrado, terraço e escritório: vasos, plantio e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para sobrados, terraços e escritórios do bairro da Saúde.
+S Ladeira de pedra e terraço com vista do porto
+P O bairro da Saúde sobe o Morro da Conceição por ladeiras de pedra, com casinhas coloridas e vasos na janela. Embaixo, há prédio envidraçado e escritório. São duas escalas de verde: a lata de manjericão e o jardim corporativo.
+P Na ladeira, o encanto está na simplicidade. Vaso de barro, planta de avó, cor. Quem vem reformar um sobrado faz bem em manter esse jeito, em vez de trazer um jardim pronto de revista.
+G Jardins e morro
+- Jardins Suspensos do Valongo: jardim histórico na encosta.
+- Morro da Conceição: ladeiras e casario antigo.
+- Largo de São Francisco da Prainha: largo cheio de vida.
+F plantio|Janela de sobrado: três vasos de barro iguais e uma cor de flor.
+F vasos|Terraço com vista do porto recebe vento e fuligem. Folha lisa e vaso baixo.
+F manutencao|Escritório com jardim interno: visita quinzenal, fora do horário de pico.
+Q Subir material pela ladeira é possível?|É, em volumes pequenos. Avise se carro não chega à porta.
+Q Posso mudar a fachada com jardineira?|Em área protegida, consulte o órgão de patrimônio antes de fixar.
+Q É página de saúde?|Não. Saúde é o nome do bairro na região portuária do Rio.
+# Praia da Bandeira|Praia da Bandeira|na|Zona Norte · Ilha do Governador|grama
+T Jardineiro na Praia da Bandeira, Ilha, RJ | Casa
+D Jardineiro na Praia da Bandeira, na Ilha do Governador, para casa grande, quintal e jardim de frente: grama e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para as casas da Praia da Bandeira, na Ilha do Governador.
+S Casas grandes em bairro miúdo
+P A Praia da Bandeira tem menos de quatrocentos mil metros quadrados e casas com área média de quase cento e cinquenta, uma das maiores da Ilha. Isso quer dizer fachada larga, garagem funda e quintal que ainda respira.
+P Casa grande com jardim pequeno fica pesada. Planta alta nos cantos e trepadeira na parede equilibram. O gramado, se houver, deve ser um retângulo limpo, sem recortes difíceis de aparar.
+G Orla e praça
+- Praia da Bandeira: a orla que dá nome ao bairro.
+- Praça União Comunitária: praça dos moradores.
+- Rua Almirante Pestana: rua de casas.
+F grama|Desenhe o gramado em linhas retas. O corte fica rápido e o acabamento melhor.
+F cerca|Fachada larga: arbustos em grupo, não em fila contínua.
+F reparos|Portão e pérgula expostos à brisa: revise ferragem e verniz.
+Q Quanto de jardim uma casa grande precisa?|O suficiente para emoldurar entrada e quintal. Não é preciso preencher tudo.
+Q Trepadeira na parede da frente estraga?|Com suporte afastado, não. Grudada, pode soltar a pintura.
+Q Fazem visita na Ilha em sábado?|Depende da agenda. Sugira duas datas.
+# São Francisco Xavier|São Francisco Xavier|em|Zona Norte|vasos
+T Jardineiro em São Francisco Xavier, RJ | Casa
+D Jardineiro em São Francisco Xavier, perto do Maracanã, para casa, vila e prédio: vasos, poda, limpeza e plantio. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, vilas e prédios do bairro de São Francisco Xavier.
+S Bairro de passagem com casa de esquina
+P São Francisco Xavier está entre viadutos, trilhos e grandes avenidas, mas tem casa de esquina com varanda, vila e prédio baixo. A janela costuma ser fechada por causa do ruído, e a planta de dentro ganha importância.
+P Planta de interior perto de janela fechada recebe luz, mas pouco ar. Abrir de manhã, girar o vaso e limpar a folha com pano úmido são cuidados que custam minutos.
+G Praça e ruas
+- Praça Natividade Saldanha: a praça do bairro.
+- Rua Santos Melo: rua residencial.
+- Rua Licínio Cardoso: ligação com Triagem.
+F vasos|Planta de janela: gire o vaso um quarto de volta por semana.
+F limpeza|Fuligem na folha tampa os poros. Pano úmido resolve, sem produto de brilho.
+F cerca|Casa de esquina: arbusto baixo para não tapar a visão de quem dirige.
+Q Produto para dar brilho na folha é bom?|Não é necessário e pode entupir os poros. Água basta.
+Q Esquina pode ter cerca viva alta?|Alta demais atrapalha a visão do trânsito. Mantenha baixa junto da curva.
+Q Fica perto da estação do metrô com esse nome?|O nome é parecido, mas a estação fica na Tijuca. Aqui é o bairro.
+# Campo dos Afonsos|Campo dos Afonsos|no|Zona Oeste|grama
+T Jardineiro no Campo dos Afonsos, RJ | Casa e grama
+D Jardineiro no Campo dos Afonsos, ao lado de Sulacap, para casa, vila e área gramada: grama, poda e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para casas e áreas gramadas do Campo dos Afonsos.
+S Terra plana, aberta e cheia de história
+P O Campo dos Afonsos é o berço da aviação militar no Brasil. Tem muita área aberta, poucas construções e um museu com aviões. Onde há moradia, o terreno é plano e o gramado, generoso.
+P Terreno plano engana. Sem uma leve queda, a água para no meio. Antes de reclamar da grama amarela, vale pôr uma mangueira por meia hora e ver para que lado a água anda.
+G Morro e avenidas
+- Morro da Rosa: elevação na borda do campo.
+- Avenida Marechal Fontenelle: a via principal.
+- Avenida General Benedito da Silveira: ligação com a Vila Militar.
+F grama|Gramado grande e plano: corte cruzado, uma vez em cada direção, deixa mais uniforme.
+F manutencao|Área comum de vila: calendário de corte divulgado, para ninguém deixar carro no lugar.
+F plantio|Vento em área aberta derruba muda alta. Tutor firme no primeiro ano.
+Q Entram em área militar?|Só com autorização de quem administra. Casa particular é consultada normalmente.
+Q Como corrigir a água parada no gramado?|Nivelando com areia e terra ou abrindo saída. Mande foto depois da chuva.
+Q Qual a altura da grama em área grande?|Um pouco mais alta que em jardim pequeno. Aguenta melhor o sol e o vento.
+# Cidade Nova|Cidade Nova|na|Centro e arredores|manutencao
+T Jardineiro na Cidade Nova, RJ | Prédio e empresa
+D Jardineiro na Cidade Nova, no Centro do Rio, para prédio comercial, empresa, escola e casa: vasos e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para prédios, empresas e casas da Cidade Nova.
+S Prédio espelhado e casario resistente
+P Na Cidade Nova, o vidro dos prédios reflete sol para o outro lado da rua. Um canteiro que deveria estar na sombra acaba queimado por um facho de luz às três da tarde. Quem projeta sem ver o lugar em horários diferentes erra a planta.
+P Entre os edifícios sobrevive casario antigo, com porta na calçada e quintal nos fundos. Ali o serviço é o mesmo de qualquer bairro, só que o carro para mais longe.
+G Praças
+- Praça da Apoteose: no fim do Sambódromo.
+- Praça Noronha Santos: praça de passagem.
+- Praça Júlio do Carmo: outra área aberta.
+F manutencao|Prédio comercial: relatório curto por visita, com foto e pendências.
+F plantio|Verifique o reflexo do vidro vizinho às nove, ao meio-dia e às três.
+F vasos|Hall amplo aceita planta alta, mas pede luz ou rodízio.
+Q O reflexo do prédio queima a planta mesmo?|Pode queimar. Manchas claras de um lado só da folha são a pista.
+Q Trabalham à noite ou no fim de semana?|Depende da agenda e da regra do prédio. Informe a janela permitida.
+Q No Carnaval há atendimento na região?|O acesso muda bastante. Programe para antes ou depois.
+# Lapa|Lapa|na|Centro e arredores|vasos
+T Jardineiro na Lapa, Rio de Janeiro | Sobrado e bar
+D Jardineiro na Lapa, no Rio de Janeiro, para sobrado, hostel, bar, terraço e apartamento: vasos, poda e plantio. WhatsApp (21) 97202-5533.
+C Jardineiro para sobrados, bares, hostels e apartamentos da Lapa carioca.
+S Terraço de sobrado e pátio de bar
+P A Lapa dorme tarde, então o jardim trabalha de manhã. Bar e hostel costumam ter pátio ou terraço em que a planta faz a decoração. O desafio é resistir a copo, cinza e aperto no fim de semana.
+P Vaso no chão tomba ou vira banco. Melhor subir: jardineira na parede, planta pendente no alto, treliça no canto. O verde fica ao alcance do olhar e longe do copo.
+G Parque, largo e praça
+- Passeio Público: o primeiro parque público do Rio, traçado por Mestre Valentim.
+- Largo da Lapa: o largo dos encontros.
+- Praça Cardeal Câmara: em frente aos Arcos.
+F vasos|Bar: jardineira fixa acima da altura da mão e pendentes no teto.
+F manutencao|Segunda ou terça de manhã é o melhor horário para recuperar o pátio.
+F limpeza|Cinza e bituca na terra envenenam a planta. Troque a camada de cima.
+Q É a Lapa de São Paulo?|Não, a do Rio de Janeiro, ao lado do Centro e de Santa Teresa.
+Q Planta pendente em bar é segura?|Se o gancho for próprio para o peso molhado e revisado. A água dobra o peso.
+Q Atendem apartamento pequeno na Lapa?|Sim, para vasos e replantio, com fotos.
+# Cocotá|Cocotá|no|Zona Norte · Ilha do Governador|plantio
+T Jardineiro no Cocotá, Ilha do Governador, RJ
+D Jardineiro no Cocotá, na Ilha do Governador, para casa, prédio e comércio perto da orla: plantio, vasos e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, prédios e lojas do Cocotá.
+S Barca, parque e comércio de bairro
+P O Cocotá é um dos centros da Ilha: tem comércio, estação das barcas e um parque à beira d'água com nome de poeta. A rua é movimentada de dia e calma à noite. O verde de loja e de prédio pequeno pesa bastante na aparência do lugar.
+P A orla traz vento e umidade. Para a frente de loja, escolha planta que aguente os dois e não solte folha na porta. Para casa atrás da avenida, a liberdade é maior.
+G Parque e praças
+- Parque Poeta Manuel Bandeira: gramado e passeio junto da baía.
+- Praia de Cocotá: a orla do bairro.
+- Praça Comandante Nelson Mége: praça de encontro.
+F plantio|Frente de loja: dois canteiros simétricos e planta que não suja a calçada.
+F vasos|Vaso de rua precisa ser pesado, sem prato e com planta fácil de substituir.
+F manutencao|Comércio: visita rápida e frequente vale mais que uma longa.
+Q Posso pôr vaso na calçada da loja?|A calçada é pública e tem regra. Consulte a Prefeitura sobre a faixa livre.
+Q Que planta não solta folha?|Todas soltam alguma. As de folha grande sujam menos e são fáceis de recolher.
+Q Atendem prédio residencial no Cocotá?|Sim, mediante consulta com fotos da frente e dos fundos.
+# Leme|Leme|no|Zona Sul|vasos
+T Jardineiro no Leme, RJ | Varanda, prédio e casa
+D Jardineiro no Leme para apartamento, varanda de frente para o mar, prédio e hotel: vasos, poda e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para apartamentos, prédios e varandas do Leme.
+S Fim da praia, começo da mata
+P O Leme é o canto tranquilo da praia de Copacabana. De um lado o mar, do outro o morro com mata protegida, e só duas ruas no meio. Por isso um apartamento pode ouvir onda e passarinho ao mesmo tempo.
+P Na Avenida Atlântica, sal e vento mandam. Na Gustavo Sampaio, a sombra dos prédios. Nos fundos, perto do morro, umidade. Três ambientes em duzentos metros, e três listas de plantas.
+G Mata e mar
+- Morro do Leme: área protegida com trilha até o forte.
+- Praia do Leme: a ponta mais calma da orla.
+- Parque Natural Municipal Paisagem Carioca: mata entre o Leme e Botafogo.
+F vasos|Frente para o mar: poucos vasos, baixos, com planta de restinga.
+F manutencao|Prédio de duas frentes: rota separada para a rua da praia e a de trás.
+F plantio|Fundos junto do morro: folhagem de sombra e drenagem boa.
+Q Quantos vasos cabem numa varanda pequena?|Menos do que parece. Deixe livre o caminho até o guarda-corpo.
+Q O condomínio proíbe planta na fachada?|Alguns proíbem. Leia a convenção antes de comprar.
+Q Atendem hotel no Leme?|Pode consultar com horário, áreas e frequência.
+# Zumbi|Zumbi|no|Zona Norte · Ilha do Governador|grama
+T Jardineiro no Zumbi, Ilha do Governador, RJ
+D Jardineiro no Zumbi, bairro da Ilha do Governador, para casa com piscina, quintal e jardim: grama, poda e reparos. WhatsApp (21) 97202-5533.
+C Jardineiro para casas com quintal e piscina no Zumbi, na Ilha do Governador.
+S O menor bairro, com quintal caprichado
+P Com só 160 mil metros quadrados, o Zumbi é um dos menores bairros do Rio. São pouco mais de trezentas construções e, mesmo assim, uma dúzia de piscinas no mapa. É lugar de casa cuidada e churrasco de domingo.
+P Em quintal pequeno com piscina, sobra uma faixa em volta. Pode ser grama, pedra ou deck. O segredo é usar um material só, com uma planta forte em cada ponta.
+G Orla e praça
+- Praia do Zumbi: a orla do bairro.
+- Praça do Zumbi: a praça central.
+- Praia da Engenhoca: na divisa com a Ribeira.
+F grama|Faixa de grama em volta da piscina precisa ter mais de um metro. Menos que isso, pedra.
+F reparos|Deck de quintal: cheque pregos e tábuas antes do verão.
+F vasos|Dois vasos altos nos cantos dão moldura à piscina sem ocupar passagem.
+Q Folha da planta entupiu o filtro. Que espécie usar?|Folha grande e perene, longe da borda. Evite bambu e primavera.
+Q Trabalham junto com piscineiro?|Sim, é só combinar os dias para um não atrapalhar o outro.
+Q Um bairro tão pequeno é atendido?|É, mediante agenda, junto com os vizinhos da Ilha.
+# Grumari|Grumari|em|Zona Sudoeste|plantio
+T Jardineiro em Grumari, RJ | Sítio e casa na mata
+D Jardineiro em Grumari para sítio e casa regular dentro de área protegida: poda leve, limpeza e plantio nativo. WhatsApp (21) 97202-5533.
+C Jardineiro para as poucas casas e sítios de Grumari, com respeito à área protegida.
+S Praia selvagem, regra de parque
+P Grumari tem menos de cem construções e mais de 70% de mata, dentro de área de proteção ambiental. Aqui a primeira pergunta não é qual planta usar, e sim o que é permitido. Jardim só no entorno da casa já existente, com espécie da região.
+P Restinga e mata atlântica oferecem planta linda e acostumada ao vento e ao sal. Trazer espécie de fora pode causar problema, porque algumas escapam do quintal e tomam a encosta.
+G Praias e parques
+- Praia de Grumari: areia extensa e quase sem construção.
+- Parque Natural Municipal de Grumari: protege a mata e a restinga.
+- Praia do Abricó: praia vizinha, oficialmente naturista.
+- Parque Natural Municipal da Prainha: mata e praia ao lado.
+F plantio|Só espécie nativa, comprada em viveiro regular, perto da casa.
+F limpeza|Limpe o acesso e o entorno da construção. Não avance sobre a mata.
+F reparos|Madeira perto do mar e da mata sofre em dobro. Revise a cada seis meses.
+Q Posso abrir área nova em Grumari?|Não sem licença ambiental. O serviço se limita ao jardim existente e regular.
+Q Vocês colhem muda na mata?|Não. É proibido e prejudica a floresta.
+Q Fazem visita única?|Pode ser consultada, com localização e fotos.
+# Vigário Geral|Vigário Geral|em|Zona Norte|plantio
+T Jardineiro em Vigário Geral, RJ | Casa e quintal
+D Jardineiro em Vigário Geral, Zona Norte do Rio, para casa, vila, laje e quintal: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, vilas e quintais de Vigário Geral.
+S Quintal na divisa da cidade
+P Vigário Geral está na borda norte do Rio, separado de Duque de Caxias pelo rio. Quase não tem mata, e o sol bate firme do começo ao fim do dia. Uma árvore de quintal serve a duas ou três casas em volta.
+P Para quem começa do zero, a ordem é terra, sombra, tempero. Um canteiro elevado feito com blocos, uma frutífera pequena e uma jardineira na cozinha já dão resultado em uma estação.
+G Praças e ruas
+- Praça Catolé do Rocha: praça com nome de cidade paraibana.
+- Praça Corsega: aberta entre ruas residenciais.
+- Rua Bulhões Marcial: a principal do bairro.
+F plantio|Canteiro de blocos com trinta centímetros de terra boa: base para quase tudo.
+F vasos|Jardineira de tempero no peitoril de dentro, com sol da manhã.
+F limpeza|Beira de muro limpa evita rato e facilita ver vazamento.
+Q Bloco de cimento prejudica a planta?|Não costuma. Deixe furos para a água sair.
+Q Que frutífera cresce em quintal pequeno?|Acerola, pitanga e limão em vaso grande são opções comuns, com sol.
+Q Atendem Caxias também?|O site é do Rio. Para fora da cidade, pergunte pelo WhatsApp.
+# Complexo do Alemão|Complexo do Alemão|no|Zona Norte|vasos
+T Jardineiro no Complexo do Alemão, RJ | Laje e casa
+D Jardineiro no Complexo do Alemão para laje, casa, comércio e projeto comunitário: vasos, horta, plantio e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para lajes, casas e projetos do Complexo do Alemão.
+S Horta na laje, serra ao lado
+P O Alemão fica na Serra da Misericórdia, um maciço que ainda guarda trechos verdes entre os bairros. Na comunidade, com casa média de menos de sessenta metros quadrados, a laje é o quintal. E laje com sol é ótima para horta.
+P Balde, caixote e garrafa viram vaso, com furo e pedrisco no fundo. Alface, cebolinha e couve crescem rápido e animam a continuar. Depois dá para pensar em maracujá na grade, que ainda faz sombra.
+G Serra e largos
+- Serra da Misericórdia: o verde que resiste na região.
+- Largo das Kombis: ponto de referência.
+- Praça do Terço: lugar de encontro.
+F vasos|Caixote forrado, furado e leve: horta que se muda de lugar se precisar.
+F plantio|Comece com três hortaliças de colheita rápida.
+F reparos|Grade para trepadeira precisa ser firme e não encostar em fio.
+Q Horta comunitária: vocês ajudam a montar?|Pode consultar com foto do espaço, tamanho e responsável.
+Q Quanto sol a horta precisa?|Pelo menos quatro horas. Folhas toleram menos que frutos.
+Q Como combinar o acesso?|Com ponto de encontro e uma pessoa da casa acompanhando.
+# Maré|Maré|na|Zona Norte|plantio
+T Jardineiro na Maré, RJ | Casa, laje e projeto
+D Jardineiro na Maré, Zona Norte do Rio, para casa, laje, comércio e projeto comunitário: vasos, plantio e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, lajes e projetos da Maré.
+S Casa firme onde antes era mangue
+P A Maré nasceu sobre aterro e palafita, na beira da baía. O chão é novo, com sal e entulho em muitos pontos. Planta direto na terra pode sofrer; em vaso ou canteiro com terra nova, vai bem.
+P Perto da orla há parque e praia artificial, sinais de que o bairro quer verde. Nas ruas estreitas, a trepadeira entre duas casas faz uma sombra que todo mundo usa, se os vizinhos concordarem.
+G Parques e praia
+- Parque Municipal Ecológico Ilha do Pinheiro: área verde da comunidade.
+- Praia de Ramos: orla popular, junto do parque ambiental.
+- Morro do Timbau: a parte alta original do bairro.
+F plantio|Terra nova em canteiro elevado. O solo de aterro raramente ajuda.
+F vasos|Porta de casa em rua estreita: vaso preso, estreito e fora da passagem.
+F limpeza|Laje sem água parada e sem folha no ralo, antes de dezembro.
+Q Posso plantar no chão da Maré?|Teste primeiro. Se a terra tiver entulho ou sal, prefira vaso ou canteiro com terra comprada.
+Q Trepadeira entre casas é boa ideia?|Se os donos concordarem e ela ficar longe da fiação.
+Q Atendem ONG e escola?|Pode consultar com autorização e um responsável no local.
+# Costa Barros|Costa Barros|em|Zona Norte|limpeza
+T Jardineiro em Costa Barros, RJ | Casa e quintal
+D Jardineiro em Costa Barros, Zona Norte do Rio, para casa, conjunto e quintal: limpeza, poda, plantio e vasos. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, conjuntos e quintais de Costa Barros.
+S Quintal em morro baixo
+P Costa Barros tem relevo de morros pequenos, com casas em degrau e conjuntos na parte plana. O quintal é curto e inclinado, e a terra desce na chuva. O jardim certo é o que segura o chão.
+P Pneus, pedras e troncos servem de contenção leve para canteiro, não para barranco. Com três degraus baixos, um terreno torto vira horta. Com um muro mal feito, vira perigo.
+G Morros e praça
+- Morro da Lagartixa: um dos morros da região.
+- Pedra Rasa: ponto alto do bairro.
+- Praça do Real: praça de encontro.
+F limpeza|Quintal inclinado: tire o mato em faixas, deixando uma para segurar a terra.
+F plantio|Batata-doce ornamental e outras rasteiras cobrem rápido e protegem o solo.
+F vasos|Conjunto: canteiro na janela do térreo só com acordo dos vizinhos.
+Q Fazem muro de contenção?|Não. É obra e precisa de engenheiro.
+Q Pneu em jardim é problema?|Pode juntar água e mosquito. Fure, encha de terra e confira sempre.
+Q Que hora marcar?|De manhã, em geral. Combine um ponto de encontro.
+# Coelho Neto|Coelho Neto|em|Zona Norte|manutencao
+T Jardineiro em Coelho Neto, RJ | Casa e conjunto
+D Jardineiro em Coelho Neto, Zona Norte do Rio, para casa, conjunto e prédio: poda, grama, vasos e limpeza de quintal. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, conjuntos e prédios de Coelho Neto.
+S Nome de escritor, bairro de quintal
+P O bairro lembra Coelho Neto, o escritor que popularizou o apelido Cidade Maravilhosa. Tem metrô, Avenida Brasil e muita rua de casa. O quintal médio é pequeno, usado para lavar, secar e receber.
+P Planta perto do varal precisa ser limpa: nada de resina, flor que mancha ou fruto que pinga. Um pequeno canteiro de ervas é um bom vizinho para a roupa no sol.
+G Praças e rua
+- Praça Professora Virginia Cidade: homenagem a uma educadora.
+- Praça Betty Quadros Coimbra: outra praça do bairro.
+- Rua Pedro Jório: rua de casas.
+F manutencao|Conjunto com gramado entre blocos: corte mensal no frio, quinzenal no calor.
+F vasos|Lavanda e alecrim perto do varal: cheiro bom e pouca sujeira, com sol pleno.
+F cerca|Arbusto separa a área de serviço da entrada.
+Q Lavanda cresce no Rio?|Algumas variedades se adaptam melhor. Sol, pouca água e terra arenosa ajudam.
+Q Atendem a Fazenda Botafogo?|Sim, mediante consulta. Informe o conjunto e o bloco.
+Q Fazem poda de árvore na calçada?|Não. É atribuição da Prefeitura.
+# Galeão|Galeão|no|Zona Norte · Ilha do Governador|grama
+T Jardineiro no Galeão, Ilha do Governador, RJ
+D Jardineiro no Galeão, na Ilha do Governador, para casa, hotel, empresa e vila: grama, manutenção, poda e vasos. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, hotéis e empresas do Galeão.
+S Primeira paisagem de quem chega ao Rio
+P O Galeão ocupa boa parte da Ilha com o aeroporto e áreas da Aeronáutica. Há também vila de casas, hotel e empresa de logística. Para quem recebe visitante, o jardim da entrada é o primeiro retrato da cidade.
+P Área aberta, vento e muito sol favorecem gramado grande e palmeira. Perto de pista existem regras próprias de altura e de atração de aves, então empresa da região deve checar antes de plantar árvore de fruta.
+G Orla, morro e praça
+- Praia Belo Jardim: trecho de orla do bairro.
+- Praça do Avião: referência de quem passa.
+- Morro do Limão: uma das elevações verdes.
+F grama|Entrada de empresa: gramado aparado e borda reta na frente da placa.
+F manutencao|Hotel: poda e limpeza cedo, sem barulho perto dos quartos.
+F plantio|Perto do aeroporto, evite planta que atraia bando de aves e confirme a regra.
+Q Entram em área da Aeronáutica?|Só com autorização. Para casa e empresa, consulte normalmente.
+Q Hotel pode pedir visita semanal?|Pode ser combinado, com horário silencioso e áreas definidas.
+Q Atendem as vilas residenciais?|Sim, mediante consulta sobre o acesso.
+# Honório Gurgel|Honório Gurgel|em|Zona Norte|cerca
+T Jardineiro em Honório Gurgel, RJ | Casa
+D Jardineiro em Honório Gurgel, Zona Norte do Rio, para casa, vila e quintal: poda, plantio, vasos e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas e vilas de Honório Gurgel.
+S Casa colada, parque por perto
+P Em Honório Gurgel, quase 40% do chão é construção, e só há uma praça no mapa que consultamos. Em compensação, a ciclovia do Parque Madureira passa pelo bairro e aproxima um grande gramado de quem não tem nenhum em casa.
+P Se o parque resolve o espaço, a casa pode ficar com o detalhe: portão com trepadeira, corredor com vasos, uma planta de cheiro perto da janela da sala.
+G Praça e ruas
+- Praça Pastor Horácio da Silva Júnior: a praça do bairro.
+- Ciclovia Parque Madureira: caminho até o parque.
+- Rua Ururaí: rua residencial.
+F cerca|Trepadeira de portão: amarre os ramos para dentro e corte o excesso todo mês.
+F vasos|Corredor: vasos retangulares encostados, com a mesma planta.
+F limpeza|Junta de cimento com mato: arranque, varra e feche.
+Q Trepadeira pesa no portão?|Pesa, principalmente molhada. Portão automático não deve receber planta.
+Q Que planta de cheiro usar na janela?|Jasmim, manacá ou manjericão, conforme o sol.
+Q Vocês atendem poucas horas de serviço?|Mande as fotos. O valor é pelo serviço, não pelo tamanho do bairro.
+# Cavalcanti|Cavalcanti|em|Zona Norte|plantio
+T Jardineiro em Cavalcanti, RJ | Casa e quintal
+D Jardineiro em Cavalcanti, Zona Norte do Rio, para casa, quintal em ladeira e vila: plantio, poda, vasos e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas e quintais de Cavalcanti.
+S Quintal com vista para o subúrbio
+P Cavalcanti sobe e desce entre Cascadura e Tomás Coelho. Do quintal alto se vê telhado até onde a vista alcança. É bom lugar para ter um banco, uma sombra e uma planta que não atrapalhe o horizonte.
+P Terreno alto drena rápido. A água vai embora antes de a raiz beber. Cobrir a terra, fazer bacia em volta do pé e regar em duas vezes ajuda mais que dobrar a quantidade.
+G Praça e pontos
+- Praça Oira: praça do bairro.
+- Morro da Serrinha: na divisa com Madureira.
+- Rua Silva Vale: ligação com Tomás Coelho.
+F plantio|Regue, espere dez minutos e regue de novo. A segunda água entra.
+F cerca|No lado da vista, planta baixa. Nos outros, altura para dar abrigo.
+F reparos|Banco, corrimão e degrau de quintal em ladeira: teste antes de confiar.
+Q Rega por gotejamento vale a pena?|Em terreno que seca rápido, costuma valer. O sistema simples pode ser avaliado.
+Q Dá para plantar em cima de pedra?|Só com camada de terra suficiente ou em vaso.
+Q Atendem casa com escadaria?|Sim. Diga quantos degraus.
+# Caju|Caju|no|Centro e arredores|plantio
+T Jardineiro no Caju, bairro do Rio | Casa e empresa
+D Jardineiro no Caju, na região portuária do Rio, para casa, empresa, pátio e vila: plantio, vasos, limpeza e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, vilas e pátios de empresa no Caju.
+S Bairro de porto com nome de fruta
+P O Caju já teve praia de banho e chácara de rei. Hoje convive com porto, estaleiro e caminhão, e com comunidades antigas de pescadores. O nome lembra o cajueiro, planta brasileira que gosta exatamente de sol, areia e brisa.
+P Um cajueiro anão em quintal ou pátio é uma homenagem que dá fruta. Precisa de espaço para a copa, sol pleno e solo que escoe. Em pátio de empresa, faz sombra sem levantar muito.
+G Praças e morro
+- Praça Colônia de Pesca Z-5: lembra os pescadores do bairro.
+- Praça das Bandeiras: outra praça local.
+- Morro de São João: elevação do Caju.
+F plantio|Cajueiro anão: sol, cova funda e poda leve para formar a copa.
+F manutencao|Pátio de empresa: poeira e fuligem pedem lavagem das plantas na visita.
+F limpeza|Terreno junto de galpão deve ficar sem mato e sem recipiente com água.
+Q Cajueiro cabe em quintal?|O anão cabe em quintal médio. O comum cresce muito para os lados.
+Q Vocês cuidam de jazigo em cemitério?|Não faz parte dos serviços anunciados. Pergunte antes de contar com isso.
+Q Atendem empresa do porto?|Pode consultar com regra de acesso e segurança.
+# Acari|Acari|em|Zona Norte|vasos
+T Jardineiro em Acari, RJ | Casa, laje e quintal
+D Jardineiro em Acari, Zona Norte do Rio, para casa, laje, comércio e quintal: vasos, plantio, poda e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, lajes e pequenos quintais de Acari.
+S Pouca praça, muita criatividade
+P No mapa que consultamos, Acari não aparece com nenhuma praça. O verde fica por conta de quem mora: vaso na escada, árvore no quintal, horta em balde. Cada planta dessas trabalha por muita gente.
+P Perto do rio, o terreno é baixo e alaga em temporal. Guarde os vasos no alto, evite terra solta e tenha uma lona para proteger a horta na pior semana do verão.
+G Ruas
+- Rua Guaiuba: rua residencial.
+- Rua Ipuera: outra via do bairro.
+- Estrada Rio D'Ouro: caminho antigo que segue para a Pavuna.
+F vasos|Vaso com alça e peso médio: dá para subir antes da chuva.
+F plantio|Árvore de quintal pequena, longe do esgoto e do muro.
+F limpeza|Depois da água baixar, retire lama e folha e descarte a terra dos vasos atingidos.
+Q Horta que pegou enchente pode ser comida?|Não. Descarte o que teve contato com a água e troque a terra.
+Q Como começar com pouco dinheiro?|Muda de vizinho, balde furado e composto. O serviço pode ser só a orientação do primeiro plantio.
+Q Vão até Acari?|Consulte com o endereço e um ponto de encontro.
+# Pequena África|Pequena África|na|Centro e arredores|manutencao
+T Jardineiro na Pequena África, RJ | Sobrado e pátio
+D Jardineiro na Pequena África, região portuária do Rio, para sobrado, centro cultural e pátio: vasos, plantio e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para sobrados, pátios e espaços culturais da Pequena África.
+S Planta também é memória
+P A Pequena África é a parte da zona portuária marcada pela história da população negra no Rio: Valongo, Pedra do Sal, casas de samba e de axé. Muitas plantas de quintal vieram com essa história, da arruda ao dendê, do abre-caminho à guiné.
+P Cuidar de um pátio aqui é respeitar o que está plantado e perguntar antes de tirar. Uma planta que parece mato pode ter uso e significado para quem vive na casa.
+G Jardins, morro e praças
+- Jardins Suspensos do Valongo: jardim histórico na encosta.
+- Praça dos Estivadores: homenagem aos trabalhadores do porto.
+- Morro da Conceição: ladeira e casario.
+- Praça Jornal do Comércio: junto do Cais do Valongo.
+F manutencao|Antes da poda, uma volta com o dono da casa para marcar o que não se toca.
+F vasos|Plantas de uso tradicional pedem sol e vaso próprio, sem mistura.
+F plantio|Pátio de casa cultural: canteiro identificado com o nome das plantas ensina quem visita.
+Q Vocês sabem o que é cada planta do meu quintal?|Mande foto. Na dúvida, nada é retirado sem a sua confirmação.
+Q Atendem centro cultural e terreiro?|Pode consultar. Seguimos a orientação da casa sobre o que mexer.
+Q Fazem placas com nomes das plantas?|Pode ser combinado como parte do plantio, em modelo simples.
+# Rocinha|Rocinha|na|Zona Sul|vasos
+T Jardineiro na Rocinha, RJ | Laje, casa e comércio
+D Jardineiro na Rocinha para laje, casa, comércio e projeto comunitário: vasos, horta, plantio e limpeza. Consulte no WhatsApp (21) 97202-5533.
+C Jardineiro para lajes, casas e comércios da Rocinha.
+S O nome já era de roça
+P Rocinha vem de roça pequena: aqui se plantava verdura vendida nas feiras da Zona Sul. A casa média hoje é das menores da cidade, com menos de cinquenta metros quadrados. A roça mudou para a laje, e continua fazendo sentido.
+P No alto, vento e sol. No beco, sombra e umidade. Na laje cabem tempero e pimenta. No beco, jiboia e samambaia em suporte alto, sem estreitar a passagem.
+G Verde
+- Floresta da Tijuca: a mata que encosta na parte alta.
+- Morro Dois Irmãos: a montanha ao lado.
+- Estrada da Gávea: a via que corta a comunidade.
+F vasos|Beco: suporte de parede acima da cabeça, com vaso leve e bem preso.
+F plantio|Laje: caixa rasa para folhas, balde fundo para pimenta e tomate.
+F limpeza|Calha e caixa d'água sem folha. Tampe tudo que segura água.
+Q Cabe horta em laje pequena?|Um metro quadrado com sol já rende tempero para a casa.
+Q Como o material sobe?|Em volumes pequenos, com ponto de encontro na Estrada da Gávea e acompanhamento.
+Q Atendem restaurante e hostel?|Pode consultar com horário calmo e medidas.
+# Tomás Coelho|Tomás Coelho|em|Zona Norte|limpeza
+T Jardineiro em Tomás Coelho, RJ | Casa e quintal
+D Jardineiro em Tomás Coelho, Zona Norte do Rio, para casa, conjunto e quintal: limpeza, poda, plantio e vasos. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, conjuntos e quintais de Tomás Coelho.
+S Metrô na porta, morro na janela
+P Tomás Coelho tem estação de metrô, rua de casa e encosta. Uma das ruas se chama Engenho do Mato, lembrança do que era a região antes do trilho. Em alguns quintais o mato ainda tenta voltar, e volta depressa.
+P Quem viaja todo dia de metrô tem pouco tempo para jardim. Melhor um quintal simples, com piso limpo, uma sombra e três vasos fortes, do que um projeto que vire culpa.
+G Ruas
+- Rua Engenho do Mato: nome que conta a história do lugar.
+- Rua Cardoso Quintão: ligação com Piedade.
+- Rua Moacir de Almeida: rua residencial.
+F limpeza|Uma limpeza completa e cobertura do solo. Depois, só manutenção leve.
+F vasos|Três vasos grandes com planta resistente aguentam uma semana corrida.
+F grama|Sem tempo para cortar? Troque grama por brita, forração ou piso drenante.
+Q Que planta aguenta quem quase não rega?|Suculentas e folhagens de folha grossa, em vaso que escoa.
+Q Marcam para sábado?|Conforme a agenda. Mande duas opções de data.
+Q Piso drenante é serviço de vocês?|Brita e pedrisco no jardim, sim. Piso de concreto drenante é obra.
+# Parada de Lucas|Parada de Lucas|em|Zona Norte|manutencao
+T Jardineiro em Parada de Lucas, RJ | Casa e pátio
+D Jardineiro em Parada de Lucas, Zona Norte do Rio, para casa, vila e pátio de empresa: limpeza, poda, reparos e vasos. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, vilas e pátios de Parada de Lucas.
+S Parada de trem que virou bairro
+P O nome vem da parada de trem nas terras de um lavrador chamado Lucas. De lavoura sobrou pouco, mas muita casa tem o pé de fruta e a couve no canto. Perto da Avenida Brasil, os pátios de empresa completam o cenário.
+P Couve é boa conselheira. Se ela cresce bonita, a terra presta. Se fica miúda e furada, falta adubo ou sobra praga. Antes de comprar flor, veja como anda a couve.
+G Praças e rua
+- Praça São João Berchmans: praça do bairro.
+- Praça Vereador Luís Carlos Aguiar: outra área aberta.
+- Rua Cordovil: rua que liga ao bairro vizinho.
+F reparos|Cerca de horta e portãozinho: conserto rápido que salva a plantação.
+F limpeza|Pátio de empresa: capina, retirada e pedrisco na borda.
+F plantio|Couve, cebolinha e pimenta para testar a terra antes do jardim.
+Q Minha couve está toda furada. O que é?|Pode ser lagarta. Olhe embaixo da folha de manhã e retire com a mão.
+Q Usam veneno na horta?|Não. O manejo é por retirada, água e planta saudável.
+Q Atendem empresa na Avenida Brasil?|Sim, mediante consulta de acesso e horário.
+# Vila Militar|Vila Militar|na|Zona Oeste|grama
+T Jardineiro na Vila Militar, RJ | Casa com gramado
+D Jardineiro na Vila Militar, Zona Oeste do Rio, para casa com gramado e jardim, com acesso autorizado: grama e poda. WhatsApp (21) 97202-5533.
+C Jardineiro para casas com jardim na Vila Militar, mediante autorização de acesso.
+S Casas com gramado e rua de árvores
+P A Vila Militar é uma das áreas mais abertas da cidade: só 7% construída, com ruas arborizadas e casas recuadas. O gramado na frente faz parte do padrão. Manter igual ao do vizinho é quase uma regra não escrita.
+P Quem mora em residência funcional muda com frequência. Deixar o jardim em ordem na entrega, e receber a casa nova com mato alto, são duas situações comuns em que um serviço único resolve.
+G Praça e morros
+- Praça Marechal Deodoro: a praça principal.
+- Morro do Capistrano: elevação da região.
+- Avenida Duque de Caxias: a avenida central.
+F grama|Entrega de imóvel: corte, borda e retirada de folha na semana da vistoria.
+F cerca|Cerca viva no padrão da rua: mesma altura, mesma linha.
+F vasos|Quem se muda leva o vaso. Plante no chão só o que pode ficar.
+Q Precisa de autorização para entrar?|Em área controlada, sim. O morador providencia e informa os dados exigidos.
+Q Fazem serviço para entrega de casa?|Sim, pode pedir com a data da vistoria.
+Q Há vínculo com o Exército?|Nenhum. O serviço é particular, para moradores.
+# Barros Filho|Barros Filho|em|Zona Norte|limpeza
+T Jardineiro em Barros Filho, RJ | Casa e terreno
+D Jardineiro em Barros Filho, Zona Norte do Rio, para casa, conjunto, galpão e terreno: limpeza, poda e plantio. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, conjuntos e terrenos de Barros Filho.
+S Rua de casa, galpão e rio
+P Barros Filho fica ao lado da Avenida Brasil, com galpões, conjuntos e casas entre dois rios. Terreno parado ali fecha de capim em poucas semanas de chuva, e quem sofre é o vizinho do lado.
+P Se o terreno é seu, manter limpo evita multa, lixo e reclamação. Se é do outro, a reclamação vai para a Prefeitura. O que dá para fazer por conta própria é proteger a sua divisa.
+G Praças e largo
+- Praça Norma Bengell: homenagem à atriz.
+- Largo Aqualtune: nome de princesa africana, avó de Zumbi dos Palmares.
+- Morro do Chaves: a elevação do bairro.
+F limpeza|Lote vazio: roçada a cada dois ou três meses na época de chuva.
+F cerca|Arbusto espinhoso na divisa inibe quem pula muro. Longe da passagem de criança.
+F plantio|Divisa protegida com faixa de brita e arbusto do lado de dentro.
+Q O terreno do lado está abandonado. Vocês limpam?|Só com autorização do dono. Denúncia é pelo canal da Prefeitura.
+Q Emitem recibo do serviço?|Combine isso no orçamento, antes da data.
+Q Trabalham em galpão?|Sim, mediante consulta de acesso e segurança.
+# Jacarezinho|Jacarezinho|no|Zona Norte|vasos
+T Jardineiro no Jacarezinho, RJ | Laje e casa
+D Jardineiro no Jacarezinho, Zona Norte do Rio, para laje, casa, comércio e projeto social: vasos, horta e plantio. WhatsApp (21) 97202-5533.
+C Jardineiro para lajes, casas e projetos do Jacarezinho.
+S Verde em cinquenta metros quadrados
+P No Jacarezinho a construção média tem cinquenta metros quadrados. Planta precisa disputar lugar com tudo. Por isso cada uma deve ter função: esfriar a laje, temperar a comida, esconder a caixa d'água ou só alegrar.
+P Uma parede com sol recebe garrafas ou canos cortados com hortaliça. Uma laje recebe lona de sombra e baldes. O investimento é baixo e o ganho aparece na conta da feira.
+G Ruas
+- Rua do Rio: segue o curso da água.
+- Rua Comandante Gracindo de Sá: rua do bairro.
+- Morro do Jacarezinho: a parte alta da comunidade.
+F vasos|Cano cortado na parede: fure embaixo, incline um pouco e colete a água.
+F plantio|Cebolinha e coentro primeiro. São rápidos e ensinam a regar.
+F limpeza|Laje livre de entulho: menos peso, menos bicho, mais lugar para planta.
+Q Terra em cano seca rápido?|Seca. Regue uma ou duas vezes por dia no calor.
+Q Projeto social pode pedir oficina?|O serviço é de jardinagem. Uma demonstração durante o plantio pode ser combinada.
+Q Como marcar o acesso?|Com ponto de encontro e acompanhante da casa.
+# Cidade de Deus|Cidade de Deus|na|Zona Sudoeste|plantio
+T Jardineiro na Cidade de Deus, RJ | Casa e praça
+D Jardineiro na Cidade de Deus, em Jacarepaguá, para casa, apartamento e projeto: plantio, vasos, poda e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, apartamentos e projetos da Cidade de Deus.
+S Bairro cheio de pracinhas
+P A Cidade de Deus foi planejada com pequenas praças entre as quadras, muitas com nome bíblico: Adão, Eli, Jaco. Cada pracinha é um quintal dividido por dezenas de casas. Quando alguém adota uma árvore, a sombra é de todos.
+P Dentro de casa, o quintal original quase sempre virou cômodo. Sobrou a frente, com um metro de terra ou de cimento. Um vaso grande de cada lado da porta já muda a chegada.
+G Praças
+- Praça Adão: uma das praças de nome bíblico.
+- Praça Demétrio: praça entre as quadras.
+- Praça Cleopatra: a rainha do Egito também tem lugar aqui.
+F plantio|Porta de casa: uma planta que gosta do sol da rua e não estreita a passagem.
+F vasos|Vaso grande e pesado na entrada é mais difícil de tombar ou sumir.
+F limpeza|Beira de canal pede atenção com mosquito. Vire tudo que junta água.
+Q Posso plantar na pracinha?|Praça é pública. Combine com a Prefeitura e com os vizinhos.
+Q Atendem apartamento do conjunto?|Sim, para vasos e janela, com fotos.
+Q Horta de quadra: como começar?|Um canteiro, três famílias e uma escala de rega. Depois cresce.
+# Santo Cristo|Santo Cristo|no|Centro e arredores|manutencao
+T Jardineiro no Santo Cristo, RJ | Prédio e sobrado
+D Jardineiro no Santo Cristo, no Porto do Rio, para condomínio novo, sobrado e empresa: vasos, poda e manutenção. WhatsApp (21) 97202-5533.
+C Jardineiro para condomínios novos, sobrados e empresas do Santo Cristo.
+S Torre nova ao pé do morro antigo
+P O Santo Cristo vive duas épocas ao mesmo tempo. Junto da orla sobem condomínios com área de lazer no alto da garagem. No Morro do Pinto, sobrados e casas seguem com quintal, gato e vista da ponte.
+P Jardim sobre garagem tem pouca terra e muita exigência: raiz contida, água que escoa, planta que não cresça demais. No morro, a terra é antiga e boa. O problema é chegar com o material.
+G Morro, largo e praças
+- Morro do Pinto: casario com vista da região portuária.
+- Praça Santo Cristo: a praça da igreja.
+- Largo José Francisco Fraga: largo do bairro.
+F manutencao|Condomínio novo: revisão do jardim no primeiro ano, enquanto a planta se adapta.
+F plantio|Sobre laje de garagem: espécies de raiz rasa e porte baixo.
+F limpeza|Quintal do morro: desça os restos em sacos médios, com ponto de coleta combinado.
+Q Quem verifica a impermeabilização do jardim do prédio?|Empresa de engenharia. Se houver infiltração, resolva antes de replantar.
+Q As plantas da entrega morreram. Trocam?|Sim, mas primeiro se descobre o motivo: rega, vento ou terra rasa.
+Q Atendem o Morro do Pinto?|Mediante consulta com a rua e o acesso.
+# Engenho da Rainha|Engenho da Rainha|no|Zona Norte|grama
+T Jardineiro no Engenho da Rainha, RJ | Conjunto
+D Jardineiro no Engenho da Rainha, Zona Norte do Rio, para conjunto, condomínio e casa: grama, poda e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para conjuntos, condomínios e casas do Engenho da Rainha.
+S Terras de Carlota Joaquina, gramado de conjunto
+P O nome guarda a memória da propriedade ligada a Carlota Joaquina. Hoje há conjuntos grandes, com muito espaço entre os prédios: só 18% do bairro é construção. Esse espaço pode ser gramado, horta, sombra ou depósito de sofá velho.
+P Em área grande, o truque é não tratar tudo igual. Perto das portas, jardim cuidado. No meio, grama rústica e árvores. Nas bordas, arbusto que fecha. O custo cai e o resultado aparece.
+G Praças e estrada
+- Praça Abuna: praça do bairro.
+- Praça Professor São Paulo: outra área aberta.
+- Estrada Adhemar Bebiano: a via principal.
+F grama|Três padrões de corte: baixo na porta, médio no meio, roçada na borda.
+F manutencao|Conjunto grande: rodízio de quadras, com calendário afixado.
+F cerca|Arbusto na borda reduz descarte de lixo e atalho.
+Q Quanto custa manter o gramado do conjunto?|Depende da metragem, do terreno e do recolhimento. Um croqui com medidas já permite propor.
+Q Dá para fazer só as áreas perto dos blocos?|Dá, e é um bom começo.
+Q Removem sofá e entulho?|Não. Isso é coleta especial. O jardim entra depois.
+# Vaz Lobo|Vaz Lobo|em|Zona Norte|vasos
+T Jardineiro em Vaz Lobo, RJ | Casa, vila e varanda
+D Jardineiro em Vaz Lobo, entre Madureira e Irajá, para casa, vila e varanda: vasos, poda, plantio e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, vilas e varandas de Vaz Lobo.
+S Varanda de subúrbio, cadeira e samambaia
+P Vaz Lobo é pequeno e fica no encontro de três avenidas. Saindo delas, a rua volta a ser de casa, com varanda de piso vermelho, cadeira de ferro e samambaia. É uma imagem do subúrbio carioca que muita gente quer de volta.
+P Samambaia bonita tem segredo simples: claridade sem sol direto, terra úmida e nada de vento encanado. Quem pendura no corredor de vento varre folha seca todo dia.
+G Morro e ruas
+- Morro do Sapê: elevação na divisa do bairro.
+- Rua Lima Drumond: rua residencial.
+- Rua Professor Burlamaqui: outra rua de casas.
+F vasos|Samambaia: molhe a terra, borrife a folha e vire o vaso uma vez por semana.
+F manutencao|Varanda com muita planta: visita a cada estação para adubo e troca de terra.
+F reparos|Gancho de teto: confira a bucha. Samambaia molhada pesa bastante.
+Q Por que minha samambaia seca nas pontas?|Ar seco, vento ou falta de água. Mude de lugar antes de adubar.
+Q Quanto adubo usar?|Pouco e com regularidade. Excesso queima a raiz.
+Q Fazem a varanda inteira?|Sim. Mande foto geral, número de vasos e o horário do sol.
+# Manguinhos|Manguinhos|em|Zona Norte|plantio
+T Jardineiro em Manguinhos, RJ | Casa e projeto
+D Jardineiro em Manguinhos, Zona Norte do Rio, para casa, conjunto, horta comunitária e empresa: plantio e limpeza. WhatsApp (21) 97202-5533.
+C Jardineiro para casas, conjuntos e projetos de Manguinhos.
+S Terra de mangue, vocação para horta
+P Manguinhos tem no nome o mangue que existia antes dos aterros. Hoje abriga um castelo de ciência, conjuntos e comunidades, e ficou conhecido por uma grande horta urbana. É prova de que se colhe comida boa mesmo no meio da cidade.
+P Solo de aterro precisa de análise ou de canteiro com terra nova. Feito isso, o resto é sol, água e gente comprometida. Horta sem dono seca em duas semanas.
+G Verde
+- Parque da Ciência: área aberta com brinquedos científicos, na Fiocruz.
+- Largo Jardim das Rosas: largo com nome de jardim.
+- Rua Leopoldo Bulhões: a via central.
+F plantio|Canteiro de horta: um metro de largura, para alcançar o meio dos dois lados.
+F limpeza|Área de futuro plantio: tire o entulho e deixe o sol bater alguns dias.
+F manutencao|Projeto: visita mensal de apoio, com a comunidade cuidando no dia a dia.
+Q Como saber se o solo é seguro para comida?|Com análise de laboratório. Sem ela, use terra nova em canteiro elevado.
+Q Que largura deve ter o corredor da horta?|O suficiente para um carrinho e uma cadeira de rodas passarem.
+Q Vocês têm ligação com a Fiocruz?|Não. O parque é citado como passeio.

@@ -1,5 +1,5 @@
 """Gera o site na pasta ../site a partir de negocio.json, servicos.json, bairros.json e blog.json."""
-import html, json, pathlib, shutil, urllib.parse
+import html, json, pathlib, shutil, unicodedata, urllib.parse
 from artes import arte
 AQUI = pathlib.Path(__file__).parent; OUT = AQUI.parent / "site"
 N = json.loads((AQUI/"negocio.json").read_text("utf-8")); B = json.loads((AQUI/"bairros.json").read_text("utf-8")); P = json.loads((AQUI/"blog.json").read_text("utf-8")); S = json.loads((AQUI/"servicos.json").read_text("utf-8")); SV = {s["id"]: s for s in S}
@@ -28,7 +28,7 @@ def lk(b): return f'<a href="{b["arquivo"]}">{e(b["nome"])}</a>'
 def zonas():
     z = {}
     for b in B: z.setdefault(b["regiao"].split(" ·")[0], []).append(lk(b))
-    return "<strong>Veja a página do seu bairro:</strong></p>" + "".join(f'<p class="local-links"><strong>{e(k)}:</strong> {" · ".join(v)}</p>' for k, v in z.items()) + "<p>Não achou o seu bairro? Pergunte pelo WhatsApp."
+    return "<strong>Veja a página do seu bairro:</strong></p>" + "".join(f'<details><summary>{e(k)} ({len(v)})</summary><p class="local-links">{" · ".join(sorted(v, key=lambda x: unicodedata.normalize("NFKD", x.split(">")[1])))}</p></details>' for k, v in z.items()) + "<p>Não achou o seu bairro? Pergunte pelo WhatsApp."
 def pagina(arq, titulo, desc, corpo, faixa, trilha=None, extra=(), pai=("Bairros atendidos", "index.html#bairros"), raiz=""):
     url = D + "/" + ("" if arq == "index.html" else arq); feitas.append(url)
     g = [{"@type": "HomeAndConstructionBusiness", "@id": D+"/#empresa", "name": "Jardineiro RJ", "url": D+"/", "telephone": TEL, "image": D+"/compartilhar.jpg", "areaServed": {"@type": "City", "name": "Rio de Janeiro"}}, *extra]
