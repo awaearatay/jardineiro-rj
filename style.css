@@ -72,9 +72,9 @@ aside p{margin:14px 0;font-size:14px}
 @media(min-width:1001px){.cards:has(>:nth-child(7)):not(.posts){grid-template-columns:repeat(8,1fr);gap:20px}.cards:has(>:nth-child(7)):not(.posts)>*{grid-column:span 2}.cards:not(.posts)>:nth-child(5):nth-last-child(3){grid-column:2/span 2}.cards:has(>:nth-child(7)):not(.posts) article>div:last-child{padding:20px}}
 @media(min-width:1001px){.posts:has(>:nth-child(4)){grid-template-columns:repeat(4,1fr)}}
 .posts article{position:relative}.posts a::after{content:"";position:absolute;inset:0;border-radius:12px}.posts a:focus-visible{outline:0}.posts a:focus-visible::after{outline:3px solid #2a7068;outline-offset:-3px}.posts article:hover{box-shadow:0 6px 22px #173e4d2e}.posts article:hover a{background:var(--mint)}
-.artigo{max-width:880px;margin:auto}
+.artigo{max-width:880px;margin:auto}.section.fontes{max-width:880px;margin:auto;padding-block:0}.fontes .note{margin-top:0}.artigo:has(+.fontes){padding-bottom:24px}
 .artigo h2{margin-top:38px;font-size:clamp(24px,2.4vw,32px)}.artigo h2:first-child{margin-top:0}
-.artigo .note a{color:#276c64;text-decoration:underline}
+.artigo .note a,.fontes a{color:#276c64;text-decoration:underline}
 details{padding:20px 0;border-bottom:1px solid var(--mint)}
 summary{color:var(--ink);font-weight:700;cursor:pointer}
 details p{margin:14px 0 0;max-width:850px;font-size:16px}
@@ -105,7 +105,7 @@ footer a:not(.brand):hover{text-decoration:underline}
  .section{padding-block:42px}
  .section:not(.services)+.section:not(.services){padding-top:0}
  .caminho+main>.section:first-child{padding-top:16px}details+p{margin-top:16px}
- .artigo{max-width:none;margin:0;columns:2 400px;column-gap:55px}.artigo h2{margin-top:26px;break-after:avoid}.artigo p{break-inside:avoid}
+ .section.fontes{max-width:none;margin:0;padding-bottom:42px}.artigo:has(+.fontes){padding-bottom:16px}.artigo{max-width:none;margin:0;columns:2 400px;column-gap:55px}.artigo h2{margin-top:26px;break-after:avoid}.artigo p{break-inside:avoid}
  .local-columns{margin-top:0}
  .grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 50px}.lugares h3{margin-top:10px}.note{margin-top:14px;max-width:none}
  .regioes ul{max-width:none;columns:2;column-gap:55px}.regioes li{break-inside:avoid}
