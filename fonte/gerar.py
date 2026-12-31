@@ -1,10 +1,11 @@
 """Gera o site na pasta ../site a partir de negocio.json, servicos.json, bairros.json e blog.json."""
-import html, json, pathlib, shutil, unicodedata, urllib.parse
+import hashlib, html, json, pathlib, shutil, unicodedata, urllib.parse
 from artes import arte
 AQUI = pathlib.Path(__file__).parent; OUT = AQUI.parent / "site"
 N = json.loads((AQUI/"negocio.json").read_text("utf-8")); B = json.loads((AQUI/"bairros.json").read_text("utf-8")); P = json.loads((AQUI/"blog.json").read_text("utf-8")); S = json.loads((AQUI/"servicos.json").read_text("utf-8")); SV = {s["id"]: s for s in S}
 shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(AQUI/"estatico", OUT, ignore=lambda d, l: [f for f in l if f.endswith(".webp") and pathlib.Path(d).name == "fotos" and (AQUI/"estatico/artes"/f).exists()])
 e = html.escape; D = N["dominio"]; PUB = N["publicar"]; TEL = "+" + N["whatsapp"]; feitas = []
+VCSS = hashlib.md5((AQUI/"estatico/style.css").read_bytes()).hexdigest()[:8]  # muda quando o estilo muda, para o navegador não usar o antigo
 def zap(t): return e(f'https://wa.me/{N["whatsapp"]}?text=' + urllib.parse.quote(t))
 FOLHA = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 45C6 38 3 21 7 6c14 4 20 18 17 39Z" fill="#098c59"/><path d="M26 45c-1-16 5-25 19-29 1 15-5 26-19 29Z" fill="COR"/></svg>'
 def logo(cor): return FOLHA.replace("COR", cor) + "<b>Jardineiro RJ<small>JARDIM BEM CUIDADO</small></b>"
@@ -49,7 +50,7 @@ def pagina(arq, titulo, desc, corpo, faixa, trilha=None, extra=(), pai=("Bairros
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc)}">
 {f"""<meta name="keywords" content="{e(tags)}">""" if tags else ""}<meta name="robots" content="{"index, follow, max-image-preview:large" if PUB else "noindex"}"><link rel="canonical" href="{url}"><meta name="theme-color" content="#173E4D">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{D}/compartilhar.jpg">
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v={VCSS}">
 <script type="application/ld+json">{ld}</script></head><body>
 {aviso}<div class="topbar"><span>⌖ {e(faixa)}</span><a href="tel:{TEL}">{N["telefone"]}</a></div>
 <header><a class="brand" href="index.html" aria-label="Jardineiro RJ, início">{logo("#6fae3a")}</a><nav aria-label="Menu principal">{menu(arq)}</nav></header>
