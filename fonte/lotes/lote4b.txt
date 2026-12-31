@@ -354,7 +354,7 @@ F plantio|Cajueiro anão: sol, cova funda e poda leve para formar a copa.
 F manutencao|Pátio de empresa: poeira e fuligem pedem lavagem das plantas na visita.
 F limpeza|Terreno junto de galpão deve ficar sem mato e sem recipiente com água.
 Q Cajueiro cabe em quintal?|O anão cabe em quintal médio. O comum cresce muito para os lados.
-Q Vocês cuidam de jazigo em cemitério?|Não faz parte dos serviços anunciados. Pergunte antes de contar com isso.
+Q Vocês cuidam de jazigo em cemitério?|Sim, da parte verde: grama, plantas e limpeza. Mande foto e siga as regras de acesso do cemitério.
 Q Atendem empresa do porto?|Pode consultar com regra de acesso e segurança.
 # Acari|Acari|em|Zona Norte|vasos
 T Jardineiro em Acari, RJ | Casa, laje e quintal
