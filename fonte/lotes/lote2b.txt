@@ -1,4 +1,4 @@
-# Alto da Boa Vista|Alto da Boa Vista|no|Zona Norte|plantio
+# Alto da Boa Vista|Alto da Boa Vista|no|Zona Norte|
 T Jardineiro no Alto da Boa Vista, RJ | Casa na mata
 D Jardineiro no Alto da Boa Vista para casa cercada de floresta: plantas de sombra, limpeza de folhas e poda. WhatsApp (21) 97202-5533.
 C Jardineiro para casas dentro da floresta, no Alto da Boa Vista.
@@ -20,7 +20,7 @@ F manutencao|Musgo no piso volta sempre. A visita regular mantém a passagem seg
 Q Posso ter grama no Alto da Boa Vista?|Só onde há clareira com sol. Nos outros pontos a forração de sombra dá um tapete verde com menos frustração.
 Q Árvore da floresta ameaça meu telhado. Quem resolve?|É caso para o órgão ambiental e a Prefeitura, com autorização. Não faça corte por conta própria.
 Q O que fazer com tanta folha?|Parte vira cobertura de canteiro, parte vai para a compostagem. O excesso é ensacado conforme o combinado.
-# São Conrado|São Conrado|em|Zona Sul|manutencao
+# São Conrado|São Conrado|em|Zona Sul|
 T Jardineiro em São Conrado, RJ | Condomínio e casa
 D Jardineiro em São Conrado para condomínio, casa e cobertura perto do mar: grama, cerca viva e plantas resistentes. WhatsApp (21) 97202-5533.
 C Jardineiro para condomínios com jardim grande e casas de encosta em São Conrado.
@@ -40,7 +40,7 @@ F cerca|Cerca viva na divisa com a rua cresce dos dois lados. Combine quem liber
 Q Fazem manutenção de jardim de condomínio em São Conrado?|Pode pedir proposta. Mande fotos das áreas, a metragem do gramado e quantas visitas por mês o prédio imagina.
 Q Palmeira precisa de poda?|Retira-se folha seca. Tirar folha verde demais enfraquece a planta. Altura e acesso definem se o serviço é possível.
 Q A maresia chega até a encosta?|Chega menos, mas chega em dia de ressaca e vento. Repare nas folhas do lado do mar para comparar.
-# Jardim Botânico|Jardim Botânico|no|Zona Sul|manutencao
+# Jardim Botânico|Jardim Botânico|no|Zona Sul|
 T Jardineiro no Jardim Botânico, bairro do Rio | RJ
 D Jardineiro para casas, vilas e prédios do bairro Jardim Botânico, no Rio: plantas de sombra, poda, vasos e piscina. WhatsApp (21) 97202-5533.
 C Jardineiro para quem mora no bairro do Jardim Botânico, em casa, vila ou prédio com pátio.
@@ -61,7 +61,7 @@ F vasos|Pátio de vila com pouca luz fica bem com três ou quatro folhagens gran
 Q Este site é do parque Jardim Botânico?|Não. O Jardineiro RJ é um serviço particular para casas e prédios e não tem vínculo com o parque.
 Q Orquídea na árvore do quintal precisa de cuidado?|Pouco: luz filtrada, umidade e amarração que não aperte. Evite cobrir as raízes com terra.
 Q Como tirar menos folha da piscina?|Troque ou afaste as plantas que soltam folha miúda e mantenha a copa fora da linha da água com poda leve.
-# Leblon|Leblon|no|Zona Sul|vasos
+# Leblon|Leblon|no|Zona Sul|
 T Jardineiro no Leblon, RJ | Varanda, prédio e casa
 D Jardineiro no Leblon para varanda, cobertura, jardim de prédio e casa: vasos, plantas para maresia e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para varandas, coberturas e jardins de prédio no Leblon.
@@ -123,7 +123,7 @@ F manutencao|Prédio com zelador funciona bem em dupla: ele rega, a visita poda,
 Q Cuidam de jardim interno de prédio?|Pode pedir proposta. Envie foto do pátio de dia, a medida e se há ponto de água.
 Q Tenho só uma janela. Dá para ter planta?|Dá, com espécie de luz indireta e vaso apoiado do lado de dentro.
 Q Qual horário é melhor para trabalhar no prédio?|O que o condomínio permitir. Informe a regra de barulho e se o material sobe pelo elevador de serviço.
-# Lagoa|Lagoa|na|Zona Sul|manutencao
+# Lagoa|Lagoa|na|Zona Sul|
 T Jardineiro na Lagoa, RJ | Prédio, varanda e casa
 D Jardineiro na Lagoa Rodrigo de Freitas para jardim de prédio, varanda grande e casa: poda, vasos e manutenção. WhatsApp (21) 97202-5533.
 C Jardineiro para prédios com jardim e varandas com vista na Lagoa.

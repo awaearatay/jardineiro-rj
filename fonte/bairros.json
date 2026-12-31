@@ -102,6 +102,14 @@
    [
     "Dá para fazer jardim em condomínio?",
     "Dá. Informe na mensagem se é a área da sua casa ou a área comum, e se a portaria pede cadastro de prestador."
+   ],
+   [
+    "Posso plantar no canteiro da calçada em frente de casa?",
+    "Canteiro baixo e livre para o pedestre costuma ser simples. Árvore em calçada é assunto da Prefeitura, pelo 1746."
+   ],
+   [
+    "Aroeira-pimenta dá alergia?",
+    "Pode irritar a pele de algumas pessoas. Use luva na poda e evite plantar junto de área de criança."
    ]
   ],
   "vizinhos": [
@@ -121,6 +129,43 @@
    [
     "reparos",
     "Deck e pergolado perto do mar pedem revisão de parafuso e verniz antes do verão."
+   ]
+  ],
+  "blocos": [
+   [
+    "O barracão perto da Pedra do Pontal",
+    [
+     "O projeto de urbanização do Recreio é de 1953, do engenheiro José Otacílio Saboya Ribeiro. Os lotes foram vendidos no fim daquela década, com um barracão perto da Pedra do Pontal servindo de ponto de venda. Boa parte das ruas só recebeu asfalto nos anos 2000. Em muito terreno, a areia original continua logo abaixo do gramado."
+    ]
+   ],
+   [
+    "Que árvores estão nas ruas",
+    [
+     "Um estudo sobre o bairro encontrou principalmente espécies de fora: flamboyant, amendoeira, leucena e coqueiro. Entre as nativas, só a aroeira-pimenta apareceu. É uma pena, porque a restinga oferece planta que já nasceu para esse chão.",
+     "A leucena merece atenção no quintal. Ela solta muita semente e forma um mato difícil de tirar. Arranque a muda pequena, com raiz, depois da chuva."
+    ]
+   ],
+   [
+    "Quatro plantas de areia para começar",
+    [
+     "Clúsia para volume, pitangueira para fruta e cerca, bromélia de sol no lugar mais seco e aroeira-pimenta onde houver espaço para copa. Compre em viveiro. Tirar planta de parque ou da beira da praia é proibido e raramente pega."
+    ]
+   ],
+   [
+    "O primeiro verão de um jardim na areia",
+    [
+     "Regue menos vezes e com mais água, para a raiz descer. Ponha folha seca ou casca sobre a terra. Adube em doses pequenas, porque a água leva o excesso para baixo antes de a planta usar. A partir do segundo ano o jardim pede bem menos."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História do Recreio, Diário do Rio",
+    "https://diariodorio.com/do-barracao-de-madeira-aos-predios-de-luxo-a-historia-do-recreio-dos-bandeirantes/"
+   ],
+   [
+    "Estudo sobre plantas de restinga no Recreio",
+    "https://www.redalyc.org/journal/3213/321366102010/321366102010.pdf"
    ]
   ]
  },
@@ -183,6 +228,14 @@
    [
     "A maresia queima a cerca viva?",
     "Pode queimar as folhas do lado que recebe o vento. Uma foto dos dois lados da cerca ajuda a ver se é sal, falta de água ou praga."
+   ],
+   [
+    "O condomínio pode proibir planta na varanda?",
+    "As regras de fachada ficam na convenção e no regimento. Consulte antes de pendurar jardineira ou fechar a frente com folhagem."
+   ],
+   [
+    "Jacaré ou capivara pode aparecer no jardim perto da lagoa?",
+    "Pode. Não alimente nem tente tirar. Afaste crianças e animais e chame a Patrulha Ambiental pelo 1746."
    ]
   ],
   "vizinhos": [
@@ -202,6 +255,43 @@
    [
     "cerca",
     "Cerca viva comprida precisa de linha guia para não ondular. Informe metros e altura."
+   ]
+  ],
+  "blocos": [
+   [
+    "Um areal que virou bairro",
+    [
+     "Antes das avenidas, a Barra era um grande areal com alagadiços, difícil de plantar. O plano de Lúcio Costa ficou pronto em 1969, e os condomínios vieram na década seguinte. Muito jardim daqui foi montado sobre aterro ou areia, com uma camada de terra boa por cima. Quando essa camada é fina, a planta pode ir bem no primeiro ano e parar no segundo."
+    ]
+   ],
+   [
+    "Teste da pá, antes de comprar muda",
+    [
+     "Abra um buraco de dois palmos no canteiro. Terra escura até o fundo é boa notícia. Se a areia clara aparece logo, o canteiro precisa de composto e de cobertura morta antes de receber arbusto. Se o buraco junta água, o caso é de drenagem, e adubo nenhum resolve."
+    ]
+   ],
+   [
+    "Assembleia, síndico e jardim comum",
+    [
+     "Mudança grande no jardim do condomínio costuma passar por assembleia. Leve três coisas prontas: foto da área hoje, lista das plantas com altura adulta e custo de manutenção por mês. Sem o terceiro item, o jardim novo é aprovado e fica sem quem cuide.",
+     "Peça também a planta das tubulações e dos cabos enterrados. Pá e raiz encontram os dois."
+    ]
+   ],
+   [
+    "O que ver no Bosque da Barra",
+    [
+     "O parque foi criado para guardar a restinga, tem cerca de 50 hectares e abre de terça a domingo. Repare em como as plantas de areia crescem juntas, em moitas, protegendo umas às outras do vento. No jardim de casa, plantar em grupo dá o mesmo resultado."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História da Barra, Diário do Rio",
+    "https://diariodorio.com/conheca-a-historia-da-barra-da-tijuca/"
+   ],
+   [
+    "Bosque da Barra, Diário do Rio",
+    "https://www.diariodorio.com/bosque-da-barra-um-dos-parques-naturais-mais-tradicionais-do-rio/"
    ]
   ]
  },
@@ -269,6 +359,14 @@
    [
     "De quanto em quanto tempo limpar as folhas?",
     "Depende das árvores em volta. Quem mora colado à mata costuma precisar de visitas mais próximas do que quem tem só grama."
+   ],
+   [
+    "Posso colher muda no Bosque da Freguesia?",
+    "Não. É parque natural, e a retirada de planta não é permitida. Peça muda a um vizinho ou compre em viveiro."
+   ],
+   [
+    "Tenho mangueira e jaqueira encostadas no muro. É problema?",
+    "Vale uma avaliação. Raiz e tronco crescem por muitos anos. O corte de árvore pode depender de autorização da Prefeitura."
    ]
   ],
   "vizinhos": [
@@ -289,6 +387,39 @@
    [
     "manutencao",
     "Condomínio de casas pode somar jardins no mesmo dia e dividir o deslocamento."
+   ]
+  ],
+  "blocos": [
+   [
+    "Uma fazenda que voltou a ser mata",
+    [
+     "O Bosque da Freguesia já foi fazenda. A área foi tombada em 1992 e virou parque natural municipal em 2003. A mata que se vê hoje cresceu de novo, e o trabalho ali é trocar aos poucos as plantas invasoras por nativas. É um bom retrato do que acontece em quintal antigo quando alguém decide o que fica e o que sai."
+    ]
+   ],
+   [
+    "Cinquenta e seis aves na vizinhança",
+    [
+     "Um levantamento contou 56 espécies de aves no bosque, com o sanhaço-do-coqueiro entre as mais vistas. Boa parte come fruta ou inseto. Se o quintal tiver uma fruteira, água limpa e nada de veneno, algumas passam por lá também.",
+     "Antes de podar, procure ninho. Se houver, marque o galho e deixe aquele lado para depois que os filhotes saírem."
+    ]
+   ],
+   [
+    "Quintal com árvore frutífera velha",
+    [
+     "Comece pelos galhos secos e pelos que se cruzam. Retire no máximo um quarto da copa por vez, para a árvore não gastar toda a força em broto fino. Fruta caída vai para o saco no mesmo dia, porque atrai mosca e rato."
+    ]
+   ],
+   [
+    "Sombra o dia todo, terra compactada",
+    [
+     "Onde o carro manobra ou a criança corre, a terra vira tijolo. Fure com garfo de jardim, espalhe composto e cubra com folha triturada. Só plante a forração duas ou três semanas depois."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Aves do Parque da Freguesia, INEA",
+    "https://www.inea.rj.gov.br/wp-content/uploads/2024/04/128_144-Analise-da-Avifauna-na-Unidade-de-Conservacao-da-Natureza-Parque-Natural-Municipal-da-Freguesia.pdf"
    ]
   ]
  },
@@ -356,6 +487,14 @@
    [
     "Posso cortar mato na divisa com o Parque da Pedra Branca?",
     "Consulte antes o órgão ambiental. Perto de unidade de conservação há regras próprias para retirar vegetação."
+   ],
+   [
+    "Quando é a época do caqui na região?",
+    "A colheita costuma ir de março a maio. Quem tem caquizeiro em casa deve deixar a poda para depois dela, no inverno."
+   ],
+   [
+    "A roçada pode ser feita com fogo?",
+    "Não. Fogo em mato sem autorização é proibido e põe a serra em risco. O material roçado vira cobertura do próprio terreno."
    ]
   ],
   "vizinhos": [
@@ -375,6 +514,42 @@
    [
     "reparos",
     "Porteira, mourão e cerca de madeira entram na lista antes da chuva de verão."
+   ]
+  ],
+  "blocos": [
+   [
+    "O quilombo que cultiva dentro da floresta",
+    [
+     "No alto do bairro fica o Quilombo Cafundá Astrogilda, com cerca de 300 famílias. Banana, caqui e hortaliça crescem ali no meio das árvores, e parte da colheita vai para feiras da Zona Oeste. Um estudo da Embrapa mediu a terra dessas roças e encontrou mais carbono guardado nelas do que na mata ao lado. Plantar em camadas, com árvore por cima, faz bem ao solo."
+    ]
+   ],
+   [
+    "A mesma ideia no fundo do sítio",
+    [
+     "Escolha uma faixa e plante em três alturas: uma fruteira alta, bananeira ou café no meio e uma forração no chão. A folha que cai fica onde está. Em dois ou três anos, aquele pedaço deixa de precisar de roçada."
+    ]
+   ],
+   [
+    "Terra ácida pede calcário, com medida",
+    [
+     "O solo da serra costuma ser ácido e pobre. Antes de gastar com adubo, faça análise de solo: junte terra de vários pontos, misture e mande uma amostra para o laboratório. O resultado diz quanto calcário usar. Jogar no olho pode piorar."
+    ]
+   ],
+   [
+    "Cavalo, cachorro e jardim no mesmo terreno",
+    [
+     "Separe o jardim do pasto com cerca antes de plantar. Espirradeira, comigo-ninguém-pode e chapéu-de-napoleão são tóxicos para animais e não devem ficar ao alcance deles. Esterco só entra no canteiro depois de curtido por alguns meses."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Quilombos do Maciço da Pedra Branca, Embrapa",
+    "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151520/1/Comunidades-quilombolas-do-Macico-da-Pedra-Branca-2023.pdf"
+   ],
+   [
+    "Paisagem e memória em Vargem Grande",
+    "https://www.redalyc.org/pdf/3723/372352195003.pdf"
    ]
   ]
  },
@@ -457,6 +632,14 @@
    [
     "A raiz da árvore está quebrando minha calçada. Posso cortar?",
     "Não corte por conta própria. Raiz cortada pode derrubar a árvore, e árvore de calçada depende da Prefeitura."
+   ],
+   [
+    "Laranja plantada de caroço dá fruta?",
+    "Dá, mas demora muitos anos e a fruta pode sair diferente. Muda enxertada produz antes, em geral a partir do terceiro ano."
+   ],
+   [
+    "Vale colocar grama sintética por causa do calor?",
+    "Ela dispensa corte, porém esquenta bastante ao sol e não deixa a terra respirar. Em área de criança e cachorro, teste com a mão ao meio-dia."
    ]
   ],
   "vizinhos": [
@@ -477,6 +660,43 @@
    [
     "vasos",
     "Varanda de casa com telha quente precisa de planta que aguente calor seco."
+   ]
+  ],
+  "blocos": [
+   [
+    "O tempo da Citrolândia",
+    [
+     "No século passado, Campo Grande produziu tanta laranja que ganhou o apelido de Citrolândia. A estação de trem, de 1878, já ajudava a região a crescer. Depois os loteamentos ocuparam os laranjais. Quem tem hoje um pé de laranja, limão ou tangerina no quintal cuida de um pedaço dessa história."
+    ]
+   ],
+   [
+    "Cuidar de um pé de laranja no quintal",
+    [
+     "Laranjeira gosta de sol direto e terra que não encharca. Limpe um círculo de um metro em volta do tronco e adube três vezes por ano, na beira da copa. Corte os brotos que nascem abaixo do enxerto, porque eles roubam a força e dão fruta azeda.",
+     "Folha enrolada costuma ser larva minadora. Folha com crosta preta aponta para pulgão ou cochonilha, que se tira com água e sabão neutro."
+    ]
+   ],
+   [
+    "Calor de verão, rega de manhã",
+    [
+     "Longe da brisa do mar, o quintal de Campo Grande passa a tarde quente. Regue antes das nove, no pé da planta. Muda nova pede uma sombra provisória na primeira quinzena, que pode ser um pedaço de sombrite preso em quatro estacas."
+    ]
+   ],
+   [
+    "Raiz e calçada",
+    [
+     "Se a árvore da rua levantou o piso, abra o espaço em volta dela em vez de cimentar de novo. Um quadro de terra com um metro de lado dá lugar à raiz e à água. O corte de raiz ou de árvore pública é com a Prefeitura."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História de Campo Grande, Diário do Rio",
+    "https://diariodorio.com/breve-historia-de-campo-grande-o-maior-bairro-do-rio-de-janeiro/"
+   ],
+   [
+    "Os laranjais do Rio, Diário do Rio",
+    "https://diariodorio.com/quando-o-rio-tinha-laranjais-a-historia-esquecida-do-sertao-carioca-engolido-pela-urbanizacao/"
    ]
   ]
  },
@@ -544,6 +764,14 @@
    [
     "Atendem prédio pequeno no Grajaú?",
     "Pode consultar. Diga o tamanho do canteiro, se há ponto de água e quem autoriza o serviço."
+   ],
+   [
+    "Minha murta está com folha amarela e inseto. Devo tirar?",
+    "A murta-de-cheiro pode abrigar o inseto que espalha uma doença dos pés de laranja e limão. Mande foto da folha de perto antes de decidir."
+   ],
+   [
+    "Podem limpar a calçada de pedra portuguesa?",
+    "Mato entre as pedras se tira na mão ou com raspador. Jato forte solta o rejunte de areia e derruba o desenho."
    ]
   ],
   "vizinhos": [
@@ -563,6 +791,42 @@
    [
     "manutencao",
     "Folha de rua arborizada entra pelo portão. Visita regular mantém ralo e canteiro livres."
+   ]
+  ],
+  "blocos": [
+   [
+    "Um pedaço do Maranhão na Zona Norte",
+    [
+     "Antônio Eugênio Richard Júnior nasceu em Grajaú, no Maranhão, e deu o nome da cidade ao bairro que criou no Rio. A companhia dele comprava a terra, abria a rua e construía a casa, vendida em prestações. Rua ampla, calçada ajardinada e lote largo já estavam no projeto."
+    ]
+   ],
+   [
+    "Casa protegida, jardim com regra",
+    [
+     "O Grajaú é área de proteção do ambiente cultural. Mudar muro, grade ou fachada pode depender do órgão de patrimônio da Prefeitura. Planta em geral não depende, desde que não esconda nem danifique o que é protegido. Trepadeira grudada em parede antiga, por exemplo, arranca reboco."
+    ]
+   ],
+   [
+    "Jardim de época, sem virar museu",
+    [
+     "Azaleia, camélia, jasmim e murta combinam com casa dos anos 1920 e 1930. Pode a azaleia logo depois da flor, senão os botões do ano seguinte vão embora no corte. Camélia prefere terra ácida e sol fraco da manhã. Bordas de tijolo deitado fecham bem o conjunto."
+    ]
+   ],
+   [
+    "Vizinho de parque de 55 hectares",
+    [
+     "O Parque Estadual do Grajaú foi criado em 1978, e os micos circulam por ali. Não dê comida a eles. Tampe o lixo, colha a fruta madura e proteja a muda nova com tela, que o resto é convivência."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "O engenheiro que criou o Grajaú, Diário do Rio",
+    "https://diariodorio.com/antes-do-caos-urbano-houve-um-plano-a-historia-do-engenheiro-que-criou-o-grajau/"
+   ],
+   [
+    "Parque Estadual do Grajaú, INEA",
+    "https://www.inea.rj.gov.br/wp-content/uploads/2019/02/PEG-PM.pdf"
    ]
   ]
  },
@@ -635,6 +899,14 @@
    [
     "Meu quintal é úmido e cheio de limo. Tem jeito?",
     "Costuma melhorar com mais luz, terra que escoe e plantas de sombra no lugar da grama. Vale ver antes para onde a água da chuva corre."
+   ],
+   [
+    "A castanha da munguba é a mesma castanha-do-pará?",
+    "Não. São plantas diferentes. Não coma fruto de árvore de rua sem ter certeza da espécie."
+   ],
+   [
+    "Quem poda a árvore em frente ao meu prédio?",
+    "A Prefeitura, pelo 1746. Fio de luz encostado é com a concessionária. O prédio cuida do que está dentro do terreno."
    ]
   ],
   "vizinhos": [
@@ -655,6 +927,43 @@
    [
     "limpeza",
     "Casa de vila tem acesso estreito. Meça o portão para prever sacos e carrinho."
+   ]
+  ],
+  "blocos": [
+   [
+    "Da fábrica de chita à praça",
+    [
+     "Até 1820 a Tijuca era de chácaras e fazendas de café. Depois veio uma das primeiras fábricas do país, de tecido estampado, e o lugar virou Largo da Fábrica das Chitas. Em 1911 passou a se chamar Praça Saens Peña. Quem ainda tem quintal de terra no bairro guarda um pouco do tempo das chácaras."
+    ]
+   ],
+   [
+    "Que árvore é essa na minha rua?",
+    [
+     "Um inventário da Universidade Rural contou 1.088 árvores em 41 ruas do bairro. A mais comum é a munguba, de tronco grosso e fruto grande com castanhas. Depois vêm o oiti, de copa fechada, e a amendoeira, que solta folha vermelha. As três juntas somam metade do total.",
+     "Se quiser plantar algo no recuo do prédio, fuja dessas três. Variar a espécie protege a rua quando aparece praga."
+    ]
+   ],
+   [
+    "Canteiro embaixo de munguba e oiti",
+    [
+     "Quase não bate sol e a raiz ocupa tudo. Não cave fundo. Espalhe três dedos de composto e plante mudas pequenas de clorofito, aspidistra ou singônio nos vãos. Regue mais no primeiro mês, porque a árvore bebe primeiro."
+    ]
+   ],
+   [
+    "Portaria de prédio antigo",
+    [
+     "Mármore, espelho e pouca luz combinam com vaso grande e folha escura. Zamioculca e palmeira-ráfis aguentam bem. Gire o vaso um quarto de volta a cada visita, para a planta não crescer torta para a porta."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Arborização da Tijuca, UFRRJ",
+    "https://rima.ufrrj.br/jspui/bitstream/20.500.14407/3137/1/Monografia_Fernanda%20Tavares.pdf"
+   ],
+   [
+    "História da Praça Saens Peña, Diário do Rio",
+    "https://diariodorio.com/historia-da-praca-saens-pena/"
    ]
   ]
  },
@@ -727,6 +1036,18 @@
    [
     "Com que altura devo deixar a grama?",
     "Corte baixo demais enfraquece e abre espaço para mato. A altura certa muda com o tipo de grama, então mande uma foto de perto da folha."
+   ],
+   [
+    "Quantos passos o resedá deve ficar do muro?",
+    "Uns dois metros já bastam para a copa. Ele perde folha no inverno e floresce no verão."
+   ],
+   [
+    "A que distância do muro planto o resedá?",
+    "Uns dois metros já bastam para a copa. Ele perde folha no inverno e floresce no verão."
+   ],
+   [
+    "Barco e salitre da baía estragam ferramenta?",
+    "O ar salgado acelera a ferrugem. Seque, passe óleo fino e guarde longe do chão."
    ]
   ],
   "vizinhos": [
@@ -747,6 +1068,42 @@
    [
     "reparos",
     "Cerca e deck expostos à brisa da baía merecem revisão anual."
+   ]
+  ],
+  "blocos": [
+   [
+    "Ideia inglesa em ilha carioca",
+    [
+     "O bairro saiu de um plano de 1936, da Companhia Imobiliária Santa Cruz, desenhado pelo engenheiro Jorge de Macedo Vieira. A inspiração era o bairro-jardim inglês: rua curva, trânsito calmo e casa com verde na frente. Fechar esse recuo com piso e carro apaga justamente o que dá valor à rua."
+    ]
+   ],
+   [
+    "Recuo da frente: verde e vaga juntos",
+    [
+     "Dá para ter os dois. Faça duas faixas de piso só onde passa o pneu e deixe grama ou forração entre elas. A água da chuva entra na terra e a frente continua verde. Escolha planta baixa no meio, que não encoste no fundo do carro."
+    ]
+   ],
+   [
+    "Piso levantado por raiz",
+    [
+     "Um trabalho da UFRJ sobre a Praça Oswaldo Bouças registrou um problema comum na região: raiz de árvore quebrando a calçada. Dentro do lote, evite repetir o erro. Figueira, flamboyant e amendoeira precisam de muito espaço. Para jardim de frente, prefira resedá, manacá-da-serra anão ou pitangueira."
+    ]
+   ],
+   [
+    "Gramado de casa grande, uma vez por mês",
+    [
+     "Ande pelo gramado e anote três coisas: falha, praga e poça. Falha pequena se cobre com um pedaço de placa. Mancha redonda e seca pode ser lagarta ou fungo. Poça pede aeração, que é furar a terra para a água descer."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Projeto para a Praça Oswaldo Bouças, UFRJ",
+    "https://pantheon.ufrj.br/bitstream/11422/24166/1/MBMonteiro.pdf"
    ]
   ]
  },
@@ -809,6 +1166,14 @@
    [
     "Os saguis comem minhas plantas. Como evitar?",
     "Não alimente os animais e recolha fruta madura do chão. Telas ajudam em vasos e hortas pequenas."
+   ],
+   [
+    "Posso plantar pau-brasil no quintal?",
+    "Pode, com muda de viveiro. Ele cresce devagar, tem espinho no tronco e chega a mais de dez metros. Guarde a nota da compra."
+   ],
+   [
+    "Obra na encosta precisa de quê?",
+    "Muro de arrimo, corte de morro e retirada de árvore pedem engenheiro e licença. O jardim entra depois da obra liberada."
    ]
   ],
   "vizinhos": [
@@ -829,6 +1194,42 @@
    [
     "limpeza",
     "Depois de temporal, a folha da encosta entope canaleta. Limpe antes da próxima chuva."
+   ]
+  ],
+  "blocos": [
+   [
+    "Burle Marx na Marquês de São Vicente",
+    [
+     "No número 476 da Rua Marquês de São Vicente fica a casa do Instituto Moreira Salles, erguida entre 1949 e 1951, com jardim e painel de cerâmica de Roberto Burle Marx. A casa passou por obras nos últimos anos, então confira se está recebendo visita. Vale ver como o jardim usa a água e a pedra para receber a mata que desce atrás."
+    ]
+   ],
+   [
+    "Parque da Cidade: fazenda, lago e pau-brasil",
+    [
+     "A antiga propriedade particular passou ao governo em 1939. São cerca de 500 mil metros quadrados, com trecho de Mata Atlântica nativa, parte replantada, fileiras de palmeiras, pau-brasil e um lago feito com a represa de um córrego. A entrada é gratuita."
+    ]
+   ],
+   [
+    "Casa no pé da mata: a faixa de dois metros",
+    [
+     "Mantenha dois metros livres entre a parede e a vegetação fechada. O ar circula, a parede seca e o jardineiro consegue trabalhar. Nessa faixa cabem pedrisco, piso drenante ou forração rasteira. Escada, telhado e fio ficam longe do galho."
+    ]
+   ],
+   [
+    "Plantas que fogem para a floresta",
+    [
+     "Jaqueira, dracena, maria-sem-vergonha e lírio-do-brejo se espalham pela mata sem ajuda. Se já estão no quintal, colha a fruta e corte a flor antes da semente. Para plantar de novo, há substitutos nativos: palmito-juçara, helicônia da região e begônia de sombra."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Jardim do Instituto Moreira Salles, Gardenvisit",
+    "https://www.gardenvisit.com/garden/instituto_moreira_salles_ims_burle_marx_garden"
+   ],
+   [
+    "Parque da Cidade, Riotur",
+    "https://riotur.rio/que_fazer/parque-natural-municipal-da-cidade/"
    ]
   ]
  },
@@ -1022,7 +1423,7 @@
   "prep": "em",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-vargem-pequena.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Quase metade de Vargem Pequena é mata, encostada no Parque Estadual da Pedra Branca. Quem mora perto do morro convive com folha caindo, semente que brota sozinha e trepadeira subindo no muro. O jardim pede uma faixa limpa entre a casa e o mato.",
    "Já do lado do Canal de Sernambetiba o terreno é baixo. Depois de chuva forte, olhe onde a água fica parada antes de plantar grama ou frutífera. Esse detalhe muda a escolha da muda e vale uma foto no pedido de orçamento."
@@ -1091,6 +1492,14 @@
    [
     "Meu terreno encharca. Dá para ter gramado?",
     "Depende de quanto tempo a água fica. Às vezes basta corrigir o nível e fazer uma vala rasa. Mande foto logo depois da chuva."
+   ],
+   [
+    "Compensa ter cortador próprio ou chamar para cortar?",
+    "Até uns 100 metros quadrados planos, cortador próprio costuma resolver. Em área maior, inclinada ou com mato alto, compare com o preço da visita."
+   ],
+   [
+    "Formiga corta tudo no terreno. Por onde começar?",
+    "Ache o formigueiro seguindo a trilha no fim da tarde. Combata no ninho, com produto registrado e longe de criança, animal e vala."
    ]
   ],
   "titulo": "Jardineiro em Vargem Pequena, RJ | Casas com terreno",
@@ -1101,6 +1510,42 @@
    "Recreio dos Bandeirantes",
    "Vargem Grande",
    "Camorim"
+  ],
+  "blocos": [
+   [
+    "Terra que foi dos beneditinos",
+    [
+     "Vargem Pequena e a vizinha Vargem Grande nasceram de uma sesmaria de Gonçalo Correia de Sá, que depois passou aos monges beneditinos. Caminhos antigos ligavam as duas a Camorim, Rio da Prata e Campo Grande. Do tempo das fazendas ficou o espaço: ainda há terreno grande o bastante para jardim, pomar e horta."
+    ]
+   ],
+   [
+    "Terreno grande: jardim em três partes",
+    [
+     "Na frente, planta que se veja da rua e não peça água todo dia. No meio, a área de uso, com grama ou piso. No fundo, pomar, composteira e o canto do material de jardim. Cada parte tem seu ritmo de corte, e o gasto cai quando ninguém trata o fundo como se fosse a frente."
+    ]
+   ],
+   [
+    "Vala aberta não é lixeira de galho",
+    [
+     "Em terreno baixo, a água da chuva sai pela vala. Galho, folha e terra jogados ali voltam como enchente no quintal. Limpe antes de dezembro e deixe a beira com capim baixo, que segura o barranco melhor que terra nua."
+    ]
+   ],
+   [
+    "Que fruteira aceita chão úmido",
+    [
+     "Bananeira, açaizeiro e goiabeira toleram melhor a umidade. Abacateiro e mamoeiro apodrecem na raiz. Se quiser um desses, faça um monte de terra de três palmos de altura e plante em cima."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Caminhos antigos da região",
+    "https://www.redalyc.org/pdf/3723/372352195003.pdf"
+   ]
   ]
  },
  {
@@ -1198,7 +1643,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-itanhanga.html",
-  "arte": "cerca",
+  "arte": "",
   "intro": [
    "O Itanhangá sobe da Lagoa da Tijuca até a Floresta da Tijuca, e metade do bairro é mata. Num mesmo condomínio há casa plana e ensolarada e casa encaixada na encosta, com sombra desde o meio da tarde. O cuidado muda de uma para a outra.",
    "Em terreno inclinado, terra descoberta desce com a chuva. Antes de pensar em flor, vale cobrir o barranco com forração e conferir por onde a água passa. Depois entram os arbustos e a cerca viva que dá privacidade."
@@ -1267,6 +1712,14 @@
    [
     "O condomínio exige lista de entrada?",
     "Se exigir, avise com antecedência os dados que a portaria pede, o horário permitido e onde deixar as aparas."
+   ],
+   [
+    "Plantas atraem mosquito perto da lagoa?",
+    "O mosquito precisa de água parada. Pratinho, bromélia com lixo dentro e calha entupida são os pontos a olhar toda semana."
+   ],
+   [
+    "Dá para esconder a caixa d'água ou o gás com planta?",
+    "Dá para suavizar com arbusto ou treliça, deixando porta livre e distância para ventilação e manutenção."
    ]
   ],
   "titulo": "Jardineiro no Itanhangá, RJ | Casas e condomínios",
@@ -1278,6 +1731,42 @@
    "Alto da Boa Vista",
    "Jacarepaguá",
    "São Conrado"
+  ],
+  "blocos": [
+   [
+    "A pedra que fala",
+    [
+     "O nome vem do tupi e quer dizer pedra que fala. Conta-se que o vento fazia barulho ao passar pela rocha na beira da Lagoa da Tijuca. Se o vento também conversa com o seu quintal, comece firmando vaso alto e muda recém-plantada."
+    ]
+   ],
+   [
+    "Tutor bem feito em lugar de vento",
+    [
+     "Use duas estacas, uma de cada lado, e amarre com fita larga em forma de oito, sem apertar. Uma estaca só, colada no tronco, machuca a casca. Retire depois de um ano. Árvore que balança um pouco cria raiz mais forte."
+    ]
+   ],
+   [
+    "Gramado com sol pela metade",
+    [
+     "O bairro tem campo de golfe desde os anos 1930, cercado pela floresta. Muita gente sonha com um tapete igual em casa. Só que campo de golfe tem equipe, irrigação e sol aberto. Em jardim de encosta, com sol até as duas da tarde, a grama precisa ficar mais alta, com quatro a cinco dedos, e receber menos corte."
+    ]
+   ],
+   [
+    "Condomínio na encosta: quem cuida da canaleta",
+    [
+     "Canaleta de concreto entre os lotes leva a água do morro para baixo. Entupida, ela transborda no jardim de alguém. Combine com os vizinhos uma limpeza conjunta antes do verão e outra em fevereiro."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Transformações do Itanhangá, UFRJ",
+    "https://pantheon.ufrj.br/bitstream/11422/17004/1/AVSousa.pdf"
+   ]
   ]
  },
  {
@@ -1286,7 +1775,7 @@
   "prep": "no",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-joa.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "O Joá tem pouco mais de quinhentas construções espremidas entre o oceano e a Floresta da Tijuca. A fachada virada para o mar recebe vento e sal. A de trás pega sombra e umidade. É quase como cuidar de dois jardins na mesma casa.",
    "Terraço e borda de piscina são parte importante do verde por aqui. Vaso grande e pesado resiste melhor à ventania que vaso leve, e a água da rega precisa ter por onde sair sem manchar o piso."
@@ -1355,6 +1844,14 @@
    [
     "Dá para levar vaso grande por escada?",
     "Depende do peso e da largura da escada. Informe os degraus e a medida do vaso para combinar quantas pessoas são necessárias."
+   ],
+   [
+    "A praia da Joatinga tem areia sempre?",
+    "Na maré cheia a água cobre a faixa de areia. Consulte a tábua de marés antes de descer."
+   ],
+   [
+    "Piscina de borda infinita pode ter planta perto?",
+    "Pode, com espécie de folha grossa que não solte pétala nem semente. Deixe livre o lado da calha que recebe a água."
    ]
   ],
   "titulo": "Jardineiro no Joá, RJ | Casas de encosta e terraço",
@@ -1364,6 +1861,42 @@
   "vizinhos": [
    "Barra da Tijuca",
    "São Conrado"
+  ],
+  "blocos": [
+   [
+    "De onde vem o nome",
+    [
+     "Há duas versões. Uma lembra um francês de sobrenome Anchois, que os vizinhos diziam \"Chuá\". A outra liga o nome ao morro da Joatinga. O bairro ficou estreito entre a rocha e a água, e o jardim costuma herdar esse aperto: pouca terra e muito desnível."
+    ]
+   ],
+   [
+    "Canteiro sobre rocha",
+    [
+     "Enfie uma vareta de ferro no canteiro. Se ela bate na pedra antes de dois palmos, arbusto grande não vai se firmar ali. Funciona melhor o que vive com pouca raiz: bromélia, agave-dragão, que não tem espinho, orquídea-bambu e cacto. Deixe a pedra aparecer, que ela faz parte do jardim."
+    ]
+   ],
+   [
+    "Lavar o sal da folha",
+    [
+     "Depois de ressaca ou de dois dias de vento forte, passe água doce nas plantas do lado do mar, no fim da tarde. Lave também dobradiça, grade e ferramenta. Tesoura guardada úmida perto do mar enferruja em uma semana."
+    ]
+   ],
+   [
+    "Subir terra e descer entulho",
+    [
+     "Rua íngreme e casa abaixo do nível da rua encarecem o serviço, porque tudo é levado na mão. Conte os degraus e diga se há elevador de carga. Terra em saco menor e muda em vaso pequeno poupam viagens e costas."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Praia da Joatinga, Catraca Livre",
+    "https://catracalivre.com.br/gira/praia-da-joatinga-rio/"
+   ]
   ]
  },
  {
@@ -1372,7 +1905,7 @@
   "prep": "na",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-taquara.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "A Taquara passa de vinte mil construções, a maior parte casas de porte médio. É bairro de quintal com mangueira antiga, varanda com vaso e corredor lateral que junta mato. Também há condomínio com jardim entre os blocos, que precisa de alguém com rotina.",
    "Do lado da Estrada do Rio Grande o terreno vai subindo para a Pedra Branca. Ali aparecem lotes maiores e mais sombra. Perto da Avenida Nelson Cardoso, o verde se concentra em frente de casa e portaria."
@@ -1446,6 +1979,14 @@
    [
     "Quantas visitas um condomínio pequeno precisa?",
     "Depende da área de grama e da estação. No calor cresce mais. Com fotos dá para propor um intervalo e ajustar depois."
+   ],
+   [
+    "Bambu serve de cerca viva?",
+    "Serve, fecha rápido e faz barulho agradável. Em troca, solta folha o ano inteiro e pede desbaste anual."
+   ],
+   [
+    "Tem planta para esconder o muro do vizinho em pouco tempo?",
+    "Trepadeira em arame cobre mais depressa que arbusto. Veja antes se o muro é seu e se aguenta o peso."
    ]
   ],
   "titulo": "Jardineiro na Taquara, RJ | Casa, vila e condomínio",
@@ -1458,6 +1999,42 @@
    "Jardim Sulacap",
    "Cidade de Deus",
    "Pechincha"
+  ],
+  "blocos": [
+   [
+    "Bairro com nome de bambu",
+    [
+     "Taquara é um tipo de bambu que havia por aqui em quantidade, usado em cerca e cesto. Vale a homenagem no jardim, com um cuidado: existem bambus que ficam em touceira e bambus que correm por baixo da terra. O segundo tipo atravessa muro e aparece no vizinho."
+    ]
+   ],
+   [
+    "Bambu sem briga com o vizinho",
+    [
+     "Peça no viveiro bambu de touceira, como o bambu-multiplex, e plante a um metro e meio do muro. Se já existe um que corre, abra uma vala em volta e corte os brotos novos toda primavera. Barreira plástica grossa, enterrada a três palmos, segura o avanço."
+    ]
+   ],
+   [
+    "A fazenda que vai virar parque",
+    [
+     "A Fazenda da Taquara vem do século XVIII e é tombada desde 1938. No começo de 2026 a Prefeitura assinou a compra da área, também chamada de Fazenda Baronesa, para fazer um parque. O projeto ainda dependia de licitação quando a notícia saiu, então confira a situação atual."
+    ]
+   ],
+   [
+    "Casa de porte médio, corredor lateral estreito",
+    [
+     "O corredor entre a casa e o muro quase sempre fica com o ar-condicionado, o varal e o mato. Tire o mato pela raiz, ponha manta e pedra e deixe uma jardineira presa na parede, na altura do ombro. Fica limpo e ainda dá para passar."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Fazenda Baronesa, Correio da Manhã",
+    "https://www.correiodamanha.com.br/nacional/sudeste/2026/03/264538-parque-taquara-fazenda-baronesa-promessa-de-preservacao-da-historia-do-rio.html"
+   ]
   ]
  },
  {
@@ -2089,7 +2666,7 @@
   "prep": "em",
   "regiao": "Zona Sudoeste",
   "arquivo": "jardineiro-jacarepagua.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Jacarepaguá é enorme: quase setenta quilômetros quadrados, com mais da metade em mata. O nome é usado também por quem mora na Taquara, na Freguesia, no Pechincha ou no Anil. Por isso o orçamento começa por uma pergunta: em que ponto você está?",
    "Perto da Estrada Pau da Fome e do Rio Pequeno há sítio, pomar e rua de terra. Na baixada, perto da lagoa, há conjunto e condomínio com gramado aberto. O equipamento e o tempo de um não servem para o outro."
@@ -2163,6 +2740,14 @@
    [
     "Fazem roçada de terreno grande?",
     "Pode pedir avaliação com metragem, inclinação e altura do mato. Área protegida e árvore seguem regra própria."
+   ],
+   [
+    "Capim-limão segura barranco?",
+    "Ajuda contra a enxurrada em barranco pequeno. Terreno com rachadura ou árvore inclinando pede a Defesa Civil, telefone 199."
+   ],
+   [
+    "Posso criar minhoca junto com a composteira?",
+    "Pode, em caixa própria, com pouca comida cítrica e longe do sol. O líquido que escorre vira adubo se diluído em dez partes de água."
    ]
   ],
   "titulo": "Jardineiro em Jacarepaguá, RJ | Casa, sítio e prédio",
@@ -2175,6 +2760,42 @@
    "Taquara",
    "Anil",
    "Realengo"
+  ],
+  "blocos": [
+   [
+    "Lagoa rasa dos jacarés",
+    [
+     "O nome vem do tupi e fala de uma lagoa baixa com jacarés. A água ainda manda na região: desce da Pedra Branca, atravessa os quintais e para nas lagoas. Quem planta em Jacarepaguá ganha muito em saber se o terreno está na subida, no meio ou no fundo desse caminho."
+    ]
+   ],
+   [
+    "Subida, meio e baixada",
+    [
+     "Na subida, a chuva leva terra embora. Faça linhas de capim-limão ou vetiver atravessando o terreno. No meio, quase tudo dá certo. Na baixada, a água demora a sair: levante o canteiro e deixe a grama com caimento para a rua ou a vala."
+    ]
+   ],
+   [
+    "Composteira de quintal, sem cheiro",
+    [
+     "Jacarepaguá tem casa com espaço para isso. Use uma caixa furada no fundo, em canto de sombra. Para cada balde de resto de cozinha, ponha dois de folha seca. Mexa uma vez por semana. Cheiro ruim quer dizer que falta folha. Em três ou quatro meses o composto está escuro e com cheiro de terra."
+    ]
+   ],
+   [
+    "O que mandar no pedido de orçamento",
+    [
+     "Escreva o sub-bairro e a rua, porque a distância dentro de Jacarepaguá muda a agenda. Junte uma foto da entrada, uma do fundo e uma do pior ponto. Diga onde fica a torneira mais próxima e se há cachorro solto."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Jacarepaguá, Wikipedia",
+    "https://en.wikipedia.org/wiki/Jacarepagu%C3%A1"
+   ]
   ]
  },
  {
@@ -2277,7 +2898,7 @@
   "prep": "em",
   "regiao": "Zona Oeste",
   "arquivo": "jardineiro-guaratiba.html",
-  "arte": "grama",
+  "arte": "",
   "intro": [
    "Guaratiba é o maior bairro do Rio em área, com 131 quilômetros quadrados que vão do pé da serra ao mangue da Baía de Sepetiba. A distância entre um cliente e outro é grande. O ponto no mapa e uma foto da entrada adiantam metade da conversa.",
    "Perto do mangue o chão é baixo e pode ser salobro. Perto da Serra da Capoeira Grande é mais seco. Antes de comprar muda em quantidade, plante poucas, espere algumas semanas e veja quais firmaram."
@@ -2346,6 +2967,14 @@
    [
     "Fazem visita mensal em sítio?",
     "Pode consultar. Diga a área gramada, quantas frutíferas há e se alguém recebe a equipe."
+   ],
+   [
+    "Quantas mudas comprar por metro quadrado?",
+    "Depende da espécie. Para forração, de 9 a 16 por metro é uma faixa comum. Para arbusto, calcule pela largura da planta adulta."
+   ],
+   [
+    "Posso comprar as mudas e vocês plantarem?",
+    "Pode ser combinado. Mande a lista e as fotos do lugar antes da compra, para checar sol, espaço e quantidade."
    ]
   ],
   "titulo": "Jardineiro em Guaratiba, RJ | Sítio, casa e terreno",
@@ -2358,6 +2987,47 @@
    "Barra de Guaratiba",
    "Santa Cruz",
    "Vargem Grande"
+  ],
+  "blocos": [
+   [
+    "Terra de guarás e de viveiros",
+    [
+     "Guaratiba quer dizer, em tupi, lugar de muitos guarás, a ave vermelha do mangue. Hoje a região é conhecida por outra riqueza: o polo de plantas ornamentais, com hortos espalhados pelas estradas. Quem mora aqui compra muda perto de casa. Pergunte se ela foi produzida ali ou veio de outro estado, porque a de fora pode estranhar o calor."
+    ]
+   ],
+   [
+    "Como escolher muda no horto",
+    [
+     "Vire o vaso e olhe os furos. Um pouco de raiz branca é bom, um novelo marrom indica muda passada. Confira o verso da folha, onde a praga se esconde. Pergunte se a planta estava no sol ou na sombra e mantenha o mesmo lugar nos primeiros dias.",
+     "Leve a lista pronta, com quantidade e altura. Comprar pela flor do dia é o caminho mais curto para um jardim sem estrutura."
+    ]
+   ],
+   [
+    "A escola de Burle Marx fica ao lado",
+    [
+     "Em Barra de Guaratiba está o Sítio Roberto Burle Marx, comprado pelo paisagista em 1949 e reconhecido pela Unesco em 2021. São mais de 3.500 espécies. A visita precisa ser marcada, então consulte antes."
+    ]
+   ],
+   [
+    "Transporte de planta em distância longa",
+    [
+     "Molhe as mudas na véspera, não na hora. Cubra a carga com tela, porque vento de estrada queima a folha. Descarregue na sombra e plante no fim da tarde, ou no dia seguinte se o sol estiver forte."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Origem dos bairros, Diário do Rio",
+    "https://diariodorio.com/origem-do-nome-de-todos-bairros-do-rio-de-janeiro/"
+   ],
+   [
+    "Plantas em Ilha de Guaratiba, UFRRJ",
+    "https://rima.ufrrj.br/jspui/bitstream/20.500.14407/19582/1/ADRIANA%20DE%20MAGALHAES%20CHAVES%20MARTINS.pdf"
+   ],
+   [
+    "Sítio Burle Marx, Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/geral/noticia/2022-07/sitio-roberto-burle-marx-um-legado-para-humanidade"
+   ]
   ]
  },
  {
@@ -2896,7 +3566,7 @@
   "prep": "no",
   "regiao": "Zona Norte",
   "arquivo": "jardineiro-alto-da-boa-vista.html",
-  "arte": "plantio",
+  "arte": "",
   "intro": [
    "Nove em cada dez metros do Alto da Boa Vista são mata. As casas ficam em clareiras, com ar mais fresco e úmido que o do resto da cidade. Gramado inglês não é a vocação do lugar. Samambaia, antúrio e folhagem grande se sentem em casa.",
    "A tarefa constante é a folha. Ela cai em qualquer mês, entope calha e deixa piso liso. Manter uma faixa limpa em volta da casa, com a folha recolhida virando adubo em outro canto, resolve dois problemas de uma vez."
@@ -2975,6 +3645,14 @@
    [
     "O que fazer com tanta folha?",
     "Parte vira cobertura de canteiro, parte vai para a compostagem. O excesso é ensacado conforme o combinado."
+   ],
+   [
+    "Vivo dentro da área do parque? Como saber?",
+    "A Prefeitura e o ICMBio informam o limite pelo endereço. Dentro ou na borda do parque, corte e plantio seguem regra própria."
+   ],
+   [
+    "Que flor vai bem no clima fresco do Alto?",
+    "Hortênsia, begônia e camarão gostam de meia-sombra e umidade. Rosa sofre com fungo se faltar sol e vento."
    ]
   ],
   "titulo": "Jardineiro no Alto da Boa Vista, RJ | Casa na mata",
@@ -2987,6 +3665,38 @@
    "Gávea",
    "Itanhangá",
    "Jacarepaguá"
+  ],
+  "blocos": [
+   [
+    "A floresta foi plantada",
+    [
+     "O café tinha derrubado boa parte da mata quando o governo imperial mandou replantar, em 1861, para proteger as nascentes. Manuel Gomes Archer dirigiu o trabalho a partir de 1862 e deu preferência a árvores nativas. As mudas iam em linha, a uns cinco metros e meio uma da outra. Depois vieram as estradas, as fontes e os mirantes."
+    ]
+   ],
+   [
+    "Distância de plantio que ainda serve",
+    [
+     "Cinco metros entre árvores continua sendo uma boa medida para quem quer refazer um pedaço de mata no terreno. Misture espécies que crescem rápido, para dar sombra, com as de crescimento lento, como jequitibá e cedro. Nos dois primeiros anos, tire o capim em volta de cada muda."
+    ]
+   ],
+   [
+    "Telhado, muro e umidade",
+    [
+     "Musgo em telha segura água e pesa. Limpe com escova macia e pouca água, em dia seco, com alguém treinado para altura. No muro de pedra, o musgo pode ficar: ele não faz mal e combina com a casa."
+    ]
+   ],
+   [
+    "Luz para quem mora na clareira",
+    [
+     "Abra luz levantando a copa: retire galhos baixos de árvore do seu terreno, com autorização quando for preciso, e deixe a parte alta. Entra claridade e a sombra fresca continua. Tinta clara no muro também ajuda o canteiro."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História da floresta, revista Manguinhos",
+    "https://www.scielo.br/j/hcsm/a/VHJ55rmNkMS57HXZq7m3RdN/?lang=en"
+   ]
   ]
  },
  {
@@ -2995,7 +3705,7 @@
   "prep": "em",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-sao-conrado.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "São Conrado mistura torre com jardim aberto e casa subindo a encosta na Estrada da Canoa. Mais da metade do bairro é mata. A sombra da montanha chega cedo em alguns pontos, enquanto a orla fica no sol e no vento.",
    "Condomínio grande tem jardim de várias idades. Palmeira antiga, canteiro refeito no ano passado, gramado que ninguém pisa. Um levantamento simples por área mostra o que podar, o que repor e o que deixar quieto."
@@ -3064,6 +3774,14 @@
    [
     "A maresia chega até a encosta?",
     "Chega menos, mas chega em dia de ressaca e vento. Repare nas folhas do lado do mar para comparar."
+   ],
+   [
+    "Por que o bairro se chama São Conrado?",
+    "Por causa da igreja dedicada ao santo, ligada a Conrado Jacob Niemeyer, que tinha fazenda na região."
+   ],
+   [
+    "O jardim da cobertura pesa demais para a laje?",
+    "Pode pesar. Terra molhada chega a mais de uma tonelada por metro cúbico. Peça a carga permitida ao engenheiro do prédio."
    ]
   ],
   "titulo": "Jardineiro em São Conrado, RJ | Condomínio e casa",
@@ -3076,6 +3794,42 @@
    "Itanhangá",
    "Joá",
    "Gávea"
+  ],
+  "blocos": [
+   [
+    "Uma casa feita para a mata entrar",
+    [
+     "Na Estrada das Canoas fica a casa que Oscar Niemeyer projetou para morar, pronta em 1953 e tombada em 2007. Ele acompanhou o desnível do terreno em vez de cortar o morro, para que a vegetação chegasse até dentro da construção. Confira se está aberta antes de ir."
+    ]
+   ],
+   [
+    "Três lições dela para o seu jardim",
+    [
+     "Primeiro, aproveite a pedra e a árvore que já existem. Segundo, esconda o carro, porque a garagem na frente mata a vista do jardim. Terceiro, use poucas espécies em manchas grandes, com o verde contínuo da mata atrás. Muita planta diferente em pouco espaço parece coleção."
+    ]
+   ],
+   [
+    "Jardim de torre visto de cima",
+    [
+     "Em São Conrado, muita gente vê o jardim do prédio do décimo andar. De cima, o que conta é o desenho: curva limpa, massa de uma cor só, caminho bem marcado. Flor pequena desaparece. Antes de aprovar o projeto, suba e fotografe o terreno da janela."
+    ]
+   ],
+   [
+    "Folha de palmeira sobre a passagem",
+    [
+     "Folha seca de palmeira grande pesa e cai sem aviso. Isole a área na retirada e não deixe ninguém subir sem equipamento. Serviço em altura pede profissional treinado e seguro, e isso precisa estar escrito no orçamento."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "História da Casa das Canoas, Diário do Rio",
+    "https://diariodorio.com/historia-da-casa-das-canoas/"
+   ],
+   [
+    "São Conrado, Wikipedia",
+    "https://en.wikipedia.org/wiki/S%C3%A3o_Conrado"
+   ]
   ]
  },
  {
@@ -3084,7 +3838,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-jardim-botanico.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "Poucos bairros têm um professor de jardinagem tão perto. Quem mora no Jardim Botânico pode ver, a pé, como se comporta uma planta adulta antes de comprar a muda. É o melhor jeito de evitar a palmeira que cresce demais para o quintal.",
    "O bairro tem casas e vilas entre a Rua Pacheco Leão e a Rua Lopes Quintas, com muita piscina no mapa: são cerca de 180. Piscina e sombra de mata juntas querem dizer folha na água. Escolher arbusto de folha perene perto da borda diminui o trabalho."
@@ -3158,6 +3912,14 @@
    [
     "Como tirar menos folha da piscina?",
     "Troque ou afaste as plantas que soltam folha miúda e mantenha a copa fora da linha da água com poda leve."
+   ],
+   [
+    "O parque vende muda ou dá consultoria?",
+    "Consulte o site oficial do Jardim Botânico. O nosso trabalho é particular, em casa, vila e prédio do bairro."
+   ],
+   [
+    "Posso ter bromélia sem risco de dengue?",
+    "Pode. Lave o copo da planta com jato de água uma vez por semana e evite deixar folha podre dentro."
    ]
   ],
   "titulo": "Jardineiro no Jardim Botânico, bairro do Rio | RJ",
@@ -3169,6 +3931,42 @@
    "Lagoa",
    "Humaitá",
    "Gávea"
+  ],
+  "blocos": [
+   [
+    "A lenda da palmeira do rei",
+    [
+     "Aprendemos na escola que Dom João plantou a primeira palmeira imperial em 1809. Um pesquisador foi atrás dos documentos e concluiu que a cena é pouco provável: a história teria sido montada décadas depois, por um diretor do jardim. A árvore existiu, passou dos trinta metros e deu origem a muitas outras."
+    ]
+   ],
+   [
+    "Palmeira imperial em casa: pense duas vezes",
+    [
+     "Ela chega a trinta metros ou mais, e a folha seca pesa vários quilos. Não aceita poda de altura: cortou a ponta, morreu. Em quintal comum, ficam melhor a palmeira-ráfis, a areca em touceira ou o palmito-juçara, que é nativo e alimenta aves."
+    ]
+   ],
+   [
+    "Areia dentro do arboreto",
+    [
+     "Em 2025 o parque refez o canteiro de restinga com cerca de 80 metros cúbicos de areia, para receber bromélias, cactos e antúrios da costa. A lição serve para qualquer casa: troque o solo do pedaço em que a planta vai viver, e não a planta a cada estação."
+    ]
+   ],
+   [
+    "Umidade: amiga da samambaia, inimiga do vaso de barro",
+    [
+     "Perto da mata o barro cria limo verde e fica molhado por dias. Use pés para levantar o vaso e regue só quando a terra secar na ponta do dedo. Folha com mancha marrom e borda amarela quase sempre indica água demais."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "A lenda da palma mater, revista Rodriguésia",
+    "https://www.scielo.br/j/rod/a/3q3W5RkNMtJPHJM8R6N6bXQ/?lang=en"
+   ],
+   [
+    "Canteiro de restinga, Jardim Botânico do Rio",
+    "https://www.gov.br/jbrj/en/subjects/news/restinga-bed-in-rios-botanical-garden-revitalized"
+   ]
   ]
  },
  {
@@ -3177,7 +3975,7 @@
   "prep": "no",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-leblon.html",
-  "arte": "vasos",
+  "arte": "",
   "intro": [
    "No Leblon, dois apartamentos no mesmo prédio podem pedir plantas opostas. O de frente para o mar tem vento, sal e sol. O de fundos, luz indireta e ar parado. A escolha começa por abrir a cortina e contar as horas de sol.",
    "Nas ruas internas, o canteiro da portaria fica quase sempre na sombra da marquise e das árvores. Folhagem escura e forração resolvem melhor que flor trocada todo mês. No Jardim Pernambuco e no Alto Leblon, ainda há casa com jardim e piscina."
@@ -3251,6 +4049,14 @@
    [
     "Que planta escolher de frente para o mar?",
     "As de folha grossa e porte baixo sofrem menos com o vento. Comece com poucas e observe um mês."
+   ],
+   [
+    "Onde comprar camélia?",
+    "Viveiros e feiras de flores costumam ter no inverno, que é a época da flor. Leve para casa com os botões ainda fechados."
+   ],
+   [
+    "Vocês cuidam da planta enquanto viajo?",
+    "Pode ser combinado, com visita marcada e acesso liberado na portaria. Deixe por escrito quem recebe a chave."
    ]
   ],
   "titulo": "Jardineiro no Leblon, RJ | Varanda, prédio e casa",
@@ -3262,6 +4068,42 @@
    "Lagoa",
    "Vidigal",
    "Ipanema"
+  ],
+  "blocos": [
+   [
+    "As camélias da liberdade",
+    [
+     "No século XIX, o comerciante português José de Seixas Magalhães cultivava camélias em uma chácara no Leblon e escondia ali pessoas que fugiam da escravidão. O lugar ficou conhecido como Quilombo do Leblon, e a flor na lapela virou sinal de quem apoiava a abolição. Poucas plantas têm uma história tão ligada a um bairro."
+    ]
+   ],
+   [
+    "Camélia em vaso, no Leblon de hoje",
+    [
+     "Escolha vaso de pelo menos 40 centímetros, terra ácida com casca de pinus e um lugar com sol da manhã. Longe da brisa direta do mar ela vai melhor: pátio, varanda de fundos ou entrada de prédio. O botão cai quando falta água ou quando o vaso muda de lugar na época da flor."
+    ]
+   ],
+   [
+    "Praça Antero de Quental como modelo",
+    [
+     "O paisagista Fernando Chacel participou do projeto da praça, com árvores, canteiros de flores e um centro livre. Área livre no meio e verde nas bordas é uma receita boa também para pátio de prédio, onde circulam criança, carrinho e entregador."
+    ]
+   ],
+   [
+    "Obra na portaria: guarde as plantas antes",
+    [
+     "Folhagem adulta custa caro e leva anos para chegar àquele porte. Antes da reforma, passe para vaso o que puder ser salvo, leve para a sombra e etiquete com o nome e o lugar. Replante depois que o pó de cimento sair."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Camélias e abolição, Alma Preta",
+    "https://almapreta.com.br/sessao/cotidiano/simbolo-de-resistencia-camelias-eram-utilizadas-por-abolicionistas-como-codigo-secreto/"
+   ],
+   [
+    "100 anos do Leblon, Jornal do Brasil",
+    "https://www.jb.com.br/cultura/2019/07/1011442-100-anos-do-leblon--os-encantos-e-historia-do-bairro-mais-charmoso-do-rio.html"
+   ]
   ]
  },
  {
@@ -3451,7 +4293,7 @@
   "prep": "na",
   "regiao": "Zona Sul",
   "arquivo": "jardineiro-lagoa.html",
-  "arte": "manutencao",
+  "arte": "",
   "intro": [
    "Os prédios da Lagoa têm base larga e, muitas vezes, jardim em volta. É esse o verde que o morador vê ao chegar. Já a varanda com vista recebe brisa constante, e a planta alta tampa justamente o que se quer olhar. Por aqui a regra é planta baixa na frente e volume nas laterais.",
    "Do lado da Fonte da Saudade e do Sacopã, ruas sobem para a mata. Há mais sombra, mais umidade e casa com quintal inclinado. O jardim muda em poucos quarteirões."
@@ -3525,6 +4367,14 @@
    [
     "O jardim do prédio fica sobre a garagem. Muda algo?",
     "Muda: a terra é rasa e a água precisa de saída. Raiz forte ali pode causar infiltração."
+   ],
+   [
+    "O que significava o nome antigo, Sacopenapã?",
+    "É um nome tupinambá ligado aos socós, aves de perna comprida que ainda pescam na margem."
+   ],
+   [
+    "Cheiro ruim no jardim vem da Lagoa?",
+    "Às vezes sim. Antes, confira ralo, caixa de gordura e terra encharcada do próprio prédio, que são causas comuns."
    ]
   ],
   "titulo": "Jardineiro na Lagoa, RJ | Prédio, varanda e casa",
@@ -3537,6 +4387,42 @@
    "Copacabana",
    "Leblon",
    "Humaitá"
+  ],
+  "blocos": [
+   [
+    "O mangue voltou para a margem",
+    [
+     "Em 2023, na altura do Parque do Cantagalo, um trecho que vivia alagado recebeu grama-de-mangue, samambaia-do-brejo, algodoeiro-de-praia e mangue-vermelho. A ideia é devolver à Lagoa a margem que ela tinha antes dos aterros. Não pise nem pode: essas plantas são o projeto."
+    ]
+   ],
+   [
+    "Catacumba, morro replantado",
+    [
+     "Até 1970 a encosta era tomada por casas. O parque veio em 1979 e o replantio começou em 1988, com maricá e mulungu, árvores que crescem depressa e preparam a terra para as outras. Paineira e pau-d'alho entraram depois. Quem quer recuperar um barranco pode seguir a mesma ordem."
+    ]
+   ],
+   [
+    "Lençol de água perto da superfície",
+    [
+     "Nos prédios próximos da margem, a raiz pode encontrar água logo abaixo. Planta de solo seco, como lavanda e alecrim, apodrece no chão e vai bem no vaso. No canteiro, use lírio-da-paz, papiro, helicônia ou palmeira que aceite umidade."
+    ]
+   ],
+   [
+    "Varanda na altura das copas",
+    [
+     "Do terceiro ao quinto andar, a árvore da rua já faz a cortina verde. Aproveite: poucos vasos, folhagem parecida com a de fora e nada que concorra com a vista. Acima disso, o vento cresce e o vaso precisa ser preso."
+    ]
+   ]
+  ],
+  "fontes": [
+   [
+    "Plantio na margem da Lagoa, Super Rádio Tupi",
+    "https://www.tupi.fm/rio/plantio-com-a-comunidade-marca-final-da-1a-etapa-do-projeto-de-naturalizacao-da-lagoa-rodrigo-de-freitas/"
+   ],
+   [
+    "Parque da Catacumba, O Eco",
+    "https://oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/2130-oeco_25272.pdf"
+   ]
   ]
  },
  {
