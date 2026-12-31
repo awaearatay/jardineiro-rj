@@ -32,6 +32,9 @@ def zonas():
     z = {}
     for b in B: z.setdefault(b["regiao"].split(" ·")[0], []).append(lk(b))
     return "<strong>Veja a página do seu bairro:</strong></p>" + "".join(f'<details><summary>{e(k)} ({len(v)})</summary><p class="local-links">{" · ".join(sorted(v, key=lambda x: unicodedata.normalize("NFKD", x.split(">")[1])))}</p></details>' for k, v in z.items()) + "<p>Não achou o seu bairro? Pergunte pelo WhatsApp."
+def menu(arq):  # marca só a seção aberta; serviços e bairros fazem parte do Início
+    aberta = "blog.html" if arq.startswith("blog") else arq if arq == "contato.html" else "index.html"
+    return "".join(f'<a{(" class=ativo" + (" aria-current=page" if arq == u else "")) if u == aberta else ""} href="{u}">{t}</a>' for u, t in (("index.html", "Início"), ("blog.html", "Blog"), ("contato.html", "Contato")))
 def pagina(arq, titulo, desc, corpo, faixa, trilha=None, extra=(), pai=("Bairros atendidos", "index.html#bairros"), raiz="", tags=""):
     url = D + "/" + ("" if arq == "index.html" else arq); feitas.append(url)
     g = [{"@type": "HomeAndConstructionBusiness", "@id": D+"/#empresa", "name": "Jardineiro RJ", "url": D+"/", "telephone": TEL, "image": D+"/compartilhar.jpg", "areaServed": {"@type": "City", "name": "Rio de Janeiro"}}, *extra]
@@ -49,7 +52,7 @@ def pagina(arq, titulo, desc, corpo, faixa, trilha=None, extra=(), pai=("Bairros
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{ld}</script></head><body>
 {aviso}<div class="topbar"><span>⌖ {e(faixa)}</span><a href="tel:{TEL}">{N["telefone"]}</a></div>
-<header><a class="brand" href="index.html" aria-label="Jardineiro RJ, início">{logo("#6fae3a")}</a><nav aria-label="Menu principal"><a href="index.html">Início</a><a href="blog.html">Blog</a><a class="cheio" href="contato.html">Contato</a></nav></header>
+<header><a class="brand" href="index.html" aria-label="Jardineiro RJ, início">{logo("#6fae3a")}</a><nav aria-label="Menu principal">{menu(arq)}</nav></header>
 {cam}<main>{corpo}</main>
 <footer><div class="footer-grid"><div><a class="brand" href="index.html" aria-label="Jardineiro RJ, início">{logo("#8fd05a")}</a><p>Um jardim bem cuidado faz a diferença.</p></div>
 <div><h3>Links rápidos</h3><a href="index.html">Início</a><a href="{raiz}#servicos">Serviços</a><a href="{"" if "id=\"lugares\"" in corpo else "index.html"}#lugares">Lugares para passear</a><a href="{raiz}#duvidas">Dúvidas</a><a href="blog.html">Blog</a><a href="index.html#bairros">Bairros atendidos</a><a href="contato.html">Contato</a></div>
