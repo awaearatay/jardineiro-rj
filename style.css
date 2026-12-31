@@ -69,7 +69,7 @@ aside p{margin:14px 0;font-size:14px}
 .cards a.titulo{all:unset!important;cursor:pointer!important}.cards a.titulo:hover,.cards a.titulo:focus-visible{text-decoration:underline}
 .lugares li a{color:#276c64;text-underline-offset:4px}
 .cards a:hover{background:var(--mint)}
-@media(min-width:1001px){.cards:not(.posts) article:last-child:nth-child(3n+1){grid-column:1/-1;flex-direction:row}.cards:not(.posts) article:last-child:nth-child(3n+1)>.arte-box{width:calc((100% - 46px)/3);flex:none}.cards:not(.posts) article:last-child:nth-child(3n+1)>div:last-child{justify-content:center;padding:36px 48px}.cards:not(.posts) article:last-child:nth-child(3n+1) a{margin:8px 0 0;align-self:start;padding:11px 28px}}
+@media(min-width:1001px){.cards:has(>:nth-child(7)):not(.posts){grid-template-columns:repeat(8,1fr);gap:20px}.cards:has(>:nth-child(7)):not(.posts)>*{grid-column:span 2}.cards:not(.posts)>:nth-child(5):nth-last-child(3){grid-column:2/span 2}.cards:has(>:nth-child(7)):not(.posts) article>div:last-child{padding:20px}}
 @media(min-width:1001px){.posts:has(>:nth-child(4)){grid-template-columns:repeat(4,1fr)}}
 .posts article{position:relative}.posts a::after{content:"";position:absolute;inset:0;border-radius:12px}.posts a:focus-visible{outline:0}.posts a:focus-visible::after{outline:3px solid #2a7068;outline-offset:-3px}.posts article:hover{box-shadow:0 6px 22px #173e4d2e}.posts article:hover a{background:var(--mint)}
 .artigo{max-width:880px;margin:auto}
