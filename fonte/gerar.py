@@ -100,6 +100,7 @@ pagina("contato.html", "Contato | Jardineiro RJ no Rio de Janeiro", f'Fale com o
 <div class="contatos"><div><h2>WhatsApp</h2><p>O melhor caminho para mandar fotos e pedir orçamento.</p><p class="numero">{N["telefone"]}</p>{botao("Chamar no WhatsApp", "Olá! Vim pelo site e gostaria de um orçamento de jardinagem.")}</div>
 <div><h2>Telefone</h2><p>Para quem prefere explicar por voz.</p><p class="numero">{N["telefone"]}</p><a class="button" href="tel:{TEL}">Ligar agora</a></div>
 <div><h2>O que mandar</h2><ul><li>Bairro e tipo de imóvel</li><li>Uma foto da área toda</li><li>Uma foto de perto do problema</li><li>Medida aproximada</li><li>O melhor dia para o serviço</li></ul></div></div></section>"""
+  + (AQUI/"formulario.html").read_text("utf-8").replace("DOMINIO", D)
   + area("Bairros do Rio de Janeiro", "Rio de Janeiro, RJ", zonas()), "Jardim bem cuidado no Rio de Janeiro", "Contato", pai=None, raiz="index.html")
 msg = "Olá! Li o blog e gostaria de um orçamento de jardinagem."
 def posts(l): return '<div class="cards posts">' + "".join(f'<article><div class="arte-box">{arte(p["arquivo"][:-5], N["telefone"])}</div><div><h3>{e(p["h1"])} {e(p["em"])}</h3><p>{e(p["resumo"])}</p><a href="{p["arquivo"]}">Ler o texto →</a></div></article>' for p in l) + "</div>"
