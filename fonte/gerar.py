@@ -3,6 +3,9 @@ import hashlib, html, json, pathlib, shutil, unicodedata, urllib.parse
 from artes import arte
 AQUI = pathlib.Path(__file__).parent; OUT = AQUI.parent / "site"
 N = json.loads((AQUI/"negocio.json").read_text("utf-8")); B = json.loads((AQUI/"bairros.json").read_text("utf-8")); P = json.loads((AQUI/"blog.json").read_text("utf-8")); S = json.loads((AQUI/"servicos.json").read_text("utf-8")); SV = {s["id"]: s for s in S}
+PRIORIDADES = json.loads((AQUI/"prioridades.json").read_text("utf-8"))
+for b in B:
+    b.update(PRIORIDADES.get(b["arquivo"], {}))
 shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(AQUI/"estatico", OUT, ignore=lambda d, l: [f for f in l if f.endswith(".webp") and pathlib.Path(d).name == "fotos" and (AQUI/"estatico/artes"/f).exists()])
 e = html.escape; D = N["dominio"]; PUB = N["publicar"]; TEL = "+" + N["whatsapp"]; feitas = []
 VCSS = hashlib.md5((AQUI/"estatico/style.css").read_bytes()).hexdigest()[:8]  # muda quando o estilo muda, para o navegador não usar o antigo
@@ -37,6 +40,10 @@ def area(t, lugar, links):
     mapa = f'<iframe title="Mapa: {e(lugar)}" src="https://www.google.com/maps?q={q}&amp;output=embed" loading="lazy"></iframe>' if PUB else '<p class="mapa">O mapa do Google aparece aqui no site publicado.</p>'
     return f'<section class="section" id="bairros">{cab("ONDE ATENDEMOS", t)}{mapa}<p class="local-links">{links}</p></section>'
 def lk(b): return f'<a href="{b["arquivo"]}">{e(b["nome"])}</a>'
+def bairros_prioritarios():
+    ordem = list(PRIORIDADES)
+    itens = [next(b for b in B if b["arquivo"] == arq) for arq in ordem]
+    return '<section class="section lugares" id="bairros-prioritarios">' + cab("ATENDIMENTO LOCAL", "Jardinagem na sua região") + '<p>Atendemos estes bairros. Veja os serviços e como solicitar seu orçamento:</p><p class="local-links">' + " · ".join(f'<a href="{b["arquivo"]}">Jardineiro em {e("Oswaldo Cruz" if b["arquivo"] == "jardineiro-osvaldo-cruz.html" else b["nome"])}</a>' for b in itens) + '</p><p><a href="https://maps.google.com/maps?cid=11239346690120793958" rel="noopener">Veja o Jardineiro RJ no Google Maps</a>. Já contratou nossos serviços? <a href="https://search.google.com/local/writereview?placeid=ChIJV2j_Dk9jmQARZr8cHEQu-ps" rel="noopener">Compartilhe sua avaliação sincera</a>.</p></section>'
 def zonas():
     z = {}
     for b in B: z.setdefault(b["regiao"].split(" ·")[0], []).append(lk(b))
@@ -75,18 +82,18 @@ msg = "Olá! Vim pelo site e gostaria de um orçamento de jardinagem."
 pagina("index.html", "Jardineiro no Rio de Janeiro, RJ | Jardineiro RJ", f'Jardineiro no Rio de Janeiro para casas, condomínios, empresas, hospitais e cemitérios: poda, grama e plantio. WhatsApp {N["telefone"]}.',
   topo("RIO DE JANEIRO · RJ", "Jardineiro", "no Rio de Janeiro", "Poda, grama, plantio e manutenção para casas, condomínios, empresas, hospitais, cemitérios e outros locais.", "Pedir orçamento", msg, "inicio")
   + intro("COMO É CUIDAR DO JARDIM NO RIO", "O jardim de quem mora no Rio", ["Cada bairro do Rio pede um cuidado diferente. Perto da praia pesam o vento e a maresia. No quintal sombreado, a grama abre falhas. Na varanda, o vaso seca rápido.", "Por isso o orçamento começa pelo lugar. Mande uma foto da área toda, outra de perto do problema e a medida aproximada."])
-  + locais()
+  + bairros_prioritarios() + locais()
   + servicos("Como podemos ajudar no seu jardim") + FAIXA + lugares("VERDE E PASSEIOS", N["lugares_titulo"], N["lugares"]) + faq(N["faq"], "Perguntas sobre jardinagem")
   + area("Bairros do Rio de Janeiro", "Rio de Janeiro, RJ", zonas()), "Jardim bem cuidado no Rio de Janeiro", tags="jardineiro no Rio de Janeiro, jardineiro RJ, jardineiro perto de mim, empresa de jardinagem RJ, jardineiro para condomínio, jardinagem para empresas, jardinagem para hospitais, jardineiro de cemitério, poda de cerca viva, corte de grama")
 for b in B:
-    loc = f'{b["prep"]} {b["nome"]}'; cur = f'{b["prep"]} {b["curto"]}'; msg = f"Olá! Vim pelo site e gostaria de um orçamento de jardinagem {loc}."
+    nome_exibicao = b.get("nome_exibicao", b["nome"]); loc = f'{b["prep"]} {nome_exibicao}'; cur = f'{b["prep"]} {b.get("nome_exibicao", b["curto"])}'; msg = f"Olá! Vim pelo site e gostaria de um orçamento de jardinagem {loc}."
     viz = " · ".join(lk(x) if (x := next((y for y in B if y["nome"] == v), None)) else e(v) for v in b["vizinhos"])
     pagina(b["arquivo"], b["titulo"], b["descricao"],
-      topo(f'{b["curto"]} · {b["regiao"]}'.upper(), "Jardineiro", loc, b["chamada"], "Consultar atendimento " + cur, msg, b.get("arte") or b["arquivo"][:-5])
+      topo(f'{b.get("nome_exibicao", b["curto"])} · {b["regiao"]}'.upper(), "Jardineiro", loc, b["chamada"], "Consultar atendimento " + cur, msg, b.get("arte") or b["arquivo"][:-5])
       + intro(f"COMO É CUIDAR DO JARDIM {cur}".upper(), b["subtitulo"], b["intro"])
       + guia(b) + frentes("O que combina com o jardim " + cur, b["frentes"]) + servicos("Como podemos ajudar " + cur, b.get("arte")) + lugares("VERDE E PASSEIOS", b["lugares_titulo"], b["lugares"]) + faq(b["faq"], "Perguntas sobre jardineiro " + cur)
-      + area(f'{b["curto"]} e bairros vizinhos', b["nome"] + ", Rio de Janeiro, RJ", "<strong>Perto daqui:</strong> " + viz + '. <a href="index.html#bairros">Ver todos os bairros →</a>'), "Jardim bem cuidado " + cur, b["nome"],
-      [{"@type": "Service", "name": "Jardineiro " + loc, "provider": {"@id": D+"/#empresa"}, "areaServed": {"@type": "Place", "name": b["nome"] + ", Rio de Janeiro, RJ"}}], tags=f'jardineiro {loc}, jardinagem {loc}, corte de grama {loc}, poda de cerca viva {loc}, jardineiro RJ')
+      + area(f'{b["curto"]} e bairros vizinhos', nome_exibicao + ", Rio de Janeiro, RJ", "<strong>Perto daqui:</strong> " + viz + '. <a href="index.html#bairros">Ver todos os bairros →</a>'), "Jardim bem cuidado " + cur, nome_exibicao,
+      [{"@type": "Service", "name": "Jardineiro " + loc, "provider": {"@id": D+"/#empresa"}, "areaServed": {"@type": "Place", "name": nome_exibicao + ", Rio de Janeiro, RJ"}}], tags=f'jardineiro {loc}, jardinagem {loc}, corte de grama {loc}, poda de cerca viva {loc}, jardineiro RJ')
 for s in S:
     msg = f"Olá! Vim pelo site e quero um orçamento de {s['h1'].lower()}."
     pagina(s["arquivo"], s["titulo"], s["descricao"], topo("SERVIÇO DE JARDIM", s["h1"], "no Rio de Janeiro", s["chamada"], "Pedir orçamento", msg, s["id"])
