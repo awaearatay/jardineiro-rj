@@ -99,6 +99,12 @@ footer a:not(.brand):hover{text-decoration:underline}
 .copyright{margin-top:25px;padding-top:15px;border-top:1px solid #ffffff3b;font-size:13px}
 .floating{position:fixed;right:20px;bottom:18px;z-index:30;padding:12px 20px;border-radius:30px;background:#087046;color:#fff;font-size:15px;box-shadow:0 4px 20px #0003}
 .ao-topo{position:fixed;left:18px;bottom:18px;z-index:10;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#1f6f66;color:#fff;border:2px solid #fff;box-shadow:0 6px 18px #0000004d}.ao-topo.fora{visibility:hidden}
+/* Faixa sinuosa: o texto acompanha as curvas e um trecho de 1200px se repete sem emenda. Anda sempre, como no Cuidar Idosos */
+.onda{display:block;height:160px;overflow:hidden;background:#f1f8f8}.onda:focus-visible{outline-offset:-5px}
+.onda svg{max-width:none;animation:onda 40s linear infinite;will-change:transform}
+.onda-baixo{fill:#fff}.onda-fita{fill:none;stroke:#1f6f66;stroke-width:58}
+.onda-texto{fill:#fff;font-size:18px;font-weight:700;white-space:pre}
+@keyframes onda{to{transform:translateX(-1200px)}}
 /* Computador: menos espaço vazio e conteúdo com largura controlada */
 @media(min-width:761px){
  .topbar,header,.caminho,.section,footer{padding-inline:max(5%,calc((100% - 1240px)/2))}
