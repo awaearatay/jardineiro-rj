@@ -6,6 +6,7 @@ N = json.loads((AQUI/"negocio.json").read_text("utf-8")); B = json.loads((AQUI/"
 shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(AQUI/"estatico", OUT, ignore=lambda d, l: [f for f in l if f.endswith(".webp") and pathlib.Path(d).name == "fotos" and (AQUI/"estatico/artes"/f).exists()])
 e = html.escape; D = N["dominio"]; PUB = N["publicar"]; TEL = "+" + N["whatsapp"]; feitas = []
 VCSS = hashlib.md5((AQUI/"estatico/style.css").read_bytes()).hexdigest()[:8]  # muda quando o estilo muda, para o navegador não usar o antigo
+VJS = hashlib.md5((AQUI/"estatico/site.js").read_bytes()).hexdigest()[:8]
 def zap(t): return e(f'https://wa.me/{N["whatsapp"]}?text=' + urllib.parse.quote(t))
 FOLHA = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 45C6 38 3 21 7 6c14 4 20 18 17 39Z" fill="#098c59"/><path d="M26 45c-1-16 5-25 19-29 1 15-5 26-19 29Z" fill="COR"/></svg>'
 def logo(cor): return FOLHA.replace("COR", cor) + "<b>Jardineiro RJ<small>JARDIM BEM CUIDADO</small></b>"
@@ -64,7 +65,8 @@ def pagina(arq, titulo, desc, corpo, faixa, trilha=None, extra=(), pai=("Bairros
 <div><h3>Onde atendemos</h3>{"".join(f"""<a href="{l["arquivo"]}">{l["h1"]}</a>""" for l in L)}<h3 class="sub">Contato</h3><a href="{zap("Olá! Vim pelo site.")}">WhatsApp: {N["telefone"]}</a><a href="tel:{TEL}">Ligar: {N["telefone"]}</a><p>Atendimento em bairros do Rio de Janeiro/RJ</p><p>Imagens ilustrativas.</p></div></div>
 <div class="copyright">© <span id="ano">2026</span> Jardineiro RJ. Todos os direitos reservados.</div></footer>
 <a class="floating" href="{zap("Olá! Vim pelo site e gostaria de um orçamento de jardinagem.")}">WhatsApp ↗</a>
-<script src="site.js"></script></body></html>""", encoding="utf-8")
+<a class="ao-topo fora" href="#" aria-label="Voltar ao topo da página" title="Voltar ao topo"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M12 20V5M5 12l7-7 7 7"/></svg></a>
+<script src="site.js?v={VJS}"></script></body></html>""", encoding="utf-8")
 msg = "Olá! Vim pelo site e gostaria de um orçamento de jardinagem."
 pagina("index.html", "Jardineiro no Rio de Janeiro, RJ | Jardineiro RJ", f'Jardineiro no Rio de Janeiro para casas, condomínios, empresas, hospitais e cemitérios: poda, grama e plantio. WhatsApp {N["telefone"]}.',
   topo("RIO DE JANEIRO · RJ", "Jardineiro", "no Rio de Janeiro", "Poda, grama, plantio e manutenção para casas, condomínios, empresas, hospitais, cemitérios e outros locais.", "Pedir orçamento", msg, "inicio")
