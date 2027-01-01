@@ -11,6 +11,9 @@ def zap(t): return e(f'https://wa.me/{N["whatsapp"]}?text=' + urllib.parse.quote
 FOLHA = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 45C6 38 3 21 7 6c14 4 20 18 17 39Z" fill="#098c59"/><path d="M26 45c-1-16 5-25 19-29 1 15-5 26-19 29Z" fill="COR"/></svg>'
 def logo(cor): return FOLHA.replace("COR", cor) + "<b>Jardineiro RJ<small>JARDIM BEM CUIDADO</small></b>"
 def botao(txt, msg): return f'<a class="button" href="{zap(msg)}">{e(txt)}&nbsp;↗</a>'
+ONDA = "M0 42" + "c70 0 130 76 200 76s130-76 200-76" * 3  # três curvas em cada trecho de 1200
+FRASE = "Jardim bem cuidado ✦ Peça seu orçamento pelo WhatsApp ✦ Poda, grama, plantio e limpeza ✦ Casas, condomínios e empresas ✦ "
+FAIXA = f'''<a class="onda" href="{zap("Olá! Vim pelo site e gostaria de um orçamento de jardinagem.")}" aria-label="Peça seu orçamento de jardinagem pelo WhatsApp"><svg viewBox="0 0 6000 160" width="6000" height="160" aria-hidden="true" focusable="false"><defs><path id="curva" d="{ONDA}"/><g id="trecho"><path class="onda-baixo" d="{ONDA}V160H0Z"/><path class="onda-fita" d="{ONDA}"/><text class="onda-texto" dy="6"><textPath href="#curva" textLength="1299">{FRASE}</textPath></text></g></defs>{"".join(f'<use href="#trecho" x="{x}"/>' for x in range(0, 6000, 1200))}</svg></a>'''
 def ps(l): return "".join(f"<p>{e(x)}</p>" for x in l)
 def cab(rot, t): return f'<p class="eyebrow">{e(rot)}</p><h2>{e(t)}</h2>'
 def topo(rot, h1, em, frase, btn, msg, img): return f"""<section class="hero" id="inicio"><div class="hero-copy"><p class="eyebrow">{e(rot)}</p><h1>{e(h1)} <em>{e(em)}</em></h1><p>{e(frase)}</p>{botao(btn, msg)}<p class="micro">Fale pelo WhatsApp. Serviços e datas sujeitos à disponibilidade.</p><div class="hero-notes"><span>❧ Cuidado com as plantas</span><span>⌂ Casas, condomínios e empresas</span></div></div>
@@ -72,7 +75,7 @@ pagina("index.html", "Jardineiro no Rio de Janeiro, RJ | Jardineiro RJ", f'Jardi
   topo("RIO DE JANEIRO · RJ", "Jardineiro", "no Rio de Janeiro", "Poda, grama, plantio e manutenção para casas, condomínios, empresas, hospitais, cemitérios e outros locais.", "Pedir orçamento", msg, "inicio")
   + intro("COMO É CUIDAR DO JARDIM NO RIO", "O jardim de quem mora no Rio", ["Cada bairro do Rio pede um cuidado diferente. Perto da praia pesam o vento e a maresia. No quintal sombreado, a grama abre falhas. Na varanda, o vaso seca rápido.", "Por isso o orçamento começa pelo lugar. Mande uma foto da área toda, outra de perto do problema e a medida aproximada."])
   + locais()
-  + servicos("Como podemos ajudar no seu jardim") + lugares("VERDE E PASSEIOS", N["lugares_titulo"], N["lugares"]) + faq(N["faq"], "Perguntas sobre jardinagem")
+  + servicos("Como podemos ajudar no seu jardim") + FAIXA + lugares("VERDE E PASSEIOS", N["lugares_titulo"], N["lugares"]) + faq(N["faq"], "Perguntas sobre jardinagem")
   + area("Bairros do Rio de Janeiro", "Rio de Janeiro, RJ", zonas()), "Jardim bem cuidado no Rio de Janeiro", tags="jardineiro no Rio de Janeiro, jardineiro RJ, jardineiro perto de mim, empresa de jardinagem RJ, jardineiro para condomínio, jardinagem para empresas, jardinagem para hospitais, jardineiro de cemitério, poda de cerca viva, corte de grama")
 for b in B:
     loc = f'{b["prep"]} {b["nome"]}'; cur = f'{b["prep"]} {b["curto"]}'; msg = f"Olá! Vim pelo site e gostaria de um orçamento de jardinagem {loc}."
